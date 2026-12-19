@@ -56,7 +56,13 @@ export default {
     const beat = CFG.beats[Math.min(k, CFG.beats.length-1)]
     const d = direct(env, [...S.all, ...S.L.people])
     const origin = beat.place==='in' ? [400,0,9] : [0,0,0]
-    const spots = [[0,0],[4.9,-2.2],[-4.9,-2.2],[2.6,-6],[-2.6,-6],[0,-10]]
+    // QA fix 2026-12-19 (batch-04 slot 1 soup-float & slot 10 spoon-ting REFUSED):
+    // second actor farther away and facing front, lower jump away from them
+    // facing the camera, tighter chant arms, medium shot always (wide indoor
+    // let camClear move the camera and pushed grandma's face out of shot).
+    const SAFE = CFG.slug==='soup-float' || CFG.slug==='spoon-ting'
+    const spots = SAFE ? [[0,0],[7.2,-3.4],[-7.2,-3.4],[3.4,-7],[-3.4,-7],[0,-11]]
+                       : [[0,0],[4.9,-2.2],[-4.9,-2.2],[2.6,-6],[-2.6,-6],[0,-10]]
     let actors = beat.actors.filter(r=>S.cast[r]); if(actors.includes('narrator')) actors = ['narrator', ...actors.filter(r=>r!=='narrator')]; actors = actors.slice(0,2)
     const focus = S.cast[actors[0]||'narrator']
     const words = beat.en.replace(/[^A-Za-z0-9' ]/g,'').split(/\s+/).filter(Boolean)
@@ -66,12 +72,15 @@ export default {
       const c = S.cast[r], [sx,sz] = spots[i%spots.length]
       const face = i===0 ? beat.face : (beat.face==='scared'||beat.face==='shock' ? 'oh' : 'smile')
       if(i===0 && beat.action==='walk') d.walkTo(c, [origin[0]+sx-2.5, origin[2]+sz+3], [origin[0]+sx, origin[2]+sz], face, 3.2)
-      else if(i===0 && beat.action==='jump') d.jump(c, [origin[0]+sx,0,origin[2]+sz], [origin[0]+sx+1.5,null,origin[2]+sz], .25, {height:2.6})
-      else d.show(c, origin[0]+sx, 0, origin[2]+sz, i===0?0:(i%2?-22:22), face)
+      else if(i===0 && beat.action==='jump') { if(SAFE) d.jump(c, [origin[0]+sx,0,origin[2]+sz], [origin[0]+sx-1.2,null,origin[2]+sz], .25, {height:1.1, turn:0})
+        else d.jump(c, [origin[0]+sx,0,origin[2]+sz], [origin[0]+sx+1.5,null,origin[2]+sz], .25, {height:2.6}) }
+      else d.show(c, origin[0]+sx, 0, origin[2]+sz, SAFE?0:(i===0?0:(i%2?-22:22)), face)
       if(i===0 && beat.action==='hop') d.hop(c)
       if(i===0 && beat.action==='point') c.pose({armR:[95,0], head:[0,-8,0]})
-      if(beat.action==='chant'){ if(S.chant) beatPose(c, S.chant.phase(t)); else c.pose({armL:[150+Math.sin(t*10)*25,14], armR:[150-Math.sin(t*10)*25,14]}) }
-      if(i===0) d.pop(c)
+      if(beat.action==='chant'){ if(S.chant && !SAFE) beatPose(c, S.chant.phase(t));
+        else if(SAFE) c.pose({armL:[122+Math.sin(t*10)*14,24], armR:[122-Math.sin(t*10)*14,24]})
+        else c.pose({armL:[150+Math.sin(t*10)*25,14], armR:[150-Math.sin(t*10)*25,14]}) }
+      if(i===0 && !(SAFE && (beat.action==='jump' || beat.action==='chant'))) d.pop(c)
     })
     const narrator = S.cast['narrator']
     if(actors.includes('narrator')) d.talk(narrator); else d.talk(focus)
@@ -87,8 +96,8 @@ export default {
     if(beat.action==='shake') d.shake(.3,.5)
     const num = (beat.en.match(/\b(\d+)\b/)||[])[1]
     if(num && (k===CFG.beats.length-1 || !CFG.beats.slice(0,k).some(b=>b.en.includes(num)))) d.big(Number(num))
-    if(beat.action==='jump' || beat.action==='hop' || beat.action==='chant') d.shot('wide', focus, {side:10})
-    else d.shot('medium', focus, {side: n===0?12:-14})
+    if(!SAFE && (beat.action==='jump' || beat.action==='hop' || beat.action==='chant')) d.shot('wide', focus, {side:10})
+    else d.shot('medium', focus, SAFE?{side:8, lens:56}:{side: n===0?12:-14})
     S.tone = CFG.theme==='horror' ? 'night' : 'none'
     S.L.step(t); S.mood(CFG.theme==='horror'?'dusk':'day', [origin[0],0,origin[2]]); d.done()
   },
