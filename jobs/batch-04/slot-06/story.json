@@ -1,0 +1,186 @@
+{
+ "title": "My Sister's Umbrella RAINS Inside the House!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "magic umbrella",
+  "indoor rain",
+  "sister umbrella",
+  "rain inside house",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside umbrella-rain",
+   "lines": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside umbrella-rain",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My sister has one weird umbrella Open it indoors, rain falls inside",
+   "subtitle_id": "Kakakku punya satu payung yang aneh Buka di dalam rumah, hujan turun di dalam",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Exactly ten clouds follow you around I opened it during breakfast today",
+   "subtitle_id": "Tepat sepuluh awan akan mengikutimu terus Aku membukanya saat sarapan hari ini",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "One tiny cloud appeared above me Then rain poured on my pancakes",
+   "subtitle_id": "Satu awan kecil muncul di atasku Lalu hujan mengguyur panekukku dengan deras",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Sister screamed, close it right now I closed it, rain kept falling",
+   "subtitle_id": "Kakak berteriak, tutup payung itu sekarang Aku menutupnya, tapi hujan tetap turun",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Mom slipped across the wet kitchen Dad caught rain in soup pots",
+   "subtitle_id": "Ibu terpeleset di dapur yang basah Ayah menampung hujan di panci sup",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Our hallway became a tiny river Sister rode past in laundry basket",
+   "subtitle_id": "Lorong rumah kami jadi sungai kecil Kakak lewat naik keranjang cucian itu",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Grandma arrived wearing yellow rain boots She opened umbrella in living room",
+   "subtitle_id": "Nenek datang memakai sepatu bot kuning Dia membuka payung di ruang keluarga",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Now rain poured over our sofa Dad built boats from cardboard boxes",
+   "subtitle_id": "Sekarang hujan mengguyur sofa kami juga Ayah membuat perahu dari kotak kardus",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Mom rescued cookies from rising water I sailed past the television stand",
+   "subtitle_id": "Ibu menyelamatkan kue dari air naik Aku berlayar melewati meja televisi kami",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Sister chased me with water balloons One cloud followed Dad upstairs quickly",
+   "subtitle_id": "Kakak mengejarku membawa balon air banyak Satu awan mengikuti Ayah naik tangga",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "He showered fully dressed in hallway Grandma danced happily in indoor rain",
+   "subtitle_id": "Dia kehujanan di lorong dengan pakaian lengkap Nenek menari gembira di hujan dalam rumah",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Then Sister opened her bedroom door Her secret indoor garden was thirsty",
+   "subtitle_id": "Lalu Kakak membuka pintu kamarnya perlahan Kebun rahasia di kamarnya sedang kehausan",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "She planned rain for her plants Tiny flowers bloomed across her walls",
+   "subtitle_id": "Dia merencanakan hujan untuk tanamannya sendiri Bunga-bunga kecil bermekaran di dinding kamarnya",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Mom smiled at the colorful garden Dad watered tomatoes beside the sofa",
+   "subtitle_id": "Ibu tersenyum melihat kebun warna-warni itu Ayah menyiram tomat di samping sofa",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Grandma picked strawberries from hallway vines I ate pancakes under tiny rainbow",
+   "subtitle_id": "Nenek memetik stroberi dari tanaman lorong Aku makan panekuk di bawah pelangi kecil",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Sister gave me a flower crown The clouds slowly floated toward windows",
+   "subtitle_id": "Kakak memberiku mahkota bunga yang cantik Awan-awan perlahan melayang menuju jendela rumah",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Rain stopped exactly after ten minutes Our house smelled like fresh garden",
+   "subtitle_id": "Hujan berhenti tepat setelah sepuluh menit Rumah kami berbau seperti kebun segar",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Mom mopped water toward the plants Dad kept his cardboard boat ready",
+   "subtitle_id": "Ibu mengepel air ke arah tanaman Ayah menyimpan perahu kardusnya tetap siap",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "Sister hid umbrella behind her door Grandma whispered, tomorrow we water again",
+   "subtitle_id": "Kakak menyembunyikan payung di balik pintunya Nenek berbisik, besok kita menyiram lagi",
+   "style": "town",
+   "scene": "umbrella-rain"
+  },
+  {
+   "line": "I promised never open it indoors Then tiny cloud rained on me",
+   "subtitle_id": "Aku berjanji tak membukanya di dalam Lalu awan kecil menghujaniku lagi tiba-tiba",
+   "style": "town",
+   "scene": "umbrella-rain"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

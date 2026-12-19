@@ -1,0 +1,158 @@
+{
+ "title": "Never Follow the FOOTPRINTS That Walk Backwards",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "backward footprints",
+  "never follow footprints",
+  "spooky story",
+  "grandpa moonwalk",
+  "bare footprints"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside backward-footprints",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside backward-footprints",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Never, ever follow footprints that walk backwards. In Blokville, that is rule number one.",
+   "subtitle_id": "Jangan pernah ikuti jejak kaki yang berjalan mundur. Di Blokville, itu aturan nomor satu.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Grandma taught me that before I could read. Last rainy morning, I finally saw them.",
+   "subtitle_id": "Nenek mengajariku itu sebelum aku bisa membaca. Pagi hujan kemarin, akhirnya aku melihatnya.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Wet footprints crossed our quiet front porch. Their toes pointed straight at our front door.",
+   "subtitle_id": "Jejak kaki basah melintasi teras depan kami yang sepi. Jari-jari kakinya mengarah lurus ke pintu depan kami.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "But the trail walked away from our home. Someone had walked backwards... very, very slowly.",
+   "subtitle_id": "Tapi jejaknya berjalan menjauhi rumah kami. Seseorang berjalan mundur... sangat, sangat pelan.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "My sister whispered, \"Please do not follow them.\" I promised her I would not.",
+   "subtitle_id": "Kakakku berbisik, \"Tolong jangan ikuti jejak itu.\" Aku berjanji padanya tidak akan mengikutinya.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Then one fresh footprint appeared beside my shoe. Fresh. Wet. Still dripping with rain.",
+   "subtitle_id": "Lalu satu jejak baru muncul di samping sepatuku. Baru. Basah. Masih meneteskan air hujan.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "But nobody stood anywhere near us. We backed inside and locked the door.",
+   "subtitle_id": "Tapi tidak ada siapa pun di dekat kami. Kami mundur masuk dan mengunci pintu.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Tap. Tap. Tap. From the dark porch. The wet footprints climbed our front steps.",
+   "subtitle_id": "Tok. Tok. Tok. Dari teras yang gelap. Jejak basah itu menaiki tangga depan kami.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "One step. Then another. Then another one. They stopped right outside our foggy window.",
+   "subtitle_id": "Satu anak tangga. Lalu satu lagi. Lalu satu lagi. Jejak itu berhenti tepat di luar jendela kami yang berembun.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "My sister grabbed my hand, shaking hard. Slowly, something tapped the cold window glass.",
+   "subtitle_id": "Kakakku menggenggam tanganku, gemetar hebat. Perlahan, sesuatu mengetuk kaca jendela yang dingin.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Tap... tap... tap... We screamed and ran straight to Grandma.",
+   "subtitle_id": "Tok... tok... tok... Kami berteriak dan berlari langsung ke Nenek.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Grandma only smiled like she knew everything. \"That is just your grandpa,\" she said calmly.",
+   "subtitle_id": "Nenek hanya tersenyum seperti tahu segalanya. \"Itu cuma kakekmu,\" katanya dengan tenang.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "\"He practices his silly backward dance every morning.\" Outside, Grandpa moonwalked through the puddles, laughing.",
+   "subtitle_id": "\"Dia latihan tari mundur konyolnya setiap pagi.\" Di luar, Kakek moonwalk melewati genangan sambil tertawa.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "He waved at us. We laughed with relief. Mystery solved... or so we thought.",
+   "subtitle_id": "Dia melambai ke kami. Kami tertawa lega. Misteri terpecahkan... atau begitu pikir kami.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Because Grandpa was wearing bright red boots. Those wet footprints were bare feet.",
+   "subtitle_id": "Karena Kakek memakai sepatu bot merah terang. Jejak basah itu adalah kaki telanjang.",
+   "style": "town",
+   "scene": "backward-footprints"
+  },
+  {
+   "line": "Tonight, fresh prints stopped behind my bed. So remember: never follow them backwards.",
+   "subtitle_id": "Malam ini, jejak baru berhenti di belakang tempat tidurku. Jadi ingat: jangan pernah ikuti jejak itu mundur.",
+   "style": "town",
+   "scene": "backward-footprints"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

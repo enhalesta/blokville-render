@@ -1,0 +1,186 @@
+{
+ "title": "Grandma's Soup Makes Everyone FLOAT!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandma soup",
+  "floating family",
+  "magic soup",
+  "funny family story",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside soup-float",
+   "lines": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside soup-float",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandma has one strict kitchen rule Never stir her soup backwards ever",
+   "subtitle_id": "Nenek punya satu aturan dapur ketat Jangan pernah mengaduk supnya secara terbalik",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Or everyone floats for ten minutes I forgot and stirred it backwards",
+   "subtitle_id": "Atau semua orang melayang sepuluh menit Aku lupa dan mengaduknya secara terbalik",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "The pot bubbled bright purple foam Grandma grabbed my spoon very quickly",
+   "subtitle_id": "Panci itu berbusa ungu terang sekali Nenek merebut sendokku dengan sangat cepat",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Too late, my feet lifted up Dad floated past the kitchen window",
+   "subtitle_id": "Terlambat, kakiku sudah terangkat ke atas Ayah melayang melewati jendela dapur kami",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Mom floated holding the laundry basket My sister bumped into the ceiling",
+   "subtitle_id": "Ibu melayang sambil memegang keranjang cucian Kakakku membentur langit-langit rumah kami",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Grandma floated but kept cooking calmly She said pass me the salt",
+   "subtitle_id": "Nenek melayang tapi tetap memasak tenang Dia bilang, ambilkan garam untukku",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "The salt floated away from us Dad tried swimming through the air",
+   "subtitle_id": "Garam itu melayang menjauh dari kami Ayah mencoba berenang melewati udara kosong",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "He crashed into the hanging pans Mom caught floating socks everywhere quickly",
+   "subtitle_id": "Dia menabrak panci-panci yang tergantung itu Ibu menangkap kaus kaki melayang cepat",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "My sister rode a floating chair I grabbed the fridge handle tightly",
+   "subtitle_id": "Kakakku menaiki kursi yang sedang melayang Aku memegang gagang kulkas dengan erat",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "The fridge slowly lifted with me Grandma laughed and stirred soup again",
+   "subtitle_id": "Kulkas itu perlahan ikut terangkat bersamaku Nenek tertawa dan mengaduk sup lagi",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Now we floated even higher up Dad's hat floated onto Grandma's head",
+   "subtitle_id": "Sekarang kami melayang lebih tinggi lagi Topi Ayah melayang ke kepala Nenek",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "She looked like a floating queen Then Grandma winked at me secretly",
+   "subtitle_id": "Dia terlihat seperti ratu yang melayang Lalu Nenek mengedip padaku diam-diam",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "She planned this floating dinner party Floating helps her reach high shelves",
+   "subtitle_id": "Dia merencanakan pesta makan melayang ini Melayang membantunya meraih rak yang tinggi",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "She grabbed spices from top shelf Dad finally caught the floating salt",
+   "subtitle_id": "Dia mengambil bumbu dari rak atas Ayah akhirnya menangkap garam yang melayang",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Mom served soup in floating bowls My sister sipped soup upside down",
+   "subtitle_id": "Ibu menyajikan sup di mangkuk melayang Kakakku menyeruput sup sambil jungkir balik",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "I floated over to help Grandma We placed plates on ceiling carefully",
+   "subtitle_id": "Aku melayang mendekat untuk membantu Nenek Kami menaruh piring di langit-langit hati-hati",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Dinner on ceiling tasted amazing tonight Then the soup timer dinged loudly",
+   "subtitle_id": "Makan malam di langit-langit rasanya luar biasa Lalu timer sup berbunyi sangat keras",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Everyone slowly floated back down safely Dad landed inside the laundry basket",
+   "subtitle_id": "Semua orang perlahan turun dengan aman Ayah mendarat di dalam keranjang cucian",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "Mom landed holding all the socks Grandma landed perfectly in her chair",
+   "subtitle_id": "Ibu mendarat sambil memegang semua kaus kaki Nenek mendarat sempurna di kursinya sendiri",
+   "style": "town",
+   "scene": "soup-float"
+  },
+  {
+   "line": "She smiled, same time tomorrow kids I grabbed spoon and stirred backwards",
+   "subtitle_id": "Dia tersenyum, besok jam sama ya anak-anak Aku mengambil sendok dan mengaduk terbalik",
+   "style": "town",
+   "scene": "soup-float"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "title": "The Clock in Grandpa's Room Counts DOWN",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "countdown clock",
+  "grandpa clock",
+  "spooky story",
+  "clock counts down",
+  "grandma returns"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside countdown-clock",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside countdown-clock",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Never, ever touch the old clock in Grandpa's room. It does not tell the time at all.",
+   "subtitle_id": "Jangan pernah sentuh jam tua di kamar Kakek. Jam itu sama sekali tidak menunjukkan waktu.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "It only counts DOWN, minute by minute. Every single night, it loses one minute.",
+   "subtitle_id": "Jam itu hanya menghitung MUNDUR, menit demi menit. Setiap malam, jam itu berkurang satu menit.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Grandpa always covers it with a thick blanket. He always says, \"When it reaches zero...\"",
+   "subtitle_id": "Kakek selalu menutupinya dengan selimut tebal. Dia selalu bilang, \"Saat mencapai nol...\"",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "\"...someone we have lost will come home.\" Last night, only ten minutes were left.",
+   "subtitle_id": "\"...seseorang yang kita rindukan akan pulang.\" Semalam, tinggal sepuluh menit tersisa.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "I hid quietly behind Grandpa's big chair. My little brother hid under the table.",
+   "subtitle_id": "Aku bersembunyi diam-diam di belakang kursi besar Kakek. Adikku bersembunyi di bawah meja.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Tick. Tock. Tick. Tock. But every tick sounded slower than before.",
+   "subtitle_id": "Tik. Tok. Tik. Tok. Tapi setiap tik terdengar lebih lambat dari sebelumnya.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "And every tock sounded closer and closer. Nine minutes left. The lights flickered once.",
+   "subtitle_id": "Dan setiap tok terdengar makin dekat. Sembilan menit lagi. Lampu berkedip sekali.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Eight minutes left. The hallway went silent. Seven minutes left. Something knocked downstairs.",
+   "subtitle_id": "Delapan menit lagi. Lorong menjadi sunyi. Tujuh menit lagi. Sesuatu mengetuk di bawah.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Knock. Knock. Knock. Grandpa whispered, \"Do not answer it yet.\"",
+   "subtitle_id": "Tok. Tok. Tok. Kakek berbisik, \"Jangan dijawab dulu.\"",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Six minutes left. The knocking suddenly stopped. Five minutes left. My brother started crying.",
+   "subtitle_id": "Enam menit lagi. Ketukannya tiba-tiba berhenti. Lima menit lagi. Adikku mulai menangis.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Four minutes left. Grandpa held our hands. Three minutes left. The clock shook gently.",
+   "subtitle_id": "Empat menit lagi. Kakek menggenggam tangan kami. Tiga menit lagi. Jam itu bergetar pelan.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Two minutes left. Footsteps climbed the stairs. Slow... heavy... strangely familiar footsteps.",
+   "subtitle_id": "Dua menit lagi. Langkah kaki menaiki tangga. Langkah pelan... berat... terasa sangat familiar.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "One minute left. Grandpa stood up, smiling. Ten seconds left. The doorknob turned slowly.",
+   "subtitle_id": "Satu menit lagi. Kakek berdiri sambil tersenyum. Sepuluh detik lagi. Gagang pintu berputar pelan.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Five... four... three... two... one... ZERO. The bedroom door opened wide.",
+   "subtitle_id": "Lima... empat... tiga... dua... satu... NOL. Pintu kamar terbuka lebar.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Grandma stood there, holding a pot of soup. She had been away visiting family all winter.",
+   "subtitle_id": "Nenek berdiri di sana, membawa sepanci sup. Dia pergi mengunjungi keluarga sepanjang musim dingin.",
+   "style": "town",
+   "scene": "countdown-clock"
+  },
+  {
+   "line": "Grandpa laughed. \"I set it for her return.\" But tonight, the clock started counting... for me.",
+   "subtitle_id": "Kakek tertawa. \"Kusetel untuk kepulangannya.\" Tapi malam ini, jam itu mulai menghitung... untukku.",
+   "style": "town",
+   "scene": "countdown-clock"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

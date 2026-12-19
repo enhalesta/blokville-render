@@ -1,0 +1,158 @@
+{
+ "title": "Our Teacher's Chalk Draws by Itself!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "magic chalk",
+  "chalk draws by itself",
+  "school drama",
+  "teacher",
+  "classroom magic"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside magic-chalk",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside magic-chalk",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "At exactly 8:08, our teacher's chalk moves alone! Nobody touched it, not even our teacher.",
+   "subtitle_id": "Tepat pukul 08.08, kapur guru kami bergerak sendiri! Tak ada yang menyentuhnya, guru kami pun tidak.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "It floated up slowly and drew a sun. The sun smiled and winked at us.",
+   "subtitle_id": "Kapur itu melayang perlahan dan menggambar matahari. Matahari itu tersenyum dan mengedip pada kami.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Then a blue fish swam across the blackboard. Our whole class screamed, teacher froze completely.",
+   "subtitle_id": "Lalu seekor ikan biru berenang melintasi papan tulis. Seluruh kelas berteriak, guru membeku sepenuhnya.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Next, chalk drew a shiny red apple. The apple fell out, real and crunchy!",
+   "subtitle_id": "Berikutnya, kapur menggambar apel merah berkilau. Apel itu jatuh keluar, nyata dan renyah!",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "My friend caught it, took one bite. Teacher locked chalk inside her desk drawer.",
+   "subtitle_id": "Temanku menangkapnya, lalu menggigit sekali. Guru mengunci kapur di laci mejanya.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Three slow knocks came from inside drawer. Drawer opened, chalk flew out by itself.",
+   "subtitle_id": "Tiga ketukan pelan terdengar dari dalam laci. Laci terbuka, kapur terbang keluar sendiri.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "It drew rain cloud above teacher's desk. Real rain soaked only her papers, nobody else.",
+   "subtitle_id": "Kapur menggambar awan hujan di atas meja guru. Hujan sungguhan membasahi kertasnya saja, bukan yang lain.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "She opened umbrella, we all laughed loudly. Then chalk drew one hundred tiny butterflies.",
+   "subtitle_id": "Dia membuka payung, kami semua tertawa keras. Lalu kapur menggambar seratus kupu-kupu kecil.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Butterflies flew off board around our classroom. One landed softly right on teacher's nose.",
+   "subtitle_id": "Kupu-kupu terbang dari papan mengelilingi kelas kami. Satu hinggap lembut tepat di hidung guru.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "She sneezed, butterflies burst into golden stars. Suddenly chalk drew huge countdown: ten, nine...",
+   "subtitle_id": "Dia bersin, kupu-kupu meledak menjadi bintang emas. Tiba-tiba kapur menggambar hitung mundur besar: sepuluh, sembilan...",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "We hid under desks, hearts pounding fast. At zero, chalk drew giant birthday cake!",
+   "subtitle_id": "Kami bersembunyi di bawah meja, jantung berdebar kencang. Di angka nol, kapur menggambar kue ulang tahun raksasa!",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Teacher whispered softly, \"Today is my birthday.\" Chalk belonged to her first teacher, long ago.",
+   "subtitle_id": "Guru berbisik pelan, \"Hari ini ulang tahunku.\" Kapur itu milik guru pertamanya, dahulu kala.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "It always draws whatever she truly needs. Today, she needed friends, not another lesson.",
+   "subtitle_id": "Kapur itu selalu menggambar apa yang sungguh dia butuhkan. Hari ini, dia butuh teman, bukan pelajaran lain.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Cake became real, candles already burning bright. We sang together and shared warm cake.",
+   "subtitle_id": "Kue menjadi nyata, lilinnya sudah menyala terang. Kami bernyanyi bersama dan berbagi kue hangat.",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Teacher thanked the chalk, eyes shining brightly. Chalk wrote slowly, \"See you tomorrow, class.\"",
+   "subtitle_id": "Guru berterima kasih pada kapur, matanya berbinar terang. Kapur menulis perlahan, \"Sampai jumpa besok, kelas.\"",
+   "style": "town",
+   "scene": "magic-chalk"
+  },
+  {
+   "line": "Next morning, clock slowly reached 8:08 again. At exactly 8:08, our teacher's chalk moves alone!",
+   "subtitle_id": "Pagi berikutnya, jam perlahan mencapai 08.08 lagi. Tepat pukul 08.08, kapur guru kami bergerak sendiri!",
+   "style": "town",
+   "scene": "magic-chalk"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

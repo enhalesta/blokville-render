@@ -1,0 +1,105 @@
+{
+ "batch": "batch-04",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "soup-float",
+   "name": "01-soup-float",
+   "title": "Grandma's Soup Makes Everyone FLOAT!",
+   "theme": "family",
+   "voice_speed": "2.6",
+   "words": 240,
+   "est_dur_s": 51
+  },
+  {
+   "slot": 2,
+   "slug": "sleepy-float",
+   "name": "02-sleepy-float",
+   "title": "In This Town, Sleepy People FLOAT to School",
+   "theme": "town",
+   "voice_speed": "2.0",
+   "words": 231,
+   "est_dur_s": 54
+  },
+  {
+   "slot": 3,
+   "slug": "backward-footprints",
+   "name": "03-backward-footprints",
+   "title": "Never Follow the FOOTPRINTS That Walk Backwards",
+   "theme": "horror",
+   "voice_speed": "1.9",
+   "words": 222,
+   "est_dur_s": 59
+  },
+  {
+   "slot": 4,
+   "slug": "magic-chalk",
+   "name": "04-magic-chalk",
+   "title": "Our Teacher's Chalk Draws by Itself!",
+   "theme": "school",
+   "voice_speed": "2.1",
+   "words": 233,
+   "est_dur_s": 56
+  },
+  {
+   "slot": 5,
+   "slug": "dog-guk",
+   "name": "05-dog-guk",
+   "title": "My Dog Won't Stop Barking: GUK!",
+   "theme": "chant",
+   "voice_speed": "2.0",
+   "words": 177,
+   "est_dur_s": 47
+  },
+  {
+   "slot": 6,
+   "slug": "umbrella-rain",
+   "name": "06-umbrella-rain",
+   "title": "My Sister's Umbrella RAINS Inside the House!",
+   "theme": "family",
+   "voice_speed": "2.6",
+   "words": 240,
+   "est_dur_s": 51
+  },
+  {
+   "slot": 7,
+   "slug": "hug-tree",
+   "name": "07-hug-tree",
+   "title": "In This Town, Every Hug Plants a TREE",
+   "theme": "town",
+   "voice_speed": "2.0",
+   "words": 227,
+   "est_dur_s": 53
+  },
+  {
+   "slot": 8,
+   "slug": "countdown-clock",
+   "name": "08-countdown-clock",
+   "title": "The Clock in Grandpa's Room Counts DOWN",
+   "theme": "horror",
+   "voice_speed": "1.9",
+   "words": 219,
+   "est_dur_s": 58
+  },
+  {
+   "slot": 9,
+   "slug": "lost-found-tomorrow",
+   "name": "09-lost-found-tomorrow",
+   "title": "The Lost and Found Box Returns TOMORROW'S Things",
+   "theme": "school",
+   "voice_speed": "2.1",
+   "words": 232,
+   "est_dur_s": 56
+  },
+  {
+   "slot": 10,
+   "slug": "spoon-ting",
+   "name": "10-spoon-ting",
+   "title": "Grandpa's Spoon Won't Stop Tapping: TING!",
+   "theme": "chant",
+   "voice_speed": "2.0",
+   "words": 176,
+   "est_dur_s": 47
+  }
+ ]
+}

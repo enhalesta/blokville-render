@@ -1,0 +1,102 @@
+{
+ "title": "My Baby Sister's Hat Won't Stop Dancing: PAK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "dancing hat",
+  "baby sister hat",
+  "pak chant",
+  "chant trend",
+  "contagious dancing"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dancing-hat",
+   "lines": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside dancing-hat",
+   "lines": [
+    2,
+    5,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My baby sister's hat started dancing on her head. Pak! Pak! Pak! Before breakfast, that hat had danced 100 times already. Pak! Pak! Pak!",
+   "subtitle_id": "Topi adik bayiku mulai menari di kepalanya. Pak! Pak! Pak! Sebelum sarapan, topi itu sudah menari 100 kali. Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Mom clapped hands, Dad clapped knees, both laughing loudly. Pak! Pak! Pak! Brother clapped his lunchbox like a tiny drum. Pak! Pak! Pak!",
+   "subtitle_id": "Ibu bertepuk tangan, Ayah menepuk lutut, keduanya tertawa keras. Pak! Pak! Pak! Adik menepuk kotak makan seperti drum kecil. Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Grandma clapped slippers, Grandpa clapped his old hat. Pak! Pak! Pak! Soon every hat in Blokville was dancing happily. Pak! Pak! Pak!",
+   "subtitle_id": "Nenek menepuk sandal, Kakek menepuk topi lamanya. Pak! Pak! Pak! Segera setiap topi di Blokville menari gembira. Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Teacher's hat danced, Mayor's hat danced even faster. Pak! Pak! Pak! Nobody could stop clapping, not even during lunch. Pak! Pak! Pak!",
+   "subtitle_id": "Topi guru menari, topi Wali Kota menari lebih cepat. Pak! Pak! Pak! Tidak ada yang bisa berhenti bertepuk, bahkan saat makan siang. Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Sister giggled, her hat spun three times around. Pak! Pak! Pak! The cat clapped paws, the dog clapped ears. Pak! Pak! Pak!",
+   "subtitle_id": "Adik cekikikan, topinya berputar tiga kali. Pak! Pak! Pak! Kucing menepuk cakar, anjing menepuk telinga. Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Then baby sister yawned and hat stopped dancing. Pak... pak... pak... It only wanted a nap, one tiny quiet nap.",
+   "subtitle_id": "Lalu adik menguap dan topi berhenti menari. Pak... pak... pak... Topi itu hanya ingin tidur siang, satu tidur siang tenang.",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Mom rocked sister, hat slept, everyone whispered happily. But tomorrow morning, guess whose hat dances again?",
+   "subtitle_id": "Ibu mengayun adik, topi tidur, semua berbisik gembira. Tapi besok pagi, tebak topi siapa menari lagi?",
+   "style": "town",
+   "scene": "dancing-hat"
+  },
+  {
+   "line": "Pak! Pak! Pak! The whole town wakes up clapping! Clap clap, Blokville, dancing hat time, everybody clap together! Pak! Pak! Pak!",
+   "subtitle_id": "Pak! Pak! Pak! Seluruh kota bangun sambil bertepuk tangan! Tepuk tepuk, Blokville, waktu topi menari, semua bertepuk bersama! Pak! Pak! Pak!",
+   "style": "town",
+   "scene": "dancing-hat"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

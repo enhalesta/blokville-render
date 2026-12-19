@@ -1,0 +1,158 @@
+{
+ "title": "In This Town, Sleepy People FLOAT to School",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "sleepy people float",
+  "town rules",
+  "floating to school",
+  "yawn float",
+  "mayor traffic"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside sleepy-float",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside sleepy-float",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, sleepy people FLOAT to school! One yawn lifts you three blocks high.",
+   "subtitle_id": "Di kota ini, orang mengantuk MELAYANG ke sekolah! Satu nguapan mengangkatmu setinggi tiga blok.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Two yawns can carry you across the town. This morning, I yawned loudly before breakfast.",
+   "subtitle_id": "Dua nguapan bisa membawamu menyeberangi kota. Pagi ini, aku menguap keras sebelum sarapan.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "My feet slowly left the kitchen floor. Mom grabbed my ankle just in time.",
+   "subtitle_id": "Kakiku perlahan terangkat dari lantai dapur. Ibu menangkap pergelangan kakiku tepat waktu.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "She tied a red balloon around me. The balloon kept me from floating away.",
+   "subtitle_id": "Dia mengikatkan balon merah di tubuhku. Balon itu menahanku agar tidak melayang pergi.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Outside, sleepy neighbors drifted high over our street. A grandpa floated slowly past our mailbox.",
+   "subtitle_id": "Di luar, tetangga mengantuk melayang tinggi di atas jalan kami. Seorang kakek melayang perlahan melewati kotak surat kami.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "He was still holding his morning newspaper. My sister yawned and rose beside me.",
+   "subtitle_id": "Dia masih memegang koran paginya. Adikku menguap dan terangkat di sampingku.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "We floated toward school like slow kites. Below us, the mayor carefully directed floating traffic.",
+   "subtitle_id": "Kami melayang ke sekolah seperti layang-layang lambat. Di bawah kami, wali kota mengatur lalu lintas melayang dengan hati-hati.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "He shouted, keep left, sleepy citizens, please! Then the school bell rang very loudly.",
+   "subtitle_id": "Dia berteriak, tetap di kiri, warga mengantuk, tolong! Lalu bel sekolah berbunyi sangat keras.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Every floating kid suddenly dropped one inch. But nobody woke up completely, including me.",
+   "subtitle_id": "Setiap anak melayang tiba-tiba turun satu inci. Tapi tidak ada yang bangun sepenuhnya, termasuk aku.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Then I yawned again, totally by accident. I shot straight above the tall school roof.",
+   "subtitle_id": "Lalu aku menguap lagi, benar-benar tidak sengaja. Aku melesat lurus ke atas atap sekolah yang tinggi.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "My red balloon popped on the flagpole. Now nothing stopped me drifting even higher.",
+   "subtitle_id": "Balon merahku pecah kena tiang bendera. Sekarang tidak ada yang menghentikanku melayang lebih tinggi.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Teacher opened her window and waved urgently. She tossed me the official sleepy-time anchor.",
+   "subtitle_id": "Guru membuka jendelanya dan melambai dengan panik. Dia melemparkan jangkar waktu tidur resmi kepadaku.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "It was just a heavy school backpack. The heavy backpack pulled me down gently.",
+   "subtitle_id": "Ternyata itu hanya tas sekolah yang berat. Tas berat itu menarikku turun perlahan.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "I landed safely in my classroom chair. Everyone cheered like I planned it all.",
+   "subtitle_id": "Aku mendarat aman di kursi kelasku. Semua bersorak seolah aku merencanakan semuanya.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "Then teacher smiled and announced, pop quiz today! My eyes closed slowly from pure fear.",
+   "subtitle_id": "Lalu guru tersenyum dan mengumumkan, kuis dadakan hari ini! Mataku tertutup perlahan karena takut sekali.",
+   "style": "town",
+   "scene": "sleepy-float"
+  },
+  {
+   "line": "I started floating above my desk again. Tomorrow morning, I will yawn once again.",
+   "subtitle_id": "Aku mulai melayang di atas mejaku lagi. Besok pagi, aku akan menguap sekali lagi.",
+   "style": "town",
+   "scene": "sleepy-float"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

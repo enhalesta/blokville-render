@@ -1,0 +1,186 @@
+{
+ "title": "Grandpa's Hat FLIES Away When He Laughs!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa hat flies",
+  "laughing grandpa",
+  "flying hat",
+  "hat chase",
+  "funny family"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandpa-hat",
+   "lines": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside grandpa-hat",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa's hat FLIES away when laughing! A tiny giggle lifts it 1 inch.",
+   "subtitle_id": "Topi Kakek TERBANG saat dia tertawa! Cekikikan kecil mengangkatnya 1 inci.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "A huge laugh sends it 20 feet! Yesterday Grandpa told one silly joke.",
+   "subtitle_id": "Tawa besar menerbangkannya 20 kaki! Kemarin Kakek menceritakan satu lelucon konyol.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "'Why did chicken cross road?' he asked. He laughed before the answer came.",
+   "subtitle_id": "'Kenapa ayam menyeberang jalan?' tanyanya. Dia tertawa sebelum jawabannya keluar.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Whoosh! His hat flew over fence. Brother chased it across the garden.",
+   "subtitle_id": "Wus! Topinya terbang melewati pagar. Adik mengejarnya melintasi taman.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "The hat landed on neighbor's dog. Dog looked very proud and fancy.",
+   "subtitle_id": "Topinya mendarat di anjing tetangga. Anjingnya terlihat sangat bangga dan bergaya.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Grandpa laughed even harder seeing that. His spare hat flew away too!",
+   "subtitle_id": "Kakek tertawa lebih keras melihat itu. Topi cadangannya ikut terbang juga!",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Mom caught it with laundry basket. 'No more jokes!' Mom said laughing.",
+   "subtitle_id": "Ibu menangkapnya dengan keranjang cucian. 'Tidak ada lelucon lagi!' kata Ibu tertawa.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "But Grandma whispered another funny joke. Grandpa exploded laughing at breakfast table.",
+   "subtitle_id": "Tapi Nenek membisikkan lelucon lucu lain. Kakek meledak tertawa di meja sarapan.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "His hat hit ceiling, then chandelier. It spun there like tiny helicopter.",
+   "subtitle_id": "Topinya kena langit-langit, lalu lampu gantung. Topinya berputar seperti helikopter kecil.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Dad stood on chair reaching up. 'Got it!' Dad shouted, almost falling.",
+   "subtitle_id": "Ayah berdiri di kursi meraih ke atas. 'Dapat!' teriak Ayah, hampir jatuh.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Sister tied hat with 3 ribbons. 'Now it cannot escape,' she said.",
+   "subtitle_id": "Kakak mengikat topi dengan 3 pita. 'Sekarang topinya tidak bisa kabur,' katanya.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Grandpa giggled just a tiny bit. The ribbons stretched like rubber bands.",
+   "subtitle_id": "Kakek cekikikan sedikit saja. Pitanya meregang seperti karet gelang.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Then Grandma tickled Grandpa's ribs gently. HA HA HA! Ribbons snapped loudly!",
+   "subtitle_id": "Lalu Nenek menggelitik rusuk Kakek pelan. HA HA HA! Pitanya putus dengan keras!",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Hat zoomed out the open window. We chased it down our street.",
+   "subtitle_id": "Topinya melesat keluar jendela terbuka. Kami mengejarnya menyusuri jalan kami.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "It landed on Mayor's head perfectly. Mayor looked surprised, then very fancy.",
+   "subtitle_id": "Topinya mendarat sempurna di kepala Wali Kota. Wali Kota terkejut, lalu terlihat sangat bergaya.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "'Nice hat,' Mayor said, posing proudly. Grandpa laughed so hard he cried.",
+   "subtitle_id": "'Topi bagus,' kata Wali Kota berpose bangga. Kakek tertawa keras sampai menangis.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Mayor's own hat flew away too! Now laughing is contagious in Blokville.",
+   "subtitle_id": "Topi Wali Kota ikut terbang juga! Sekarang tertawa menular di Blokville.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Every laugh launches another flying hat. Our street looks like hat airport.",
+   "subtitle_id": "Setiap tawa meluncurkan topi terbang lain. Jalan kami terlihat seperti bandara topi.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Grandpa now wears helmet at breakfast. But yesterday, helmet started shaking slowly.",
+   "subtitle_id": "Kakek sekarang memakai helm saat sarapan. Tapi kemarin, helmnya mulai bergetar pelan.",
+   "style": "town",
+   "scene": "grandpa-hat"
+  },
+  {
+   "line": "Grandma smiled and told another joke. Hold your hats, Blokville, here goes!",
+   "subtitle_id": "Nenek tersenyum dan bercerita lelucon lain. Pegang topi kalian, Blokville, ini dia!",
+   "style": "town",
+   "scene": "grandpa-hat"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

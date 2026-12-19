@@ -1,0 +1,158 @@
+{
+ "title": "In This Town, Whistling Brings the MOON Closer",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "whistling moon",
+  "town rules",
+  "moon closer",
+  "midnight whistle",
+  "mayor"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside moon-whistle",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside moon-whistle",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, whistling brings the MOON closer! One soft whistle moves it 1 step.",
+   "subtitle_id": "Di kota ini, bersiul mendekatkan BULAN! Satu siulan pelan menggerakkannya 1 langkah.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "A loud whistle pulls it 100 steps! Last night, Brother whistled at bedtime quietly.",
+   "subtitle_id": "Siulan keras menariknya 100 langkah! Tadi malam, Adik bersiul pelan sebelum tidur.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "The moon peeked through his bedroom window. 'Too bright!' Brother shouted, covering his eyes.",
+   "subtitle_id": "Bulan mengintip lewat jendela kamarnya. 'Terlalu terang!' teriak Adik menutup mata.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Mom whistled back, pushing moon away slowly. It worked! Moon drifted back, step by step.",
+   "subtitle_id": "Ibu bersiul balik, mendorong bulan menjauh pelan. Berhasil! Bulan menjauh, langkah demi langkah.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Next morning, Mayor banned whistling after dark. 'No whistling past 8!' Mayor announced loudly.",
+   "subtitle_id": "Besok paginya, Wali Kota melarang bersiul setelah gelap. 'Tidak boleh bersiul lewat pukul 8!' umum Wali Kota keras.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "But Grandpa whistles when he waters plants. That evening, moon followed Grandpa home slowly.",
+   "subtitle_id": "Tapi Kakek bersiul saat menyiram tanaman. Sore itu, bulan mengikuti Kakek pulang pelan.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "It floated above his garden, glowing bright. His tomatoes grew 10 inches overnight, wow!",
+   "subtitle_id": "Bulan melayang di atas tamannya, bersinar terang. Tomatnya tumbuh 10 inci semalam, wah!",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Neighbors whistled for their own moonlight gardens. Soon 50 moons? No, one moon, confused.",
+   "subtitle_id": "Tetangga bersiul untuk taman cahaya bulan mereka. Segera 50 bulan? Tidak, satu bulan, kebingungan.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "It zigzagged across sky, left, right, left. Mayor called emergency town meeting that night.",
+   "subtitle_id": "Bulan berzigzag di langit, kiri, kanan, kiri. Wali Kota memanggil rapat darurat kota malam itu.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "'One whistle per family!' Mayor declared firmly. Grandma suggested whistling moon to dark places.",
+   "subtitle_id": "'Satu siulan per keluarga!' tegas Wali Kota. Nenek menyarankan bersiul bulan ke tempat gelap.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "We whistled moon over broken street lamp. The whole street glowed soft silver light.",
+   "subtitle_id": "Kami bersiul bulan ke atas lampu jalan rusak. Seluruh jalan bersinar cahaya perak lembut.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Lost cat found its way home safely. Then Brother whistled one tiny goodnight whistle.",
+   "subtitle_id": "Kucing hilang menemukan jalan pulang dengan selamat. Lalu Adik bersiul kecil selamat malam.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Moon dipped low, like saying goodnight back. Now Blokville schedules moonlight every single night.",
+   "subtitle_id": "Bulan turun rendah, seperti membalas selamat malam. Sekarang Blokville menjadwalkan cahaya bulan setiap malam.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Monday gardens, Tuesday streets, Wednesday library roof. Grandpa still whistles, but only before 8.",
+   "subtitle_id": "Senin taman, Selasa jalan, Rabu atap perpustakaan. Kakek masih bersiul, tapi hanya sebelum pukul 8.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Last night, somebody whistled at midnight though. Grandma wrote the moon schedule on fridge.",
+   "subtitle_id": "Tadi malam, seseorang bersiul tengah malam. Nenek menulis jadwal bulan di kulkas.",
+   "style": "town",
+   "scene": "moon-whistle"
+  },
+  {
+   "line": "Brother promised, no midnight whistles ever again. Moon is coming closer... who whistled that?",
+   "subtitle_id": "Adik berjanji, tidak bersiul tengah malam lagi. Bulan makin dekat... siapa yang bersiul itu?",
+   "style": "town",
+   "scene": "moon-whistle"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "title": "The Lost and Found Box Returns TOMORROW'S Things",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "lost and found box",
+  "tomorrow items",
+  "school drama",
+  "lost and found",
+  "teacher"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside lost-found-tomorrow",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside lost-found-tomorrow",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our lost-and-found box returned tomorrow's umbrella today! Its tag showed tomorrow's date, my name.",
+   "subtitle_id": "Kotak barang hilang kami mengembalikan payung besok hari ini! Labelnya menunjukkan tanggal besok, namaku.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "But I had not lost it yet. Outside, sky was sunny, no rain anywhere.",
+   "subtitle_id": "Padahal aku belum kehilangannya. Di luar, langit cerah, tak ada hujan di mana pun.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "My friend laughed and opened it indoors. Suddenly box rumbled and spat a red shoe.",
+   "subtitle_id": "Temanku tertawa dan membukanya di dalam ruangan. Tiba-tiba kotak bergemuruh dan memuntahkan sepatu merah.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "My sister stood there wearing both shoes. She checked her feet three times, screaming.",
+   "subtitle_id": "Saudaraku berdiri di sana memakai kedua sepatunya. Dia memeriksa kakinya tiga kali sambil berteriak.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Next came my friend's cracked glasses, tomorrow dated. His real glasses were perfect, unbroken, shiny.",
+   "subtitle_id": "Berikutnya kacamata retak temanku, berlabel besok. Kacamata aslinya sempurna, utuh, berkilau.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Teacher locked box with huge golden padlock. Three knocks echoed from inside locked box.",
+   "subtitle_id": "Guru mengunci kotak dengan gembok emas raksasa. Tiga ketukan bergema dari dalam kotak terkunci.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Padlock clicked open all by itself slowly. Out flew mayor's golden hat, still warm.",
+   "subtitle_id": "Gembok terbuka sendiri perlahan-lahan. Keluar topi emas wali kota, masih hangat.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Mayor was not visiting until tomorrow morning. Then box returned my muddy wet backpack.",
+   "subtitle_id": "Wali kota baru berkunjung besok pagi. Lalu kotak mengembalikan ranselku yang basah berlumpur.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "My real backpack stayed dry on my shoulder. Inside future backpack, notebook was completely soaked.",
+   "subtitle_id": "Ransel asliku tetap kering di bahuku. Di ransel masa depan, buku catatan basah kuyup.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "A note said, \"Tomorrow, avoid big puddle.\" Handwriting was mine, but I never wrote it.",
+   "subtitle_id": "Catatan berbunyi, \"Besok, hindari genangan besar.\" Tulisannya milikku, padahal aku tak pernah menulisnya.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Friend whispered, \"Box steals things from tomorrow.\" Keeping them makes tomorrow's losses happen for real.",
+   "subtitle_id": "Temanku berbisik, \"Kotak mencuri barang dari besok.\" Menyimpannya membuat kehilangan besok benar-benar terjadi.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "We had to return everything before bell. Umbrella, shoe, glasses, hat, backpack went back.",
+   "subtitle_id": "Kami harus mengembalikan semuanya sebelum bel. Payung, sepatu, kacamata, topi, ransel kembali masuk.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Box swallowed each item with happy burp. Last, note flipped over: \"Thank you, yesterday-me.\"",
+   "subtitle_id": "Kotak menelan tiap barang dengan sendawa gembira. Terakhir, catatan berbalik: \"Terima kasih, aku-yang-kemarin.\"",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Tomorrow came with heavy rain, exactly predicted. I opened umbrella, stayed dry all morning.",
+   "subtitle_id": "Besok datang hujan lebat, persis seperti diramalkan. Aku membuka payung, tetap kering sepanjang pagi.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "Sister kept shoes, friend's glasses stayed perfect. Mayor arrived wearing his golden hat proudly.",
+   "subtitle_id": "Saudaraku menjaga sepatunya, kacamata temanku tetap sempurna. Wali kota tiba memakai topi emasnya dengan bangga.",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  },
+  {
+   "line": "We had saved tomorrow by returning today. Then box returned tomorrow's umbrella today again!",
+   "subtitle_id": "Kami menyelamatkan besok dengan mengembalikan barang hari ini. Lalu kotak mengembalikan payung besok hari ini lagi!",
+   "style": "town",
+   "scene": "lost-found-tomorrow"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

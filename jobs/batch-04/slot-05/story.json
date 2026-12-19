@@ -1,0 +1,102 @@
+{
+ "title": "My Dog Won't Stop Barking: GUK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "barking dog",
+  "dog guk",
+  "chant trend",
+  "contagious barking",
+  "funny dog story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dog-guk",
+   "lines": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside dog-guk",
+   "lines": [
+    2,
+    5,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My dog Biscuit started barking at sunrise today. Guk! Guk! Guk! Before breakfast, he had barked one hundred times already. Guk! Guk! Guk!",
+   "subtitle_id": "Anjingku Biscuit mulai menggonggong saat matahari terbit hari ini. Guk! Guk! Guk! Sebelum sarapan, dia sudah menggonggong seratus kali. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "Mom tried covering her ears with two pillows. Guk! Guk! Guk! Dad barked back, and suddenly he couldn't stop. Guk! Guk! Guk!",
+   "subtitle_id": "Ibu mencoba menutup telinganya dengan dua bantal. Guk! Guk! Guk! Ayah menggonggong balik, dan tiba-tiba tak bisa berhenti. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "My brother filmed it and posted it online. Guk! Guk! Guk! By lunch, my whole class was barking together. Guk! Guk! Guk!",
+   "subtitle_id": "Abangku merekamnya lalu mengunggahnya ke internet. Guk! Guk! Guk! Saat makan siang, seluruh kelasku menggonggong bersama. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "Teacher opened her mouth and barked during math. Guk! Guk! Guk! The principal heard us and joined from hallway. Guk! Guk! Guk!",
+   "subtitle_id": "Guru membuka mulutnya dan menggonggong saat pelajaran matematika. Guk! Guk! Guk! Kepala sekolah mendengar kami dan ikut dari lorong. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "Soon every classroom echoed like a giant kennel. Guk! Guk! Guk! Parents outside the school gate started barking too. Guk! Guk! Guk!",
+   "subtitle_id": "Segera setiap kelas bergema seperti kandang raksasa. Guk! Guk! Guk! Para orang tua di gerbang sekolah ikut menggonggong. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "The baker, mailman, and bus driver joined in. Guk! Guk! Guk! By sunset, our whole town was barking nonstop. Guk! Guk! Guk!",
+   "subtitle_id": "Tukang roti, tukang pos, dan sopir bus bergabung. Guk! Guk! Guk! Saat matahari terbenam, seluruh kota kami menggonggong tanpa henti. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "Then Mayor Rosa arrived with a giant megaphone. Guk! Guk! Guk! She tried saying stop, but only barked louder. Guk! Guk! Guk!",
+   "subtitle_id": "Lalu Wali Kota Rosa datang membawa megafon raksasa. Guk! Guk! Guk! Dia mencoba bilang berhenti, tapi malah menggonggong lebih keras. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  },
+  {
+   "line": "Biscuit had only been answering his own echo! Guk! Guk! Guk! We stopped, he slept... then sunrise came again. Guk! Guk! Guk!",
+   "subtitle_id": "Ternyata Biscuit hanya menjawab gema suaranya sendiri! Guk! Guk! Guk! Kami berhenti, dia tidur... lalu matahari terbit lagi. Guk! Guk! Guk!",
+   "style": "town",
+   "scene": "dog-guk"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

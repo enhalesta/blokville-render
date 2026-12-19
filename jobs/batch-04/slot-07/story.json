@@ -1,0 +1,158 @@
+{
+ "title": "In This Town, Every Hug Plants a TREE",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "hug plants tree",
+  "town rules",
+  "golden apple tree",
+  "hug ban",
+  "mayor tree"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside hug-tree",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside hug-tree",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, every hug plants a TREE! One hug grows one tree in ten seconds.",
+   "subtitle_id": "Di kota ini, setiap pelukan menanam POHON! Satu pelukan menumbuhkan satu pohon dalam sepuluh detik.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Ten hugs can grow a whole forest. This morning, Mom hugged me before breakfast.",
+   "subtitle_id": "Sepuluh pelukan bisa menumbuhkan hutan utuh. Pagi ini, Ibu memelukku sebelum sarapan.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "A tiny apple tree popped through kitchen floor. Dad hugged Mom beside the kitchen sink.",
+   "subtitle_id": "Pohon apel kecil muncul menembus lantai dapur. Ayah memeluk Ibu di samping wastafel dapur.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "A tall pine tree blocked our doorway. We squeezed outside between scratchy green branches.",
+   "subtitle_id": "Pohon pinus tinggi menghalangi pintu kami. Kami berdesakan keluar di antara ranting hijau yang gatal.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Outside, neighbors hugged and trees kept popping. Grandma hugged Grandpa near the bus stop.",
+   "subtitle_id": "Di luar, tetangga berpelukan dan pohon terus bermunculan. Nenek memeluk Kakek dekat halte bus.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "A huge oak tree lifted the bench. My sister hugged her best friend happily.",
+   "subtitle_id": "Pohon ek raksasa mengangkat bangku itu. Adikku memeluk sahabatnya dengan gembira.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Two cherry trees bloomed over the sidewalk. Soon our whole street became a jungle.",
+   "subtitle_id": "Dua pohon ceri bermekaran di atas trotoar. Segera seluruh jalan kami menjadi hutan rimba.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "The mayor arrived with a giant chainsaw. He shouted, no hugging until further notice!",
+   "subtitle_id": "Wali kota datang membawa gergaji mesin raksasa. Dia berteriak, dilarang berpelukan sampai pemberitahuan berikutnya!",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "But a lost puppy looked very sad. I hugged the puppy without thinking twice.",
+   "subtitle_id": "Tapi anak anjing tersesat terlihat sangat sedih. Aku memeluk anak anjing itu tanpa pikir panjang.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "A golden tree burst through the pavement. Its branches dropped shiny golden apples everywhere.",
+   "subtitle_id": "Pohon emas meledak menembus trotoar. Rantingnya menjatuhkan apel emas mengkilap di mana-mana.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Everyone grabbed apples and hugged each other. Trees exploded across the town square instantly.",
+   "subtitle_id": "Semua mengambil apel dan saling berpelukan. Pohon bermunculan di seluruh alun-alun kota seketika.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "The mayor got trapped inside leafy branches. Then he hugged the tree trunk accidentally.",
+   "subtitle_id": "Wali kota terjebak di dalam ranting berdaun. Lalu dia tidak sengaja memeluk batang pohon.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Another tree grew and freed him gently. He laughed and cancelled the hug ban.",
+   "subtitle_id": "Pohon lain tumbuh dan membebaskannya perlahan. Dia tertawa dan membatalkan larangan berpelukan.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "Now Blokville sells golden apples every morning. Our street became the town's famous forest.",
+   "subtitle_id": "Sekarang Blokville menjual apel emas setiap pagi. Jalan kami menjadi hutan terkenal kota ini.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "But tonight, Mom tucked me into bed. She gave me one sleepy goodnight hug.",
+   "subtitle_id": "Tapi malam ini, Ibu menyelimutiku di tempat tidur. Dia memberiku satu pelukan selamat malam mengantuk.",
+   "style": "town",
+   "scene": "hug-tree"
+  },
+  {
+   "line": "A tiny tree grew through my blanket. Tomorrow, I will hug everyone again happily.",
+   "subtitle_id": "Pohon kecil tumbuh menembus selimutku. Besok, aku akan memeluk semua orang lagi dengan gembira.",
+   "style": "town",
+   "scene": "hug-tree"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

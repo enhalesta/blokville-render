@@ -1,0 +1,158 @@
+{
+ "title": "Grandma's Plant MOVES When Nobody Is Watching",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "moving plant",
+  "grandma plant",
+  "spooky story",
+  "plant moves",
+  "midnight plant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside moving-plant",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside moving-plant",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandma's plant MOVES when nobody is watching it. Every morning, it sits by the sunny window.",
+   "subtitle_id": "Tanaman Nenek BERGERAK saat tidak ada yang melihat. Setiap pagi, tanaman itu di dekat jendela cerah.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Every night, it inches closer to hallway. One inch Monday, two inches Tuesday night.",
+   "subtitle_id": "Setiap malam, tanaman itu merayap mendekati lorong. Satu inci Senin, dua inci Selasa malam.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "By Friday, it blocked Grandma's bedroom door. Grandma laughed, 'Plants love exploring, dear child.'",
+   "subtitle_id": "Hari Jumat, tanaman itu menghalangi pintu kamar Nenek. Nenek tertawa, 'Tanaman suka menjelajah, sayang.'",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "I marked its pot with white chalk. Next morning, chalk line was 10 inches away.",
+   "subtitle_id": "Aku menandai potnya dengan kapur putih. Besok paginya, garis kapur berjarak 10 inci.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Tiny muddy footprints crossed the kitchen floor. Footprints shaped like tiny green leaves, everywhere.",
+   "subtitle_id": "Jejak kaki berlumpur kecil melintasi lantai dapur. Jejaknya berbentuk daun hijau kecil, di mana-mana.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "That night, I hid behind the couch. At midnight, the plant slowly stretched upward.",
+   "subtitle_id": "Malam itu, aku bersembunyi di belakang sofa. Tengah malam, tanaman itu meregang ke atas pelan.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Two leaves became arms, waving very slowly. Roots became feet, tip, tap, tip, tap.",
+   "subtitle_id": "Dua daun menjadi lengan, melambai sangat pelan. Akar menjadi kaki, tip, tap, tip, tap.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "It walked to the fridge, opened it. It drank Grandma's lemonade, all of it!",
+   "subtitle_id": "Tanaman itu berjalan ke kulkas, membukanya. Tanaman itu meminum limun Nenek, semuanya!",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Then it watered itself at kitchen sink. I sneezed. The plant froze instantly, terrified.",
+   "subtitle_id": "Lalu tanaman itu menyiram dirinya di wastafel dapur. Aku bersin. Tanaman itu membeku seketika, ketakutan.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "One leaf waved at me, very shyly. 'I only wanted lemonade,' it whispered softly.",
+   "subtitle_id": "Satu daun melambai padaku, sangat malu-malu. 'Aku hanya ingin limun,' bisiknya pelan.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Morning came, plant sat by window again. Grandma winked. 'Thirsty night, was it, dear?'",
+   "subtitle_id": "Pagi datang, tanaman duduk di jendela lagi. Nenek mengedip. 'Malam yang haus, ya, sayang?'",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Now we leave lemonade beside its pot. Every morning, glass is empty, plant smiling.",
+   "subtitle_id": "Sekarang kami meninggalkan limun di samping potnya. Setiap pagi, gelasnya kosong, tanaman tersenyum.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "But last night, two glasses disappeared completely. And muddy leaf footprints led upstairs slowly.",
+   "subtitle_id": "Tapi tadi malam, dua gelas hilang sepenuhnya. Dan jejak daun berlumpur menuju lantai atas pelan.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Grandma, how many plants do you have? Grandma counted plants: one, two, three, four.",
+   "subtitle_id": "Nenek, berapa tanaman yang Nenek punya? Nenek menghitung tanaman: satu, dua, tiga, empat.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "Yesterday there were only three plants here. The fourth plant wore Grandma's reading glasses.",
+   "subtitle_id": "Kemarin hanya ada tiga tanaman di sini. Tanaman keempat memakai kacamata baca Nenek.",
+   "style": "town",
+   "scene": "moving-plant"
+  },
+  {
+   "line": "It pretended reading newspaper, upside down, badly. Behind us, something green whispered, 'Goodnight...'",
+   "subtitle_id": "Tanaman itu pura-pura membaca koran, terbalik, buruk sekali. Di belakang kami, sesuatu hijau berbisik, 'Selamat malam...'",
+   "style": "town",
+   "scene": "moving-plant"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

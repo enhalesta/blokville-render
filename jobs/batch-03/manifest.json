@@ -1,0 +1,65 @@
+{
+ "batch": "batch-03",
+ "videos": [
+  {
+   "slot": 5,
+   "slug": "knocking-cat",
+   "name": "05-knocking-cat",
+   "title": "The Neighbor's Cat Won't Stop Knocking: TOK!",
+   "theme": "chant",
+   "voice_speed": "2.0",
+   "words": 179,
+   "est_dur_s": 48
+  },
+  {
+   "slot": 6,
+   "slug": "grandpa-hat",
+   "name": "06-grandpa-hat",
+   "title": "Grandpa's Hat FLIES Away When He Laughs!",
+   "theme": "family",
+   "voice_speed": "2.6",
+   "words": 248,
+   "est_dur_s": 52
+  },
+  {
+   "slot": 7,
+   "slug": "moon-whistle",
+   "name": "07-moon-whistle",
+   "title": "In This Town, Whistling Brings the MOON Closer",
+   "theme": "town",
+   "voice_speed": "2.0",
+   "words": 229,
+   "est_dur_s": 54
+  },
+  {
+   "slot": 8,
+   "slug": "moving-plant",
+   "name": "08-moving-plant",
+   "title": "Grandma's Plant MOVES When Nobody Is Watching",
+   "theme": "horror",
+   "voice_speed": "1.9",
+   "words": 230,
+   "est_dur_s": 61
+  },
+  {
+   "slot": 9,
+   "slug": "whisper-spelling",
+   "name": "09-whisper-spelling",
+   "title": "The Spelling Bee Trophy WHISPERS the Answers",
+   "theme": "school",
+   "voice_speed": "2.1",
+   "words": 253,
+   "est_dur_s": 61
+  },
+  {
+   "slot": 10,
+   "slug": "dancing-hat",
+   "name": "10-dancing-hat",
+   "title": "My Baby Sister's Hat Won't Stop Dancing: PAK!",
+   "theme": "chant",
+   "voice_speed": "2.0",
+   "words": 170,
+   "est_dur_s": 45
+  }
+ ]
+}

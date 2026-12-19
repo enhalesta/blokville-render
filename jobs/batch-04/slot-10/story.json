@@ -1,0 +1,102 @@
+{
+ "title": "Grandpa's Spoon Won't Stop Tapping: TING!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa spoon",
+  "spoon ting",
+  "chant trend",
+  "contagious tapping",
+  "funny grandpa story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside spoon-ting",
+   "lines": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside spoon-ting",
+   "lines": [
+    2,
+    5,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa's spoon started tapping his soup bowl tonight. Ting! Ting! Ting! Before dinner ended, it tapped one hundred times. Ting! Ting! Ting!",
+   "subtitle_id": "Sendok Kakek mulai mengetuk mangkuk supnya malam ini. Ting! Ting! Ting! Sebelum makan malam selesai, sendok itu mengetuk seratus kali. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "Grandma grabbed the spoon, but her fingers tapped. Ting! Ting! Ting! Mom tapped the table and couldn't stop either. Ting! Ting! Ting!",
+   "subtitle_id": "Nenek memegang sendoknya, tapi jarinya ikut mengetuk. Ting! Ting! Ting! Ibu mengetuk meja dan juga tak bisa berhenti. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "My sister filmed Grandpa and posted it online. Ting! Ting! Ting! By morning, my whole class was tapping pencils. Ting! Ting! Ting!",
+   "subtitle_id": "Kakak perempuanku merekam Kakek dan mengunggahnya ke internet. Ting! Ting! Ting! Pagi harinya, seluruh kelasku mengetuk-ngetuk pensil. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "Teacher tapped the whiteboard throughout our math lesson. Ting! Ting! Ting! The principal tapped along outside our classroom door. Ting! Ting! Ting!",
+   "subtitle_id": "Guru mengetuk papan tulis sepanjang pelajaran matematika kami. Ting! Ting! Ting! Kepala sekolah ikut mengetuk di luar pintu kelas. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "Soon every classroom sounded like a spoon orchestra. Ting! Ting! Ting! Parents at the school gate tapped their keys. Ting! Ting! Ting!",
+   "subtitle_id": "Segera setiap kelas terdengar seperti orkestra sendok. Ting! Ting! Ting! Orang tua di gerbang sekolah mengetuk kunci mereka. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "The baker, mailman, and bus driver tapped too. Ting! Ting! Ting! By sunset, our whole town was tapping nonstop. Ting! Ting! Ting!",
+   "subtitle_id": "Tukang roti, tukang pos, dan sopir bus ikut mengetuk. Ting! Ting! Ting! Saat matahari terbenam, seluruh kota kami mengetuk tanpa henti. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "Then Mayor Rosa arrived holding a golden spoon. Ting! Ting! Ting! She tried saying stop, but tapped even louder. Ting! Ting! Ting!",
+   "subtitle_id": "Lalu Wali Kota Rosa datang membawa sendok emas. Ting! Ting! Ting! Dia mencoba bilang berhenti, tapi mengetuk lebih keras. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  },
+  {
+   "line": "Twist: Grandpa's spoon was tapping Morse code warnings! Ting! Ting! Ting! It spelled: soup's ready... then dinner started again. Ting! Ting! Ting!",
+   "subtitle_id": "Ternyata sendok Kakek mengetuk peringatan kode Morse! Ting! Ting! Ting! Bunyinya: sup sudah siap... lalu makan malam mulai lagi. Ting! Ting! Ting!",
+   "style": "town",
+   "scene": "spoon-ting"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

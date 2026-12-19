@@ -1,0 +1,102 @@
+{
+ "title": "The Neighbor's Cat Won't Stop Knocking: TOK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "knocking cat",
+  "cat tok",
+  "chant trend",
+  "neighbor cat",
+  "contagious knocking"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside knocking-cat",
+   "lines": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside knocking-cat",
+   "lines": [
+    2,
+    5,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The neighbor's cat started knocking on our door this morning. Tok! Tok! Tok! Before breakfast, that cat had knocked 100 times already. Tok! Tok! Tok!",
+   "subtitle_id": "Kucing tetangga mulai mengetuk pintu kami pagi ini. Tok! Tok! Tok! Sebelum sarapan, kucing itu sudah mengetuk 100 kali. Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Mom knocked the table, Dad knocked his knees, both smiling. Tok! Tok! Tok! My sister knocked her lunchbox like a tiny door. Tok! Tok! Tok!",
+   "subtitle_id": "Ibu mengetuk meja, Ayah mengetuk lutut, keduanya tersenyum. Tok! Tok! Tok! Kakakku mengetuk kotak makan seperti pintu kecil. Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Grandpa knocked his cane on the wooden floor happily. Tok! Tok! Tok! Soon our whole street was knocking doors and windows. Tok! Tok! Tok!",
+   "subtitle_id": "Kakek mengetuk tongkatnya di lantai kayu dengan gembira. Tok! Tok! Tok! Segera seluruh jalan kami mengetuk pintu dan jendela. Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "The mailman knocked mailboxes, the teacher knocked classroom desks. Tok! Tok! Tok! Even Mayor knocked the town hall bell three times. Tok! Tok! Tok!",
+   "subtitle_id": "Tukang pos mengetuk kotak surat, guru mengetuk meja kelas. Tok! Tok! Tok! Bahkan Wali Kota mengetuk lonceng balai kota tiga kali. Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Nobody could stop knocking, not even at lunchtime. Tok! Tok! Tok! Brother knocked his helmet, sister knocked her shoes. Tok! Tok! Tok!",
+   "subtitle_id": "Tidak ada yang bisa berhenti mengetuk, bahkan saat makan siang. Tok! Tok! Tok! Adik mengetuk helmnya, kakak mengetuk sepatunya. Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Then the cat finally stopped and looked at us. Tok... tok... tok... It only wanted breakfast, one tiny bowl of milk.",
+   "subtitle_id": "Lalu kucing akhirnya berhenti dan menatap kami. Tok... tok... tok... Kucing itu hanya ingin sarapan, satu mangkuk kecil susu.",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Mom gave milk, cat drank, everyone sighed happily together. But tomorrow morning, guess who knocks again at six?",
+   "subtitle_id": "Ibu memberi susu, kucing minum, semua menghela napas gembira. Tapi besok pagi, tebak siapa mengetuk lagi pukul enam?",
+   "style": "town",
+   "scene": "knocking-cat"
+  },
+  {
+   "line": "Tok! Tok! Tok! The whole town wakes up knocking! Knock knock, Blokville, breakfast time, everybody knock together! Tok! Tok! Tok!",
+   "subtitle_id": "Tok! Tok! Tok! Seluruh kota bangun sambil mengetuk! Tok tok, Blokville, waktu sarapan, semua mengetuk bersama! Tok! Tok! Tok!",
+   "style": "town",
+   "scene": "knocking-cat"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

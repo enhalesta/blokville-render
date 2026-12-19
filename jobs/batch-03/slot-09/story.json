@@ -1,0 +1,158 @@
+{
+ "title": "The Spelling Bee Trophy WHISPERS the Answers",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "spelling bee trophy",
+  "whispering trophy",
+  "school drama",
+  "spelling bee",
+  "teacher"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside whisper-spelling",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside whisper-spelling",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The spelling bee trophy WHISPERS answers to students! It sits in our classroom, golden, shiny, silent.",
+   "subtitle_id": "Piala lomba eja MEMBISIKKAN jawaban ke siswa! Piala itu di kelas kami, emas, berkilau, diam.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Until spelling tests begin, then it whispers. 'P-H-O-T-O,' it whispered to Maya yesterday.",
+   "subtitle_id": "Sampai tes eja dimulai, lalu piala berbisik. 'P-H-O-T-O,' bisiknya ke Maya kemarin.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Maya spelled it perfectly, teacher looked suspicious. Next word, trophy whispered again, even louder.",
+   "subtitle_id": "Maya mengejanya sempurna, guru terlihat curiga. Kata berikutnya, piala berbisik lagi, lebih keras.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "'D-I-N-O-S-A-U-R,' echoed across quiet classroom walls. Teacher picked up trophy, listened very carefully.",
+   "subtitle_id": "'D-I-N-O-S-A-U-R,' bergema di dinding kelas sunyi. Guru mengangkat piala, mendengarkan sangat hati-hati.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "'Who taught you spelling?' teacher asked trophy. Trophy whispered, '50 years of spelling bees.'",
+   "subtitle_id": "'Siapa mengajarimu mengeja?' tanya guru ke piala. Piala berbisik, '50 tahun lomba eja.'",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "'I memorized every winning word, every year.' Principal wanted trophy locked in office closet.",
+   "subtitle_id": "'Aku menghafal setiap kata pemenang, setiap tahun.' Kepala sekolah ingin piala dikunci di lemari kantor.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "But trophy whispered principal's childhood spelling mistake. 'B-A-N-A-N-A, you wrote banana wrong, remember?'",
+   "subtitle_id": "Tapi piala membisikkan kesalahan eja masa kecil kepala sekolah. 'B-A-N-A-N-A, Anda menulis pisang salah, ingat?'",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Principal blushed redder than classroom apples, wow. 'Trophy stays,' principal announced very quickly then.",
+   "subtitle_id": "Kepala sekolah memerah lebih merah dari apel kelas, wah. 'Piala tetap di sini,' umum kepala sekolah sangat cepat.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Now trophy helps only after we try. First we spell, then trophy whispers corrections.",
+   "subtitle_id": "Sekarang piala membantu hanya setelah kami mencoba. Pertama kami mengeja, lalu piala membisikkan koreksi.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "My spelling improved from 40 to 95. Maya won spelling bee, trophy cheered quietly.",
+   "subtitle_id": "Ejaanku membaik dari 40 menjadi 95. Maya memenangkan lomba eja, piala bersorak pelan.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "'You earned it,' trophy whispered, proud, golden. Teacher gave trophy its own tiny desk.",
+   "subtitle_id": "'Kamu pantas mendapatkannya,' bisik piala, bangga, emas. Guru memberi piala meja kecilnya sendiri.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "It wears reading glasses during spelling tests. Tomorrow's test word is 'supercalifragilistic,' apparently, help.",
+   "subtitle_id": "Piala memakai kacamata baca saat tes eja. Kata tes besok 'supercalifragilistic,' rupanya, tolong.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Trophy is already whispering... can you hear? Trophy also whispers during geography tests sometimes.",
+   "subtitle_id": "Piala sudah berbisik... bisa kamu dengar? Piala juga berbisik saat tes geografi kadang-kadang.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "'Capital of France is Paris,' it whispered. Teacher pretended not hearing, smiling at window.",
+   "subtitle_id": "'Ibu kota Prancis adalah Paris,' bisiknya. Guru pura-pura tidak dengar, tersenyum ke jendela.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "We studied harder, trophy whispered less often. 'Proud of you,' trophy whispered after finals.",
+   "subtitle_id": "Kami belajar lebih giat, piala lebih jarang berbisik. 'Bangga padamu,' bisik piala setelah ujian akhir.",
+   "style": "town",
+   "scene": "whisper-spelling"
+  },
+  {
+   "line": "Everyone clapped for trophy, our golden teacher. S-U-P-E-R... wait, that is cheating, trophy!",
+   "subtitle_id": "Semua bertepuk untuk piala, guru emas kami. S-U-P-E-R... tunggu, itu curang, piala!",
+   "style": "town",
+   "scene": "whisper-spelling"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

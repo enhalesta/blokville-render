@@ -1,0 +1,10 @@
+{
+ "slot": 8,
+ "slug": "countdown-clock",
+ "name": "08-countdown-clock",
+ "title": "The Clock in Grandpa's Room Counts DOWN",
+ "theme": "horror",
+ "voice_speed": "1.9",
+ "words": 219,
+ "est_dur_s": 58
+}
