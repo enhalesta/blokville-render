@@ -1,0 +1,10 @@
+node_modules/
+engine/node_modules/
+engine/out/
+engine/stills/
+engine/voice/cache/
+dist/
+history-ci.json
+.env
+*.mp4
+!jobs/**/voice/voice.mp3
