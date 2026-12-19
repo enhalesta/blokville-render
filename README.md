@@ -77,7 +77,7 @@ Opsi workflow: `slots` (mis. `1,3,5` untuk render ulang sebagian),
 ## Suara (TTS) dan secret
 
 - Default `voice=runner`: TTS gratis Aria (`msedge-tts`) dibuat di runner,
-  butuh internet, **tanpa API key**. Kecepatan per tema sama dengan lokal.
+  butuh internet, **tanpa API key**. **Kecepatan narasi NORMAL** (keputusan pengguna 2026-12-19, mulai pengulangan batch-03/04): `SPEED=1.0` di `render-one.sh`, tanpa percepatan rate TTS dan tanpa atempo, jeda antarbaris 0,15 dtk, durasi video boleh 60–90 detik. Timing caption kata Inggris + subtitle Indonesia dibuat `voice.mjs` dari audio normal itu, jadi tetap sinkron; timing scene mengikuti durasi suara. `pack-batch.py` mencatat `voice_speed: 1.0` semua tema di meta/manifest. Pipeline lokal lama (`produce.py`) tidak diubah.
   Risiko: layanan Edge TTS kadang membatasi IP datacenter; script mengulang
   3×. Kalau tetap gagal, pakai mode berikutnya.
 - `voice=prepacked`: audio dibuat dulu di VM Muse, lalu

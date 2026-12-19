@@ -2,12 +2,52 @@
  "batch": "batch-03",
  "videos": [
   {
+   "slot": 1,
+   "slug": "shoes-honks",
+   "name": "01-shoes-honks",
+   "title": "My Brother's Shoes HONK With Every Step!",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 243,
+   "est_dur_s": 51
+  },
+  {
+   "slot": 2,
+   "slug": "birthday-brick",
+   "name": "02-birthday-brick",
+   "title": "In This Town, Every Birthday Adds a BRICK to Your Cake",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 232,
+   "est_dur_s": 55
+  },
+  {
+   "slot": 3,
+   "slug": "ringing-photo",
+   "name": "03-ringing-photo",
+   "title": "Never Answer the PHOTO That Rings at 3 AM",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 243,
+   "est_dur_s": 65
+  },
+  {
+   "slot": 4,
+   "slug": "plant-door",
+   "name": "04-plant-door",
+   "title": "Our Class Plant Grew a Tiny DOOR Overnight",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 237,
+   "est_dur_s": 57
+  },
+  {
    "slot": 5,
    "slug": "knocking-cat",
    "name": "05-knocking-cat",
    "title": "The Neighbor's Cat Won't Stop Knocking: TOK!",
    "theme": "chant",
-   "voice_speed": "2.0",
+   "voice_speed": "1.0",
    "words": 179,
    "est_dur_s": 48
   },
@@ -17,7 +57,7 @@
    "name": "06-grandpa-hat",
    "title": "Grandpa's Hat FLIES Away When He Laughs!",
    "theme": "family",
-   "voice_speed": "2.6",
+   "voice_speed": "1.0",
    "words": 248,
    "est_dur_s": 52
   },
@@ -27,7 +67,7 @@
    "name": "07-moon-whistle",
    "title": "In This Town, Whistling Brings the MOON Closer",
    "theme": "town",
-   "voice_speed": "2.0",
+   "voice_speed": "1.0",
    "words": 229,
    "est_dur_s": 54
   },
@@ -37,7 +77,7 @@
    "name": "08-moving-plant",
    "title": "Grandma's Plant MOVES When Nobody Is Watching",
    "theme": "horror",
-   "voice_speed": "1.9",
+   "voice_speed": "1.0",
    "words": 230,
    "est_dur_s": 61
   },
@@ -47,7 +87,7 @@
    "name": "09-whisper-spelling",
    "title": "The Spelling Bee Trophy WHISPERS the Answers",
    "theme": "school",
-   "voice_speed": "2.1",
+   "voice_speed": "1.0",
    "words": 253,
    "est_dur_s": 61
   },
@@ -57,7 +97,7 @@
    "name": "10-dancing-hat",
    "title": "My Baby Sister's Hat Won't Stop Dancing: PAK!",
    "theme": "chant",
-   "voice_speed": "2.0",
+   "voice_speed": "1.0",
    "words": 170,
    "est_dur_s": 45
   }

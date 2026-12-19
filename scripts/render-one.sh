@@ -39,14 +39,13 @@ if [ "$VOICE" = "prepacked" ]; then
   echo "voice: prepacked dari folder job"
 else
   # TTS gratis Aria (msedge-tts) butuh internet, tanpa API key.
-  # Kecepatan per tema sama dengan produce.py.
-  case "$THEME" in
-    family) SPEED=2.6;; town) SPEED=2.0;; horror) SPEED=1.9;;
-    school) SPEED=2.1;; chant) SPEED=2.0;; *) SPEED=2.0;;
-  esac
+  # Keputusan pengguna 2026-12-19: kecepatan video DAN narasi NORMAL.
+  # SPEED=1.0 = tanpa percepatan rate TTS dan tanpa atempo; durasi boleh 60-90 dtk.
+  # Timing caption/subtitle dibuat voice.mjs dari audio normal ini, jadi tetap sinkron.
+  SPEED=1.0
   rm -f voice/voice.mp3 voice/timing.json voice/mouth.json
   for try in 1 2 3; do
-    if node voice.mjs make --provider free --pause 0.08 --speed "$SPEED"; then break; fi
+    if node voice.mjs make --provider free --pause 0.15 --speed "$SPEED"; then break; fi
     echo "voice gagal (percobaan $try/3), ulangi..."; sleep $((try * 10))
     [ "$try" = 3 ] && { echo "voice gagal 3x — coba mode prepacked" >&2; exit 1; }
   done

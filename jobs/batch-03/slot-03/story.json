@@ -1,0 +1,158 @@
+{
+ "title": "Never Answer the PHOTO That Rings at 3 AM",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "ringing photo",
+  "3 am photo",
+  "spooky story",
+  "grandma photo",
+  "midnight ring"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside ringing-photo",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside ringing-photo",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Never answer the PHOTO that rings at 3 AM. In Grandma's hallway hangs one old black-and-white photo.",
+   "subtitle_id": "Jangan jawab FOTO yang berdering pukul 3 pagi. Di lorong Nenek tergantung satu foto hitam-putih lama.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Every night at 3, it rings softly. Ring... ring... ring... from inside the frame.",
+   "subtitle_id": "Setiap malam pukul 3, foto itu berdering pelan. Kring... kring... kring... dari dalam bingkainya.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Grandma warned me, 'Never answer that photo, dear.' 'Who is calling?' I whispered one night.",
+   "subtitle_id": "Nenek memperingatkanku, 'Jangan jawab foto itu, sayang.' 'Siapa yang menelepon?' bisikku suatu malam.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Grandma shook her head very, very slowly. 'Someone who misses being alive,' she said.",
+   "subtitle_id": "Nenek menggeleng sangat, sangat pelan. 'Seseorang yang rindu hidup,' katanya.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Last Friday, I stayed at Grandma's house. At 2:59, the hallway went completely silent.",
+   "subtitle_id": "Jumat lalu, aku menginap di rumah Nenek. Pukul 2:59, lorong menjadi benar-benar senyap.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Even the clock stopped ticking that minute. Then, ring... ring... ring... from the photo.",
+   "subtitle_id": "Bahkan jam berhenti berdetak menit itu. Lalu, kring... kring... kring... dari foto itu.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "The man in photo turned his head. Yesterday, he faced left. Tonight, facing me.",
+   "subtitle_id": "Pria di foto memutar kepalanya. Kemarin, dia menghadap kiri. Malam ini, menghadapku.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "His hand lifted, holding an old telephone. Ring... ring... louder, closer, right behind glass.",
+   "subtitle_id": "Tangannya terangkat, memegang telepon lama. Kring... kring... lebih keras, lebih dekat, di balik kaca.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "I covered my ears and counted 100. At 100, the ringing suddenly stopped completely.",
+   "subtitle_id": "Aku menutup telinga dan menghitung sampai 100. Di hitungan 100, deringnya tiba-tiba berhenti total.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Then a whisper came through the frame. 'Wrong number,' whispered the man, smiling sadly.",
+   "subtitle_id": "Lalu bisikan terdengar lewat bingkainya. 'Salah sambung,' bisik pria itu, tersenyum sedih.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Morning came, Grandma made hot chocolate calmly. 'Did he call?' Grandma asked, already knowing.",
+   "subtitle_id": "Pagi datang, Nenek membuat cokelat panas dengan tenang. 'Dia menelepon?' tanya Nenek, sudah tahu jawabannya.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "I nodded. 'He said wrong number, Grandma.' Grandma smiled. 'He always says that, dear.'",
+   "subtitle_id": "Aku mengangguk. 'Dia bilang salah sambung, Nek.' Nenek tersenyum. 'Dia selalu bilang begitu, sayang.'",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "'That is your great-grandpa, checking on us.' Tonight at 3, the photo rings again.",
+   "subtitle_id": "'Itu kakek buyutmu, mengecek keadaan kita.' Malam ini pukul 3, foto itu berdering lagi.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "Should I answer, just once, very quietly? The hallway light flickered three times, then died.",
+   "subtitle_id": "Haruskah kujawab, sekali saja, sangat pelan? Lampu lorong berkedip tiga kali, lalu mati.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "My shadow stood still, but photo shadow moved. Grandma slept peacefully, unaware of everything happening tonight.",
+   "subtitle_id": "Bayanganku diam, tapi bayangan foto bergerak. Nenek tidur nyenyak, tidak tahu apa pun malam ini.",
+   "style": "town",
+   "scene": "ringing-photo"
+  },
+  {
+   "line": "I wrote 'wrong number' on sticky note. Ring... ring... ring... he is waiting still.",
+   "subtitle_id": "Aku menulis 'salah sambung' di catatan tempel. Kring... kring... kring... dia masih menunggu.",
+   "style": "town",
+   "scene": "ringing-photo"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -4,7 +4,7 @@
  "name": "07-moon-whistle",
  "title": "In This Town, Whistling Brings the MOON Closer",
  "theme": "town",
- "voice_speed": "2.0",
+ "voice_speed": "1.0",
  "words": 229,
  "est_dur_s": 54
 }

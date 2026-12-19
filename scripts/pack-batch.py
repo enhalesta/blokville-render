@@ -24,8 +24,9 @@ HOME = Path.home()
 PROD = HOME / "workspace/roblox-production"
 FARM = Path(__file__).resolve().parent.parent
 
-# Kecepatan TTS per tema, sama persis dengan produce.py voice()
-VOICE_SPEED = {"family": "2.6", "town": "2.0", "horror": "1.9", "school": "2.1", "chant": "2.0"}
+# Keputusan pengguna 2026-12-19: narasi kecepatan NORMAL (1.0, tanpa atempo),
+# durasi boleh 60-90 dtk. Berlaku semua tema; render-one.sh juga SPEED=1.0.
+VOICE_SPEED = {"family": "1.0", "town": "1.0", "horror": "1.0", "school": "1.0", "chant": "1.0"}
 
 
 def load_produce(batch):

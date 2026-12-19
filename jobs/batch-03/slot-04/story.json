@@ -1,0 +1,158 @@
+{
+ "title": "Our Class Plant Grew a Tiny DOOR Overnight",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "class plant door",
+  "tiny door",
+  "school drama",
+  "plant door",
+  "teacher"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside plant-door",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside plant-door",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our class plant grew a tiny DOOR overnight! Yesterday it was normal, green, boring, quiet.",
+   "subtitle_id": "Tanaman kelas kami menumbuhkan PINTU kecil semalam! Kemarin tanaman itu normal, hijau, membosankan, diam.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "This morning, a golden door appeared, glowing softly. It was only 3 inches tall, exactly.",
+   "subtitle_id": "Pagi ini, pintu emas muncul, bersinar lembut. Tingginya hanya 3 inci, tepat sekali.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Our teacher said, 'Nobody touch that door.' But the door knocked, knock, knock, knock, twice.",
+   "subtitle_id": "Guru kami bilang, 'Tidak ada yang menyentuh pintu itu.' Tapi pintunya mengetuk, tok, tok, tok, dua kali.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "From inside the plant! Everyone gasped loudly. A tiny voice squeaked, 'Homework delivery, please open!'",
+   "subtitle_id": "Dari dalam tanaman! Semua terkesiap keras. Suara kecil mencicit, 'Pengiriman PR, tolong buka!'",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Teacher opened door with one careful finger. Out marched 30 tiny homework helpers, carrying pencils.",
+   "subtitle_id": "Guru membuka pintu dengan satu jari hati-hati. Keluar 30 penolong PR kecil, membawa pensil.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "They wore leaf hats and acorn shoes. 'We live inside plants,' their leader explained.",
+   "subtitle_id": "Mereka memakai topi daun dan sepatu biji ek. 'Kami tinggal di dalam tanaman,' jelas pemimpin mereka.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "'Your class watered us every single day.' 'So today, we help with math homework.'",
+   "subtitle_id": "'Kelas kalian menyiram kami setiap hari.' 'Jadi hari ini, kami membantu PR matematika.'",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Tiny helpers solved problems on tiny leaf papers. But they only knew plant math, apparently.",
+   "subtitle_id": "Penolong kecil menyelesaikan soal di kertas daun kecil. Tapi mereka hanya tahu matematika tanaman, rupanya.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "'3 leaves plus 4 leaves equals salad!' Teacher laughed, then taught them real math.",
+   "subtitle_id": "'3 daun tambah 4 daun sama dengan salad!' Guru tertawa, lalu mengajari mereka matematika sungguhan.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "By lunch, helpers understood fractions perfectly well. They traded tiny sandwiches for our cookies.",
+   "subtitle_id": "Saat makan siang, penolong paham pecahan dengan baik. Mereka menukar sandwich kecil dengan kue kami.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Principal visited, saw helpers, fainted very dramatically. Helpers fanned principal with big green leaves.",
+   "subtitle_id": "Kepala sekolah datang, melihat penolong, pingsan sangat dramatis. Penolong mengipasi kepala sekolah dengan daun hijau besar.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "'Best school ever,' principal whispered, waking up. Now every classroom waters plants extra carefully.",
+   "subtitle_id": "'Sekolah terbaik,' bisik kepala sekolah, terbangun. Sekarang setiap kelas menyiram tanaman ekstra hati-hati.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Because tiny doors might appear any morning. Helpers built tiny library inside plant pot.",
+   "subtitle_id": "Karena pintu kecil bisa muncul pagi mana pun. Penolong membangun perpustakaan kecil di dalam pot tanaman.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "They read stories during silent reading time. One helper taught us plant language basics.",
+   "subtitle_id": "Mereka membaca cerita saat waktu membaca senyap. Satu penolong mengajari kami dasar bahasa tanaman.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "'Rustle rustle' means hello, apparently, in plant. We rustled back, helpers cheered very loudly.",
+   "subtitle_id": "'Kresek kresek' artinya halo, rupanya, dalam bahasa tanaman. Kami membalas kresek, penolong bersorak sangat keras.",
+   "style": "town",
+   "scene": "plant-door"
+  },
+  {
+   "line": "Teacher wrote plant language on whiteboard proudly. Tomorrow, our plant door knocks again, maybe.",
+   "subtitle_id": "Guru menulis bahasa tanaman di papan tulis bangga. Besok, pintu tanaman kami mengetuk lagi, mungkin.",
+   "style": "town",
+   "scene": "plant-door"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

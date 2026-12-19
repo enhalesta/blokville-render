@@ -1,0 +1,186 @@
+{
+ "title": "My Brother's Shoes HONK With Every Step!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "shoes honk",
+  "honking shoes",
+  "brother shoes",
+  "sneaking brother",
+  "funny family"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside shoes-honks",
+   "lines": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside shoes-honks",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My brother's shoes HONK with every step! One tiny step makes 1 soft honk.",
+   "subtitle_id": "Sepatu adikku bunyi KLAKSON di setiap langkah! Satu langkah kecil bikin 1 bunyi pelan.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Running makes 50 honks every minute! Yesterday he tried sneaking past Mom.",
+   "subtitle_id": "Berlari bikin 50 klakson setiap menit! Kemarin dia mencoba menyelinap melewati Ibu.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "HONK! HONK! Mom turned around instantly. 'Nice try,' Mom said, smiling wide.",
+   "subtitle_id": "KLAKSON! KLAKSON! Ibu langsung menoleh. 'Usaha bagus,' kata Ibu sambil tersenyum lebar.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "At breakfast, every step shook cups. Dad counted 23 honks before toast.",
+   "subtitle_id": "Saat sarapan, setiap langkah mengguncang gelas. Ayah menghitung 23 klakson sebelum roti matang.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Sister covered her ears and laughed. Then Brother tiptoed super, super slowly.",
+   "subtitle_id": "Kakak menutup telinga dan tertawa. Lalu Adik berjinjit sangat, sangat pelan.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Honk... honk... honk... still too loud! Even Grandma heard him upstairs sleeping.",
+   "subtitle_id": "Klakson... klakson... klakson... tetap terlalu keras! Bahkan Nenek mendengarnya dari lantai atas.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "'Who is honking?' Grandma shouted down. Brother froze like a tiny statue.",
+   "subtitle_id": "'Siapa yang bunyi klakson?' teriak Nenek. Adik membeku seperti patung kecil.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "One toe moved. HONK! Everybody laughed. At school, his shoes honked hallways.",
+   "subtitle_id": "Satu jari bergerak. KLAKSON! Semua tertawa. Di sekolah, sepatunya mengklakson lorong.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "His teacher danced to the rhythm. 'Left, right, honk, honk!' she sang.",
+   "subtitle_id": "Gurunya menari mengikuti iramanya. 'Kiri, kanan, klakson, klakson!' dia bernyanyi.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Soon the whole class marched together. 50 honks became our morning song.",
+   "subtitle_id": "Segera seluruh kelas berbaris bersama. 50 klakson menjadi lagu pagi kami.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "But Brother wanted one quiet day. He wrapped shoes in 10 socks.",
+   "subtitle_id": "Tapi Adik ingin satu hari yang tenang. Dia membungkus sepatu dengan 10 kaus kaki.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Step... silence... step... silence... YES! Then he sneezed and jumped high.",
+   "subtitle_id": "Langkah... senyap... langkah... senyap... BERHASIL! Lalu dia bersin dan melompat tinggi.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "HOOONK! The socks flew everywhere! Mom laughed until tears came out.",
+   "subtitle_id": "KLAAAKSON! Kaus kakinya beterbangan ke mana-mana! Ibu tertawa sampai air mata keluar.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Dad filmed everything for family movie. That night, Brother removed his shoes.",
+   "subtitle_id": "Ayah merekam semuanya untuk film keluarga. Malam itu, Adik melepas sepatunya.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Finally, our house was perfectly quiet. Then Dad walked past in slippers.",
+   "subtitle_id": "Akhirnya, rumah kami benar-benar tenang. Lalu Ayah lewat memakai sandal rumah.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "HONK! Dad's slippers honked too! 'It runs in family!' Grandma laughed.",
+   "subtitle_id": "KLAKSON! Sandal Ayah juga bunyi klakson! 'Ini turunan keluarga!' Nenek tertawa.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Now every morning starts with honks. Brother leads, Dad follows behind him.",
+   "subtitle_id": "Sekarang setiap pagi dimulai dengan klakson. Adik memimpin, Ayah mengikuti di belakangnya.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Mom conducts like an orchestra leader. Sister claps on every single honk.",
+   "subtitle_id": "Ibu memimpin seperti dirigen orkestra. Kakak bertepuk tangan di setiap klakson.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Our neighbors dance on their porches. Nobody needs an alarm clock anymore.",
+   "subtitle_id": "Tetangga kami menari di teras mereka. Tidak ada yang butuh jam weker lagi.",
+   "style": "town",
+   "scene": "shoes-honks"
+  },
+  {
+   "line": "Because at 6, the honking begins. Honk, honk, honk... good morning, Blokville!",
+   "subtitle_id": "Karena pukul 6, klaksonnya mulai berbunyi. Klakson, klakson, klakson... selamat pagi, Blokville!",
+   "style": "town",
+   "scene": "shoes-honks"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

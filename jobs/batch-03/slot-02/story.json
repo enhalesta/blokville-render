@@ -1,0 +1,158 @@
+{
+ "title": "In This Town, Every Birthday Adds a BRICK to Your Cake",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "birthday brick cake",
+  "town rules",
+  "brick cake",
+  "mayor birthday",
+  "100 bricks"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside birthday-brick",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside birthday-brick",
+   "lines": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, every birthday adds a BRICK to your cake! Turn 1, you get 1 tiny brick.",
+   "subtitle_id": "Di kota ini, setiap ulang tahun menambah BATA di kuemu! Umur 1 tahun, kamu dapat 1 bata kecil.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Turn 10, your cake holds 10 bricks! My birthday was yesterday, I turned 9.",
+   "subtitle_id": "Umur 10 tahun, kuemu menahan 10 bata! Ulang tahunku kemarin, aku berumur 9 tahun.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Mom baked chocolate cake, super tall, super sweet. Then 9 bricks landed, boom, boom, boom!",
+   "subtitle_id": "Ibu membuat kue cokelat, sangat tinggi, sangat manis. Lalu 9 bata mendarat, bum, bum, bum!",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "The table cracked under all that weight. Dad said, 'Blow candles, quickly, before collapse!'",
+   "subtitle_id": "Mejanya retak menahan semua berat itu. Ayah bilang, 'Tiup lilinnya, cepat, sebelum runtuh!'",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "I blew 9 candles with one breath. Everyone cheered, then bricks started sliding slowly.",
+   "subtitle_id": "Aku meniup 9 lilin dengan satu napas. Semua bersorak, lalu bata mulai bergeser pelan.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Sister caught one brick with her plate. Brother built a tiny house from bricks.",
+   "subtitle_id": "Kakak menangkap satu bata dengan piringnya. Adik membangun rumah kecil dari bata.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Grandma turned 80 last week, poor cake! 80 bricks needed a truck, not table.",
+   "subtitle_id": "Nenek berumur 80 minggu lalu, kasihan kuenya! 80 bata butuh truk, bukan meja.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "The Mayor turned 100 this morning, everyone panicked. 100 bricks could build a whole wall!",
+   "subtitle_id": "Wali Kota berumur 100 pagi ini, semua panik. 100 bata bisa membangun tembok utuh!",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Bakers stacked bricks beside his giant cake. 'Make a wish!' the whole town shouted.",
+   "subtitle_id": "Pembuat kue menumpuk bata di samping kue raksasanya. 'Buat permohonan!' teriak seluruh kota.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Mayor wished for a stronger, bigger table. Suddenly, a giant table appeared under cake.",
+   "subtitle_id": "Wali Kota berharap meja yang lebih kuat dan besar. Tiba-tiba, meja raksasa muncul di bawah kue.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "It held all 100 bricks, no problem! Then Mayor shared cake with every neighbor.",
+   "subtitle_id": "Meja itu menahan 100 bata, tanpa masalah! Lalu Wali Kota membagi kue ke semua tetangga.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "We used bricks to build town library. Grandma's 80 bricks became library reading room.",
+   "subtitle_id": "Kami memakai bata untuk membangun perpustakaan kota. 80 bata Nenek menjadi ruang baca perpustakaan.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "My 9 bricks became a tiny bench. Now birthdays build Blokville, brick by brick.",
+   "subtitle_id": "9 bataku menjadi bangku kecil. Sekarang ulang tahun membangun Blokville, bata demi bata.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Tomorrow, baby sister turns 1 year old. One tiny brick, one tiny cake, perfect.",
+   "subtitle_id": "Besok, adik bayi berumur 1 tahun. Satu bata kecil, satu kue kecil, sempurna.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Unless she wishes for 100 more bricks. Sister counted bricks twice, just to be sure.",
+   "subtitle_id": "Kecuali dia berharap 100 bata lagi. Kakak menghitung bata dua kali, untuk memastikan.",
+   "style": "town",
+   "scene": "birthday-brick"
+  },
+  {
+   "line": "Even the dog got a tiny brick. Happy birthday, Blokville, watch your cake!",
+   "subtitle_id": "Bahkan anjingnya dapat bata kecil. Selamat ulang tahun, Blokville, awasi kuemu!",
+   "style": "town",
+   "scene": "birthday-brick"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}
