@@ -60,7 +60,7 @@ export default {
     // second actor farther away and facing front, lower jump away from them
     // facing the camera, tighter chant arms, medium shot always (wide indoor
     // let camClear move the camera and pushed grandma's face out of shot).
-    const SAFE = CFG.slug==='soup-float' || CFG.slug==='spoon-ting'
+    const SAFE = CFG.slug==='soup-float' || CFG.slug==='spoon-ting' || CFG.slug==='lost-pencil-answers'
     const spots = SAFE ? [[0,0],[7.2,-3.4],[-7.2,-3.4],[3.4,-7],[-3.4,-7],[0,-11]]
                        : [[0,0],[4.9,-2.2],[-4.9,-2.2],[2.6,-6],[-2.6,-6],[0,-10]]
     let actors = beat.actors.filter(r=>S.cast[r]); if(actors.includes('narrator')) actors = ['narrator', ...actors.filter(r=>r!=='narrator')]; actors = actors.slice(0,2)
