@@ -1,0 +1,110 @@
+name: Render Blokville (paralel per video)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Folder batch di jobs/ (mis. batch-03)"
+        required: true
+        default: "batch-03"
+      slots:
+        description: "Slot yang dirender: all, atau daftar mis. 1,3,5"
+        required: false
+        default: "all"
+      res:
+        description: "Resolusi render"
+        required: false
+        default: "720"
+        type: choice
+        options: ["720", "1080"]
+      voice:
+        description: "runner = TTS gratis Aria dibuat di runner; prepacked = pakai voice/ dari folder job"
+        required: false
+        default: "runner"
+        type: choice
+        options: ["runner", "prepacked"]
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          python3 scripts/matrix.py \
+            --manifest "jobs/${{ inputs.batch }}/manifest.json" \
+            --slots "${{ inputs.slots }}" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    name: "slot ${{ matrix.slot }} ${{ matrix.slug }}"
+    env:
+      FK_GL: software
+      FK_HISTORY: ${{ github.workspace }}/history-ci.json
+      FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pulihkan aset biner engine
+        run: bash scripts/decode-assets.sh
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/puppeteer
+          key: puppeteer-${{ runner.os }}-${{ hashFiles('engine/package-lock.json') }}
+      - name: Install dependency engine
+        working-directory: engine
+        run: npm ci --no-fund --no-audit
+      - name: Render satu video
+        run: |
+          bash scripts/render-one.sh \
+            --batch "${{ inputs.batch }}" \
+            --slot "${{ matrix.slot }}" \
+            --slug "${{ matrix.slug }}" \
+            --theme "${{ matrix.theme }}" \
+            --res "${{ inputs.res }}" \
+            --voice "${{ inputs.voice }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.name }}
+          path: dist/${{ matrix.name }}.mp4
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  collect:
+    needs: render
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          path: videos
+          merge-multiple: true
+      - name: Zip semua video
+        run: |
+          ls -lh videos/
+          cd videos && zip -0 -r "../${{ inputs.batch }}-videos.zip" . && cd ..
+          ls -lh "${{ inputs.batch }}-videos.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.batch }}-videos
+          path: ${{ inputs.batch }}-videos.zip
+          compression-level: 0
+          retention-days: 7
