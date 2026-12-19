@@ -1,0 +1,186 @@
+{
+ "title": "Mom's Hair Grows FLOWERS When She Laughs!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "MOM HAIR FLOWERS",
+  "LAUGHING MOM",
+  "FLOWER HAIR",
+  "GIANT FLOWER GIFT",
+  "FUNNY FAMILY"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mom-hair-flowers",
+   "lines": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside mom-hair-flowers",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My mom's hair grows FLOWERS when laughing! A tiny giggle grows 3 small flowers.",
+   "subtitle_id": "Rambut ibuku menumbuhkan BUNGA saat tertawa! Cekikikan kecil menumbuhkan 3 bunga mungil.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "A huge laugh grows 12 bright flowers. \"No way!\" I shouted yesterday morning.",
+   "subtitle_id": "Tawa besar menumbuhkan 12 bunga cerah. \"Nggak mungkin!\" teriakku kemarin pagi.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Mom giggled softly at breakfast toast. \"Pop! Pop! Pop!\" 3 pink flowers appeared.",
+   "subtitle_id": "Ibu cekikikan pelan melihat roti sarapan. \"Pop! Pop! Pop!\" 3 bunga merah muda muncul.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Dad said, \"Nice flower hat, honey!\" Mom laughed even louder after that.",
+   "subtitle_id": "Ayah bilang, \"Topi bunganya bagus, sayang!\" Ibu tertawa lebih keras setelah itu.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Suddenly 12 purple flowers bounced everywhere. Sister whispered, \"Tell her another joke!\"",
+   "subtitle_id": "Tiba-tiba 12 bunga ungu bermunculan di mana-mana. Kakak berbisik, \"Ceritakan lelucon lain padanya!\"",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "\"Why did banana wear pajamas?\" I asked. \"It slipped into bed early!\" Sister shouted.",
+   "subtitle_id": "\"Kenapa pisang memakai piyama?\" tanyaku. \"Dia terpeleset masuk tempat tidur!\" teriak Kakak.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Mom howled loudly, holding her belly. Then 47 colorful flowers covered Mom completely.",
+   "subtitle_id": "Ibu tertawa keras sambil memegangi perutnya. Lalu 47 bunga warna-warni menutupi Ibu sepenuhnya.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "\"I cannot see anything!\" Mom giggled. Dad sneezed, \"Achoo! Too flowery here!\"",
+   "subtitle_id": "\"Aku nggak bisa melihat apa-apa!\" Ibu cekikikan. Ayah bersin, \"Hatsyi! Terlalu banyak bunga!\"",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Grandma said, \"Pick some for me!\" We carefully picked 10 flowers for Grandma.",
+   "subtitle_id": "Nenek bilang, \"Petikkan beberapa untukku!\" Kami memetik 10 bunga untuk Nenek hati-hati.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "But picking tickled Mom very much. \"Tickles!\" 20 more flowers popped instantly.",
+   "subtitle_id": "Tapi memetiknya sangat menggelitik Ibu. \"Geli!\" 20 bunga lagi langsung bermunculan.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "\"Stop laughing, please!\" Sister laughed too. \"I really cannot stop!\" Mom cried.",
+   "subtitle_id": "\"Tolong berhenti tertawa!\" Kakak ikut tertawa. \"Aku benar-benar nggak bisa berhenti!\" Ibu berseru.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Bright flowers filled our kitchen sink completely. Flowers even covered Dad's favorite chair.",
+   "subtitle_id": "Bunga cerah memenuhi wastafel dapur kami. Bunga bahkan menutupi kursi kesayangan Ayah.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Brother said, \"Mom became a garden!\" Mom snorted louder than ever before.",
+   "subtitle_id": "Adik bilang, \"Ibu jadi taman!\" Ibu mendengus tertawa paling keras.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "A tall sunflower grew above Dad. \"Look in the mirror!\" Grandma pointed.",
+   "subtitle_id": "Bunga matahari tinggi tumbuh melebihi Ayah. \"Lihat cermin itu!\" Nenek menunjuk.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Mom saw her wild flower hair. She laughed hardest of all today.",
+   "subtitle_id": "Ibu melihat rambut bunganya yang rimbun. Dia tertawa paling keras hari ini.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "\"BOOM!\" 1 giant flower bloomed above. It was bigger than our umbrella.",
+   "subtitle_id": "\"DUAR!\" 1 bunga raksasa mekar di atas. Bunganya lebih besar dari payung kami.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "\"This is for you,\" Mom smiled. She gave giant flower to Grandma.",
+   "subtitle_id": "\"Ini untukmu,\" Ibu tersenyum. Dia memberikan bunga raksasa itu ke Nenek.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Grandma hugged it, crying very happily. \"Best gift ever, sweetheart!\" Grandma whispered.",
+   "subtitle_id": "Nenek memeluknya sambil menangis bahagia. \"Hadiah terbaik, sayang!\" bisik Nenek.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Now neighbors visit us every Sunday. They bring funny jokes, not bouquets.",
+   "subtitle_id": "Sekarang tetangga mengunjungi kami tiap Minggu. Mereka membawa lelucon lucu, bukan buket.",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  },
+  {
+   "line": "Dad asks, \"Need flowers again, Grandma?\" \"3 flowers? Just make Mom giggle!\"",
+   "subtitle_id": "Ayah bertanya, \"Butuh bunga lagi, Nek?\" \"3 bunga? Buat Ibu cekikikan saja!\"",
+   "style": "town",
+   "scene": "mom-hair-flowers"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}
