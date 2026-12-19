@@ -1,0 +1,137 @@
+{
+ "title": "Grandpa's Glasses Show Tomorrow's Breakfast!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa glasses",
+  "tomorrow breakfast",
+  "magic glasses",
+  "funny grandpa",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandpa-glasses-breakfast",
+   "lines": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside grandpa-glasses-breakfast",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa's glasses show tomorrow's breakfast very clearly He saw pancakes before Mom cooked anything",
+   "subtitle_id": "Kacamata Kakek menunjukkan sarapan besok dengan sangat jelas Dia melihat panekuk sebelum Ibu memasak apa pun",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Today he announced blueberry pancakes tomorrow morning Then neighbor delivered blueberries by mistake today",
+   "subtitle_id": "Hari ini dia mengumumkan panekuk blueberry besok pagi Lalu tetangga mengantar blueberry karena salah alamat",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Grandpa grinned, glasses never lie, kid, ever Next morning, blueberry pancakes appeared exactly there",
+   "subtitle_id": "Kakek menyeringai, kacamata tak pernah bohong, Nak Pagi berikutnya, panekuk blueberry muncul persis di sana",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "I borrowed glasses during dinner tonight secretly I saw tomorrow's toast burning completely black",
+   "subtitle_id": "Aku meminjam kacamata saat makan malam diam-diam Aku melihat roti besok gosong hitam sepenuhnya",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Dad will forget toast again tomorrow morning Mom saw eggs shaped like little hearts",
+   "subtitle_id": "Ayah akan melupakan roti lagi besok pagi Ibu melihat telur berbentuk hati kecil",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Grandpa saw soup for breakfast tomorrow morning Wait, soup means Dad cooks tomorrow, right",
+   "subtitle_id": "Kakek melihat sup untuk sarapan besok pagi Tunggu, sup berarti Ayah memasak besok, kan",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Dad promised pancakes, not soup, honestly everyone Glasses showed Dad holding big soup ladle",
+   "subtitle_id": "Ayah berjanji panekuk, bukan sup, sungguh semuanya Kacamata menunjukkan Ayah memegang sendok sup besar",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "We hid soup pot in garage quickly Glasses still showed steaming hot tomato soup",
+   "subtitle_id": "Kami menyembunyikan panci sup di garasi cepat-cepat Kacamata tetap menunjukkan sup tomat panas mengepul",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Sister hid all spoons under her pillow Glasses showed us eating soup with forks",
+   "subtitle_id": "Kakak menyembunyikan semua sendok di bawah bantalnya Kacamata menunjukkan kami makan sup dengan garpu",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Grandpa laughed, glasses show your wishes, kids Dad secretly wished for tomato soup breakfast",
+   "subtitle_id": "Kakek tertawa, kacamata menunjukkan keinginan kalian, anak-anak Ayah diam-diam menginginkan sarapan sup tomat",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Mom wished heart eggs every single morning I wished pancakes taller than me, please",
+   "subtitle_id": "Ibu menginginkan telur hati setiap pagi Aku menginginkan panekuk lebih tinggi dariku, tolong",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Tomorrow Dad served soup for breakfast proudly With pancakes stacked beside soup bowls too",
+   "subtitle_id": "Besok Ayah menyajikan sup untuk sarapan bangga Dengan panekuk bertumpuk di samping mangkuk sup",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  },
+  {
+   "line": "Grandpa winked, glasses show tomorrow's breakfast again",
+   "subtitle_id": "Kakek mengedip, kacamata menunjukkan sarapan besok lagi",
+   "style": "town",
+   "scene": "grandpa-glasses-breakfast"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Dad's Sneeze Blows the Whole House Sideways!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "dad sneeze",
+  "house sideways",
+  "funny family",
+  "sneezing dad",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dad-sneeze-sideways",
+   "lines": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside dad-sneeze-sideways",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My dad sneezed, our whole house tilted sideways Every chair slid across the kitchen floor",
+   "subtitle_id": "Ayahku bersin, seluruh rumah kami miring ke samping Semua kursi meluncur melintasi lantai dapur",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Mom's soup flew straight into Dad's socks Dad said sorry, allergies again today everyone",
+   "subtitle_id": "Sup Ibu terbang langsung ke kaus kaki Ayah Ayah bilang maaf, alergi lagi hari ini semuanya",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Then black pepper tickled his nose again I held the fridge door very tightly",
+   "subtitle_id": "Lalu lada hitam menggelitik hidungnya lagi Aku memegang pintu kulkas dengan sangat erat",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Sister hugged the big sofa cushion hard Mom tied herself to the kitchen table",
+   "subtitle_id": "Kakak memeluk bantal sofa besar dengan erat Ibu mengikat dirinya ke meja dapur",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Grandma sat safely inside the laundry basket Dad sneezed louder than thunder outside today",
+   "subtitle_id": "Nenek duduk aman di dalam keranjang cucian Ayah bersin lebih keras dari petir di luar",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Our whole house slid left down street Neighbor's dog rode our roof very happily",
+   "subtitle_id": "Seluruh rumah kami meluncur ke kiri jalan Anjing tetangga menaiki atap kami dengan gembira",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "We passed school, then bakery, then park Mayor pointed, your house is moving away",
+   "subtitle_id": "Kami melewati sekolah, lalu toko roti, taman Wali kota menunjuk, rumah kalian sedang bergerak",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Dad tried holding sneeze with big pillow Pillow exploded into white feather clouds everywhere",
+   "subtitle_id": "Ayah mencoba menahan bersin dengan bantal besar Bantal meledak menjadi awan bulu putih di mana-mana",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Sister sneezed, house turned sharply right suddenly Now we faced the neighbor's flower garden",
+   "subtitle_id": "Kakak bersin, rumah berbelok tajam ke kanan Sekarang kami menghadap kebun bunga tetangga",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Mom sneezed, house spun completely around twice Wait, our sneezes steer house like boat",
+   "subtitle_id": "Ibu bersin, rumah berputar penuh dua kali Tunggu, bersin kami menyetir rumah seperti perahu",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Dad sneezed softly toward our own street Sister sneezed left, Mom sneezed right carefully",
+   "subtitle_id": "Ayah bersin pelan menuju jalan kami sendiri Kakak bersin ke kiri, Ibu ke kanan hati-hati",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "We parked house beside mailbox perfectly again Dad smiled, best family road trip ever",
+   "subtitle_id": "Kami memarkir rumah di samping kotak surat sempurna Ayah tersenyum, perjalanan keluarga terbaik yang pernah ada",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  },
+  {
+   "line": "Then black pepper tickled his nose again",
+   "subtitle_id": "Lalu lada hitam menggelitik hidungnya lagi",
+   "style": "town",
+   "scene": "dad-sneeze-sideways"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

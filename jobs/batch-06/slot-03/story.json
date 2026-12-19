@@ -1,0 +1,130 @@
+{
+ "title": "The Doll in the Attic Learned My Name",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "attic",
+  "doll",
+  "whisper",
+  "note",
+  "footprints"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside attic-doll-name",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside attic-doll-name",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The attic doll learned my name yesterday We found her inside a dusty box",
+   "subtitle_id": "Boneka loteng itu mempelajari namaku kemarin Kami menemukannya di dalam kotak berdebu",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "Her painted eyes followed me everywhere upstairs Mom said Grandma kept her for years",
+   "subtitle_id": "Mata lukisnya mengikutiku ke mana-mana di atas Ibu bilang Nenek menyimpannya selama bertahun-tahun",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "I placed her facing the attic wall That night, tiny footsteps crossed the ceiling",
+   "subtitle_id": "Aku menaruhnya menghadap dinding loteng Malam itu, langkah kaki kecil melintasi langit-langit",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "Then someone whispered my name three times I hid under blankets, barely breathing at all",
+   "subtitle_id": "Lalu seseorang membisikkan namaku tiga kali Aku bersembunyi di bawah selimut, hampir tak bernapas",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "Morning came, and the doll faced me A note sat beneath her tiny shoes",
+   "subtitle_id": "Pagi tiba, dan boneka itu menghadapku Sebuah catatan ada di bawah sepatu kecilnya",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "It read, thank you for finding me My sister swore she wrote nothing there",
+   "subtitle_id": "Tulisannya, terima kasih sudah menemukanku Kakakku bersumpah dia tidak menulis apa pun",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "We locked the doll inside a suitcase At midnight, the suitcase clicked open slowly",
+   "subtitle_id": "Kami mengunci boneka itu di dalam koper Tengah malam, koper itu berbunyi dan terbuka pelan",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "Soft singing drifted down the attic stairs She sang my name like a lullaby",
+   "subtitle_id": "Nyanyian lembut mengalir turun dari tangga loteng Dia menyanyikan namaku seperti lagu pengantar tidur",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "Dad searched everywhere, but found only dust Then we saw footprints leading to my room",
+   "subtitle_id": "Ayah mencari ke mana-mana, tapi hanya menemukan debu Lalu kami melihat jejak kaki menuju kamarku",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "The doll sat beside my pillow smiling Her note now said, your turn hiding",
+   "subtitle_id": "Boneka itu duduk di samping bantalku sambil tersenyum Catatannya sekarang berbunyi, giliranmu bersembunyi",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "I whispered, please go back upstairs now She blinked once, then slowly nodded yes",
+   "subtitle_id": "Aku berbisik, tolong kembali ke atas sekarang Dia berkedip sekali, lalu perlahan mengangguk ya",
+   "style": "town",
+   "scene": "attic-doll-name"
+  },
+  {
+   "line": "This morning, the attic box was empty Wait, who just whispered your name softly",
+   "subtitle_id": "Pagi ini, kotak loteng itu kosong Tunggu, siapa baru saja membisikkan namamu pelan?",
+   "style": "town",
+   "scene": "attic-doll-name"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

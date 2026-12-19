@@ -1,0 +1,130 @@
+{
+ "title": "In This Town, Every Promise Rings a Tiny BELL",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "promise",
+  "tiny bell",
+  "town rule",
+  "mayor",
+  "bridge"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside promise-bell",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside promise-bell",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, every promise rings a bell. A tiny bell only you can hear.",
+   "subtitle_id": "Di kota ini, setiap janji membunyikan lonceng kecil. Lonceng kecil yang hanya bisa kamu dengar.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "I promised Mom I would clean my room. Ding! The bell rang inside my head.",
+   "subtitle_id": "Aku berjanji pada Ibu akan membersihkan kamarku. Ding! Lonceng itu berbunyi di kepalaku.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "It rang again every hour I waited. Ding. Ding. Ding. Louder and louder.",
+   "subtitle_id": "Ia berbunyi lagi setiap jam aku menunggu. Ding. Ding. Ding. Makin lama makin keras.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "My friend promised to share his sandwich. At lunch, he hid behind a tree.",
+   "subtitle_id": "Temanku berjanji berbagi sandwich-nya. Saat makan siang, dia bersembunyi di balik pohon.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "His bell rang loud; we found him. Then Mayor Bram promised a brand new bridge.",
+   "subtitle_id": "Loncengnya berbunyi keras; kami menemukannya. Lalu Wali Kota Bram menjanjikan jembatan baru.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "His bell rang across the whole town. Everyone heard it. Everyone remembered it.",
+   "subtitle_id": "Loncengnya berbunyi ke seluruh kota. Semua orang mendengarnya. Semua orang mengingatnya.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "Months passed. No bridge. Only dinging. His bell got heavier every single day.",
+   "subtitle_id": "Bulan berlalu. Tak ada jembatan. Hanya bunyi ding. Loncengnya makin berat setiap hari.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "Soon he could barely lift his hat. That is the secret nobody tells you.",
+   "subtitle_id": "Segera dia hampir tak bisa mengangkat topinya. Itulah rahasia yang tak diberitahu siapa pun.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "Kept promises fade away like music. Broken promises just keep getting heavier.",
+   "subtitle_id": "Janji yang ditepati memudar seperti musik. Janji yang diingkari terus makin berat.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "So the mayor finally built our bridge. When he crossed it, his bell sang.",
+   "subtitle_id": "Jadi wali kota akhirnya membangun jembatan kami. Saat dia menyeberanginya, loncengnya bernyanyi.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "Then it vanished into golden sparkles. Now I only promise things I mean.",
+   "subtitle_id": "Lalu ia menghilang menjadi kilau keemasan. Sekarang aku hanya berjanji hal yang sungguh-sungguh.",
+   "style": "town",
+   "scene": "promise-bell"
+  },
+  {
+   "line": "I promise I will never break promises. Ding. Oh no. That counts too?",
+   "subtitle_id": "Aku berjanji tidak akan pernah mengingkari janji. Ding. Oh tidak. Itu juga dihitung?",
+   "style": "town",
+   "scene": "promise-bell"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

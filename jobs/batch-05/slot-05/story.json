@@ -1,0 +1,88 @@
+{
+ "title": "My Grandma Won't Stop Humming: HMMM!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandma humming",
+  "funny family story",
+  "hmmm chant",
+  "blocky story",
+  "viral chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandma-humming-hmmm",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside grandma-humming-hmmm",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandma hummed softly while making breakfast today. Hmmm! Hmmm! Hmmm! I asked why she kept humming. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Nenek bersenandung pelan sambil membuat sarapan hari ini. Hmmm! Hmmm! Hmmm! Aku bertanya kenapa dia terus bersenandung. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  },
+  {
+   "line": "She just smiled and hummed louder. Hmmm! Hmmm! Hmmm! Mom started humming in the kitchen too. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Dia hanya tersenyum dan bersenandung lebih keras. Hmmm! Hmmm! Hmmm! Ibu mulai ikut bersenandung di dapur juga. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  },
+  {
+   "line": "Dad hummed while tying his shoes outside. Hmmm! Hmmm! Hmmm! Sister hummed through her whole homework time. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Ayah bersenandung sambil mengikat sepatunya di luar. Hmmm! Hmmm! Hmmm! Kakak bersenandung sepanjang waktu mengerjakan PR-nya. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  },
+  {
+   "line": "Brother even hummed during his morning shower. Hmmm! Hmmm! Hmmm! Our neighbor hummed back over the fence. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Adik bahkan bersenandung saat mandi pagi. Hmmm! Hmmm! Hmmm! Tetangga kami membalas senandung dari balik pagar. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  },
+  {
+   "line": "The mayor hummed during his big speech. Hmmm! Hmmm! Hmmm! Suddenly Grandma stopped and looked very confused. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Wali kota bersenandung saat pidato besarnya. Hmmm! Hmmm! Hmmm! Tiba-tiba Nenek berhenti dan terlihat sangat bingung. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  },
+  {
+   "line": "She forgot why everyone was humming along. Hmmm! Hmmm! Hmmm! Then Grandma smiled and hummed once more. Hmmm! Hmmm! Hmmm!",
+   "subtitle_id": "Dia lupa kenapa semua orang ikut bersenandung. Hmmm! Hmmm! Hmmm! Lalu Nenek tersenyum dan bersenandung sekali lagi. Hmmm! Hmmm! Hmmm!",
+   "style": "town",
+   "scene": "grandma-humming-hmmm"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

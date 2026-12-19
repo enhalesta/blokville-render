@@ -1,0 +1,137 @@
+{
+ "title": "Mom's Umbrella Only Opens Indoors!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "mom umbrella",
+  "umbrella indoors",
+  "indoor picnic",
+  "magic umbrella",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mom-umbrella-indoors",
+   "lines": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside mom-umbrella-indoors",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Mom's umbrella only opens inside our house Outside, it stays shut like a stone",
+   "subtitle_id": "Payung Ibu hanya terbuka di dalam rumah kami Di luar, payung tetap tertutup seperti batu",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Rain poured down, we ran home soaking Mom opened it in hallway very proudly",
+   "subtitle_id": "Hujan turun deras, kami berlari pulang basah kuyup Ibu membukanya di lorong dengan sangat bangga",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Suddenly dry sunshine filled our whole hallway Wait, umbrella makes sunny weather indoors magically",
+   "subtitle_id": "Tiba-tiba sinar matahari kering memenuhi seluruh lorong kami Tunggu, payung membuat cuaca cerah di dalam ajaib",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Outside rain, inside perfect picnic day today Dad spread picnic blanket under umbrella shade",
+   "subtitle_id": "Di luar hujan, di dalam hari piknik sempurna Ayah menggelar tikar piknik di bawah naungan payung",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Sister served cold lemonade in living room I played beach ball beside the sofa",
+   "subtitle_id": "Kakak menyajikan limun dingin di ruang keluarga Aku bermain bola pantai di samping sofa",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Mom said umbrella hates getting wet outside It chooses sunshine wherever opened indoors instead",
+   "subtitle_id": "Ibu bilang payung benci basah di luar Payung memilih sinar matahari saat dibuka di dalam",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Neighbor knocked, soaking wet and very jealous More neighbors crowded under tiny umbrella together",
+   "subtitle_id": "Tetangga mengetuk, basah kuyup dan sangat iri Lebih banyak tetangga berdesakan di bawah payung kecil",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Umbrella stretched wider and wider magically somehow Now whole street picnicked inside our house",
+   "subtitle_id": "Payung melebar makin lebar secara ajaib entah bagaimana Sekarang seluruh jalan piknik di dalam rumah kami",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Mayor arrived wearing wet yellow rain boots He declared today official indoor summer day",
+   "subtitle_id": "Wali kota datang memakai sepatu bot hujan kuning Dia menyatakan hari ini resmi musim panas dalam rumah",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Then umbrella sneezed out a tiny rainbow Actually umbrella stored summer inside itself secretly",
+   "subtitle_id": "Lalu payung bersin mengeluarkan pelangi kecil Sebenarnya payung menyimpan musim panas di dalamnya diam-diam",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Mom closed it, rain stopped outside too Everyone cheered, carrying leftover picnic snacks home",
+   "subtitle_id": "Ibu menutupnya, hujan di luar juga berhenti Semua bersorak, membawa pulang sisa camilan piknik",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "Mom hung umbrella beside our front door Tomorrow rain returns, she whispered smiling softly",
+   "subtitle_id": "Ibu menggantung payung di samping pintu depan kami Besok hujan kembali, bisiknya sambil tersenyum lembut",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  },
+  {
+   "line": "I grabbed umbrella, opened it indoors again",
+   "subtitle_id": "Aku mengambil payung, membukanya di dalam lagi",
+   "style": "town",
+   "scene": "mom-umbrella-indoors"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

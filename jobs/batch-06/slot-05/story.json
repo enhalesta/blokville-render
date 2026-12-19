@@ -1,0 +1,88 @@
+{
+ "title": "The Neighbor's Rooster Won't Stop Crowing: KUKURUYUK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "rooster crowing",
+  "funny neighbor story",
+  "kukuruyuk chant",
+  "blocky story",
+  "viral chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside rooster-kukuruyuk",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside rooster-kukuruyuk",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our neighbor's rooster crowed before sunrise this morning. Kukuruyuk! Kukuruyuk! Kukuruyuk! I covered my ears with my pillow. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Ayam jantan tetangga kami berkokok sebelum matahari terbit pagi ini. Kukuruyuk! Kukuruyuk! Kukuruyuk! Aku menutup telingaku dengan bantal. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  },
+  {
+   "line": "The rooster crowed louder outside my window. Kukuruyuk! Kukuruyuk! Kukuruyuk! Mom started crowing while making breakfast today. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Ayam itu berkokok lebih keras di luar jendelaku. Kukuruyuk! Kukuruyuk! Kukuruyuk! Ibu mulai ikut berkokok sambil membuat sarapan hari ini. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  },
+  {
+   "line": "Dad crowed while watering the garden outside. Kukuruyuk! Kukuruyuk! Kukuruyuk! Sister crowed during her morning homework time. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Ayah berkokok sambil menyiram taman di luar. Kukuruyuk! Kukuruyuk! Kukuruyuk! Kakak berkokok saat mengerjakan PR paginya. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  },
+  {
+   "line": "Grandma crowed louder than the rooster itself. Kukuruyuk! Kukuruyuk! Kukuruyuk! Every neighbor crowed back across the street. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Nenek berkokok lebih keras daripada ayamnya sendiri. Kukuruyuk! Kukuruyuk! Kukuruyuk! Semua tetangga membalas kokokan dari seberang jalan. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  },
+  {
+   "line": "The mayor crowed during his morning speech. Kukuruyuk! Kukuruyuk! Kukuruyuk! Suddenly the rooster stopped and fell asleep. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Wali kota berkokok saat pidato paginya. Kukuruyuk! Kukuruyuk! Kukuruyuk! Tiba-tiba ayam itu berhenti dan tertidur. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  },
+  {
+   "line": "Everyone finally enjoyed the quiet morning together. Kukuruyuk! Kukuruyuk! Kukuruyuk! Then the rooster opened one eye again. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "subtitle_id": "Semua orang akhirnya menikmati pagi yang tenang bersama. Kukuruyuk! Kukuruyuk! Kukuruyuk! Lalu ayam itu membuka satu matanya lagi. Kukuruyuk! Kukuruyuk! Kukuruyuk!",
+   "style": "town",
+   "scene": "rooster-kukuruyuk"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

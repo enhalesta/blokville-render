@@ -1,0 +1,130 @@
+{
+ "title": "Every Night at 3 AM, Someone Knocks TWICE",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "knock",
+  "3am",
+  "closet",
+  "key",
+  "wall"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside knock-twice-3am",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside knock-twice-3am",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Every night, someone knocks twice at three Not three knocks, always exactly two knocks",
+   "subtitle_id": "Setiap malam, seseorang mengetuk dua kali jam tiga Bukan tiga ketukan, selalu tepat dua ketukan",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "First night, I thought Dad came home I opened the door to empty darkness",
+   "subtitle_id": "Malam pertama, kukira Ayah pulang ke rumah Aku membuka pintu ke kegelapan yang kosong",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Wet footprints stopped right outside my house Second night, my brother heard it too",
+   "subtitle_id": "Jejak kaki basah berhenti tepat di luar rumahku Malam kedua, adikku juga mendengarnya",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Knock, knock, then complete silence followed after We peeked through curtains, seeing nobody outside",
+   "subtitle_id": "Tok, tok, lalu keheningan total menyusul setelahnya Kami mengintip lewat tirai, tak melihat siapa pun",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "But our porch light flickered three times Mom said never open after midnight again",
+   "subtitle_id": "Tapi lampu teras kami berkedip tiga kali Ibu bilang jangan pernah membuka setelah tengah malam lagi",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Third night, knocks came from inside walls Knock, knock, right beside my bedroom closet",
+   "subtitle_id": "Malam ketiga, ketukan datang dari dalam dinding Tok, tok, tepat di samping lemari kamarku",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "My sister whispered, something wants an invitation We stayed silent, holding hands until morning",
+   "subtitle_id": "Kakakku berbisik, sesuatu menginginkan undangan masuk Kami tetap diam, berpegangan tangan sampai pagi",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Dad found tiny handprints on the closet They pointed toward a hidden loose board",
+   "subtitle_id": "Ayah menemukan cap tangan kecil di lemari Cap itu menunjuk ke papan longgar tersembunyi",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Behind it sat an old brass key A note warned, never knock back twice",
+   "subtitle_id": "Di belakangnya ada kunci kuningan tua Catatan memperingatkan, jangan pernah mengetuk balik dua kali",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "That night, I almost answered without thinking My hand stopped inches from the wall",
+   "subtitle_id": "Malam itu, aku hampir menjawab tanpa berpikir Tanganku berhenti beberapa senti dari dinding",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Then a voice whispered, almost, little friend We moved the key far away outside",
+   "subtitle_id": "Lalu suara berbisik, hampir saja, teman kecil Kami memindahkan kunci itu jauh ke luar",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  },
+  {
+   "line": "Last night, the knocking finally stayed silent But tonight, did something knock for you",
+   "subtitle_id": "Semalam, ketukan itu akhirnya tetap diam Tapi malam ini, adakah sesuatu mengetuk untukmu?",
+   "style": "town",
+   "scene": "knock-twice-3am"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "title": "In This Town, Sad People Leave PUDDLES Behind",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "sad puddles",
+  "town rule",
+  "sister",
+  "garden",
+  "kindness"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside sad-puddles",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside sad-puddles",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, sad people leave puddles behind. Little blue puddles, wherever they walk.",
+   "subtitle_id": "Di kota ini, orang sedih meninggalkan genangan. Genangan biru kecil, ke mana pun mereka berjalan.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "My sister lost her favorite red kite. Her puddles followed her all the way home.",
+   "subtitle_id": "Adikku kehilangan layang-layang merah favoritnya. Genangannya mengikutinya sampai ke rumah.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "Mom slipped in one and hugged her. Grandpa said puddles remember happy moments.",
+   "subtitle_id": "Ibu terpeleset di salah satunya lalu memeluknya. Kakek bilang genangan mengingat momen bahagia.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "Look closely, and you see them shining. In her puddle, the kite still flew.",
+   "subtitle_id": "Lihat baik-baik, dan kamu melihatnya bersinar. Di genangannya, layang-layang itu masih terbang.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "She smiled, and the puddle turned golden. Then a dry summer hit our town.",
+   "subtitle_id": "Dia tersenyum, dan genangan itu jadi keemasan. Lalu musim panas kering melanda kota kami.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "The garden wilted. The fountain stopped splashing. Mayor Bram had the saddest puddles ever.",
+   "subtitle_id": "Kebun layu. Air mancur berhenti memercik. Wali Kota Bram punya genangan tersedih yang pernah ada.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "He missed his brother across the ocean. His puddles were deep enough for ducks.",
+   "subtitle_id": "Dia merindukan saudaranya di seberang lautan. Genangannya cukup dalam untuk bebek-bebek.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "That gave my sister a wonderful idea. We guided every puddle toward the garden.",
+   "subtitle_id": "Itu memberi adikku ide yang luar biasa. Kami mengarahkan setiap genangan ke kebun.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "Sad puddles watered every thirsty flower. By evening, the whole garden bloomed again.",
+   "subtitle_id": "Genangan sedih menyirami setiap bunga yang haus. Menjelang sore, seluruh kebun mekar lagi.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "The mayor called his brother that night. His last puddle turned into a rainbow.",
+   "subtitle_id": "Wali kota menelepon saudaranya malam itu. Genangan terakhirnya berubah menjadi pelangi.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "Now we never step around sad puddles. We stop, we listen, we help carry them.",
+   "subtitle_id": "Sekarang kami tak pernah menghindari genangan sedih. Kami berhenti, mendengarkan, membantu membawanya.",
+   "style": "town",
+   "scene": "sad-puddles"
+  },
+  {
+   "line": "Because sadness shared becomes something beautiful. Wait, why is there a puddle behind me?",
+   "subtitle_id": "Karena kesedihan yang dibagi menjadi sesuatu yang indah. Tunggu, kenapa ada genangan di belakangku?",
+   "style": "town",
+   "scene": "sad-puddles"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

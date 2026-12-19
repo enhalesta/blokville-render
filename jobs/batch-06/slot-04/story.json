@@ -1,0 +1,130 @@
+{
+ "title": "Our Classroom Fish Can Read Our Minds",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "classroom fish minds",
+  "fish reads minds",
+  "school fish",
+  "mind reading fish",
+  "school story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside classroom-fish-minds",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside classroom-fish-minds",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our classroom fish can read our MINDS! His name is Bubbles, small and golden.",
+   "subtitle_id": "Ikan kelas kami bisa membaca pikiran kami! Namanya Bubbles, kecil dan berwarna emas.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Yesterday, I thought about pizza during math. Bubbles blew bubbles shaped like tiny pizzas.",
+   "subtitle_id": "Kemarin, aku memikirkan pizza saat pelajaran matematika. Bubbles meniup gelembung berbentuk pizza kecil.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Teacher thought, everyone please stay quiet today. Bubbles tapped the glass, shh, shh, shh.",
+   "subtitle_id": "Guru berpikir, tolong semua tetap tenang hari ini. Bubbles mengetuk kaca, sst, sst, sst.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "My friend secretly worried about the quiz. Bubbles swam in circles, spelling calm down.",
+   "subtitle_id": "Temanku diam-diam khawatir tentang kuis itu. Bubbles berenang melingkar, mengeja tetap tenang.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Then Bubbles stared at the principal suddenly. Principal blushed and hid a candy bar.",
+   "subtitle_id": "Lalu Bubbles menatap kepala sekolah tiba-tiba. Kepala sekolah tersipu dan menyembunyikan cokelat batangan.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "We all laughed until teacher raised eyebrows. But Bubbles started reading darker thoughts too.",
+   "subtitle_id": "Kami semua tertawa sampai guru mengangkat alis. Tapi Bubbles mulai membaca pikiran yang lebih gelap juga.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Someone thought about cheating on tomorrow test. Bubbles turned red and splashed very loudly.",
+   "subtitle_id": "Seseorang berpikir untuk mencontek tes besok. Bubbles berubah merah dan memercik sangat keras.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Nobody knew whose thought it was exactly. Then I thought, please help us, Bubbles.",
+   "subtitle_id": "Tidak ada yang tahu pikiran siapa itu tepatnya. Lalu aku berpikir, tolong bantu kami, Bubbles.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Bubbles blew one bubble toward the window. Outside, a lost puppy waited, shivering cold.",
+   "subtitle_id": "Bubbles meniup satu gelembung ke arah jendela. Di luar, anak anjing hilang menunggu, menggigil kedinginan.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "That was the secret thought all along. Someone had worried about that puppy outside.",
+   "subtitle_id": "Itulah pikiran rahasia itu selama ini. Seseorang telah mengkhawatirkan anak anjing di luar itu.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "We brought the puppy inside, warm and safe. Bubbles danced happily in golden swirling circles.",
+   "subtitle_id": "Kami membawa anak anjing masuk, hangat dan aman. Bubbles menari gembira dalam lingkaran emas berputar.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  },
+  {
+   "line": "Now we think kind thoughts near Bubbles. But today, Bubbles is staring at me.",
+   "subtitle_id": "Sekarang kami memikirkan hal baik di dekat Bubbles. Tapi hari ini, Bubbles menatapku terus.",
+   "style": "town",
+   "scene": "classroom-fish-minds"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "batch": "batch-05",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "dad-sneeze-sideways",
+   "name": "01-dad-sneeze-sideways",
+   "title": "Dad's Sneeze Blows the Whole House Sideways!",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 176,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 2,
+   "slug": "lie-shoes-squeak",
+   "name": "02-lie-shoes-squeak",
+   "title": "In This Town, Every Lie Makes Your Shoes SQUEAK",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 162,
+   "est_dur_s": 38
+  },
+  {
+   "slot": 3,
+   "slug": "mirror-blinks",
+   "name": "03-mirror-blinks",
+   "title": "The Mirror Blinks When You Don't",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 170,
+   "est_dur_s": 45
+  },
+  {
+   "slot": 4,
+   "slug": "classroom-clock-backwards",
+   "name": "04-classroom-clock-backwards",
+   "title": "Our Classroom Clock Runs BACKWARDS at Lunch",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 173,
+   "est_dur_s": 42
+  },
+  {
+   "slot": 5,
+   "slug": "grandma-humming-hmmm",
+   "name": "05-grandma-humming-hmmm",
+   "title": "My Grandma Won't Stop Humming: HMMM!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 118,
+   "est_dur_s": 31
+  },
+  {
+   "slot": 6,
+   "slug": "mom-umbrella-indoors",
+   "name": "06-mom-umbrella-indoors",
+   "title": "Mom's Umbrella Only Opens Indoors!",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 175,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 7,
+   "slug": "forgotten-umbrellas",
+   "name": "07-forgotten-umbrellas",
+   "title": "In This Town, Forgotten Umbrellas Follow You Home",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 171,
+   "est_dur_s": 40
+  },
+  {
+   "slot": 8,
+   "slug": "count-stairs-midnight",
+   "name": "08-count-stairs-midnight",
+   "title": "Never Count the Stairs After Midnight",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 168,
+   "est_dur_s": 45
+  },
+  {
+   "slot": 9,
+   "slug": "new-kid-pet-cloud",
+   "name": "09-new-kid-pet-cloud",
+   "title": "The New Kid Brought a Pet CLOUD",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 173,
+   "est_dur_s": 42
+  },
+  {
+   "slot": 10,
+   "slug": "brother-stomach-kruk",
+   "name": "10-brother-stomach-kruk",
+   "title": "My Brother's Stomach Won't Stop Rumbling: KRUK!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 121,
+   "est_dur_s": 32
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "title": "In This Town, Every Lie Makes Your Shoes SQUEAK",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "lie",
+  "shoes squeak",
+  "town rule",
+  "mayor",
+  "truth"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside lie-shoes-squeak",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside lie-shoes-squeak",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, every lie makes shoes squeak. Not tiny squeaks. Loud rubber duck squeaks.",
+   "subtitle_id": "Di kota ini, setiap kebohongan membuat sepatu berdecit. Bukan decit kecil. Decit bebek karet yang keras.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "My brother said his homework was finished. SQUEAK! His shoes announced the truth instantly.",
+   "subtitle_id": "Kakakku bilang PR-nya sudah selesai. CIT! Sepatunya langsung mengumumkan kebenarannya.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "Mom asked who ate the last cookie. I said the dog did it.",
+   "subtitle_id": "Ibu bertanya siapa yang makan kue terakhir. Aku bilang anjing yang melakukannya.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "SQUEAK SQUEAK! My shoes betrayed me completely. Then Mayor Bram promised free ice cream.",
+   "subtitle_id": "CIT CIT! Sepatuku benar-benar mengkhianatiku. Lalu Wali Kota Bram menjanjikan es krim gratis.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "For everyone, every single day this summer! His shoes squeaked like a marching band.",
+   "subtitle_id": "Untuk semua orang, setiap hari musim panas ini! Sepatunya berdecit seperti marching band.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "The whole square heard his giant lie. That is when we learned something important.",
+   "subtitle_id": "Seluruh alun-alun mendengar kebohongan besarnya. Saat itulah kami belajar sesuatu yang penting.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "Bigger lies make much louder squeaks. Small lies only whisper, squeak, squeak.",
+   "subtitle_id": "Kebohongan lebih besar membuat decit jauh lebih keras. Kebohongan kecil hanya berbisik, cit, cit.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "So my sister tested it at school. She said she loved surprise math tests.",
+   "subtitle_id": "Jadi adikku mengujinya di sekolah. Dia bilang dia suka ulangan matematika dadakan.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "SQUEAK! Even her socks looked embarrassed. Then the mayor tried one final speech.",
+   "subtitle_id": "CIT! Bahkan kaus kakinya terlihat malu. Lalu wali kota mencoba satu pidato terakhir.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "I have never told a lie, ever! His squeak shattered three windows nearby.",
+   "subtitle_id": "Aku tidak pernah berbohong, sama sekali! Decitnya memecahkan tiga jendela di dekatnya.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "Now he only promises things he means. And honestly, our town feels quieter now.",
+   "subtitle_id": "Sekarang dia hanya menjanjikan hal yang sungguh-sungguh. Dan sejujurnya, kota kami terasa lebih tenang sekarang.",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  },
+  {
+   "line": "I will never lie again, promise. Squeak. Wait, why did that squeak?",
+   "subtitle_id": "Aku tidak akan berbohong lagi, janji. Cit. Tunggu, kenapa itu berdecit?",
+   "style": "town",
+   "scene": "lie-shoes-squeak"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

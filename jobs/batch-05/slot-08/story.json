@@ -1,0 +1,130 @@
+{
+ "title": "Never Count the Stairs After Midnight",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "stairs",
+  "midnight",
+  "counting",
+  "grandma",
+  "footprint"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside count-stairs-midnight",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside count-stairs-midnight",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Never count our stairs after midnight, please Grandma warned me, but I laughed anyway",
+   "subtitle_id": "Jangan pernah menghitung tangga kami setelah tengah malam Nenek memperingatkanku, tapi aku tetap tertawa",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "Our house always had thirteen wooden steps At midnight, I counted them very quietly",
+   "subtitle_id": "Rumah kami selalu punya tiga belas anak tangga kayu Tengah malam, aku menghitungnya sangat pelan",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "One, two, three, all the way down I reached thirteen, then heard another step",
+   "subtitle_id": "Satu, dua, tiga, sampai ke bawah Aku sampai tiga belas, lalu mendengar langkah lain",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "Fourteen echoed softly from the dark hallway But nobody stood behind me at all",
+   "subtitle_id": "Empat belas bergema pelan dari lorong gelap Tapi tidak ada siapa pun di belakangku",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "I counted again, slower and more carefully This time, there were fifteen cold steps",
+   "subtitle_id": "Aku menghitung lagi, lebih pelan dan hati-hati Kali ini, ada lima belas anak tangga dingin",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "A new stair appeared near the bottom It looked wet, like fresh muddy footprints",
+   "subtitle_id": "Anak tangga baru muncul di dekat bawah Tampak basah, seperti jejak kaki berlumpur baru",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "My brother whispered, stop counting right now Something below was learning our house layout",
+   "subtitle_id": "Adikku berbisik, berhenti menghitung sekarang juga Sesuatu di bawah sedang mempelajari denah rumah kami",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "We ran upstairs and locked my door Footsteps climbed slowly, counting every single step",
+   "subtitle_id": "Kami lari ke atas dan mengunci pintuku Langkah kaki naik pelan, menghitung tiap anak tangga",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "One, two, three, closer to my door It stopped exactly outside, breathing very quietly",
+   "subtitle_id": "Satu, dua, tiga, makin dekat ke pintuku Ia berhenti tepat di luar, bernapas sangat pelan",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "Then a voice whispered, fourteen, fifteen, sixteen Grandma shouted, never answer numbers after midnight",
+   "subtitle_id": "Lalu suara berbisik, empat belas, lima belas, enam belas Nenek berteriak, jangan jawab angka setelah tengah malam",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "We stayed silent until the sun rose Morning stairs were thirteen again, perfectly normal",
+   "subtitle_id": "Kami diam sampai matahari terbit Pagi hari tangganya tiga belas lagi, sangat normal",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  },
+  {
+   "line": "But one extra footprint faced my bedroom Tonight, will you count yours after midnight",
+   "subtitle_id": "Tapi satu jejak kaki tambahan menghadap kamarku Malam ini, maukah kamu menghitung tanggamu setelah tengah malam?",
+   "style": "town",
+   "scene": "count-stairs-midnight"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

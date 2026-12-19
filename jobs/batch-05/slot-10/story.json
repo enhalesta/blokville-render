@@ -1,0 +1,88 @@
+{
+ "title": "My Brother's Stomach Won't Stop Rumbling: KRUK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "rumbling stomach",
+  "funny brother story",
+  "kruk chant",
+  "blocky story",
+  "viral chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside brother-stomach-kruk",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside brother-stomach-kruk",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My brother's stomach rumbled loudly before breakfast today. Kruk! Kruk! Kruk! I quickly gave him a big sandwich. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Perut adikku berbunyi keras sebelum sarapan hari ini. Kruk! Kruk! Kruk! Aku cepat memberinya roti lapis besar. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  },
+  {
+   "line": "But his stomach rumbled even louder afterward. Kruk! Kruk! Kruk! Mom's stomach answered him from the kitchen. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Tapi perutnya berbunyi lebih keras setelahnya. Kruk! Kruk! Kruk! Perut Ibu menjawabnya dari dapur. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  },
+  {
+   "line": "Dad's stomach joined in during family dinner. Kruk! Kruk! Kruk! Sister's stomach rumbled during her quiet homework. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Perut Ayah ikut berbunyi saat makan malam keluarga. Kruk! Kruk! Kruk! Perut Kakak berbunyi saat dia mengerjakan PR dengan tenang. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  },
+  {
+   "line": "Grandma laughed and served everyone hot soup. Kruk! Kruk! Kruk! Our neighbor heard everything through the wall. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Nenek tertawa dan menyajikan sup panas untuk semua. Kruk! Kruk! Kruk! Tetangga kami mendengar semuanya dari balik dinding. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  },
+  {
+   "line": "The mayor's stomach interrupted his important speech. Kruk! Kruk! Kruk! Brother ate ten big bowls of noodles. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Perut wali kota menyela pidato pentingnya. Kruk! Kruk! Kruk! Adik makan sepuluh mangkuk besar mi. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  },
+  {
+   "line": "Finally his stomach stopped rumbling completely tonight. Kruk! Kruk! Kruk! Then my own stomach started rumbling instead. Kruk! Kruk! Kruk!",
+   "subtitle_id": "Akhirnya perutnya berhenti berbunyi sepenuhnya malam ini. Kruk! Kruk! Kruk! Lalu perutku sendiri mulai berbunyi sebagai gantinya. Kruk! Kruk! Kruk!",
+   "style": "town",
+   "scene": "brother-stomach-kruk"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "title": "My Sister's Hair Changes Color When She Lies!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "sister hair",
+  "hair changes color",
+  "lying sister",
+  "magic hair",
+  "blocky shorts"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside sister-hair-lies",
+   "lines": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside sister-hair-lies",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My sister's hair changes color when lying Truth keeps it shiny brown all day",
+   "subtitle_id": "Rambut kakakku berubah warna saat dia berbohong Kejujuran membuatnya cokelat mengkilap sepanjang hari",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "One little lie turns it bright green She said homework finished, hair turned green",
+   "subtitle_id": "Satu kebohongan kecil membuatnya hijau terang Dia bilang PR selesai, rambutnya jadi hijau",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Mom pointed, nice try, young lady, again Sister admitted homework hiding under her bed",
+   "subtitle_id": "Ibu menunjuk, usaha bagus, nona muda, lagi Kakak mengaku PR bersembunyi di bawah tempat tidurnya",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Hair turned brown again instantly, magically fast Dad asked who ate last cookie today",
+   "subtitle_id": "Rambut kembali cokelat seketika, ajaib dan cepat Ayah bertanya siapa makan kue terakhir hari ini",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Sister said dog did, hair turned purple We have no dog, Sister, remember that",
+   "subtitle_id": "Kakak bilang anjing pelakunya, rambut jadi ungu Kami tidak punya anjing, Kak, ingat itu",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "She confessed, cookie crumbs everywhere, obviously guilty At school, teacher asked about her homework",
+   "subtitle_id": "Dia mengaku, remah kue di mana-mana, jelas bersalah Di sekolah, guru bertanya tentang PR-nya",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Sister lied, hair flashed rainbow colors brightly She told truth, hair calmed down slowly",
+   "subtitle_id": "Kakak berbohong, rambut berkilau warna pelangi terang Dia berkata jujur, rambut tenang perlahan",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Grandma asked, am I best cook ever Sister paused, hair turned nervous orange suddenly",
+   "subtitle_id": "Nenek bertanya, apakah aku koki terbaik Kakak terdiam, rambut jadi oranye gugup tiba-tiba",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "She said yes, hair stayed shiny brown Actually hair shows feelings, not lies alone",
+   "subtitle_id": "Dia bilang ya, rambut tetap cokelat mengkilap Sebenarnya rambut menunjukkan perasaan, bukan hanya kebohongan",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Green meant nervous, purple meant feeling guilty Rainbow meant excited and very embarrassed together",
+   "subtitle_id": "Hijau berarti gugup, ungu berarti merasa bersalah Pelangi berarti bersemangat dan sangat malu bersamaan",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Sister smiled, finally someone understands me now Dad asked who broke flower vase yesterday",
+   "subtitle_id": "Kakak tersenyum, akhirnya ada yang memahamiku sekarang Ayah bertanya siapa memecahkan vas bunga kemarin",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Sister said me, hair stayed brown proudly Then my hair turned bright green suddenly",
+   "subtitle_id": "Kakak bilang aku, rambut tetap cokelat bangga Lalu rambutku berubah hijau terang tiba-tiba",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  },
+  {
+   "line": "Sister laughed, your turn, lying detector brother",
+   "subtitle_id": "Kakak tertawa, giliranmu, adik pendeteksi kebohongan",
+   "style": "town",
+   "scene": "sister-hair-lies"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

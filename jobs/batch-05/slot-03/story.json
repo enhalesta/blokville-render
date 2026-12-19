@@ -1,0 +1,130 @@
+{
+ "title": "The Mirror Blinks When You Don't",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "mirror",
+  "reflection",
+  "blink",
+  "bathroom",
+  "towel"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mirror-blinks",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside mirror-blinks",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My mirror blinked before I did last night I was brushing my teeth very slowly",
+   "subtitle_id": "Cerminku berkedip sebelum aku berkedip semalam Aku sedang menyikat gigiku sangat pelan",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "The bathroom light flickered exactly three times My reflection smiled, but I definitely didn't",
+   "subtitle_id": "Lampu kamar mandi berkedip tepat tiga kali Bayanganku tersenyum, tapi aku jelas tidak",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "I froze with toothbrush still in hand She tilted her head and whispered softly",
+   "subtitle_id": "Aku membeku, sikat gigi masih di tangan Dia memiringkan kepala dan berbisik pelan",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "You forgot to blink again, my friend I ran straight into my sister's room",
+   "subtitle_id": "Kamu lupa berkedip lagi, temanku Aku langsung lari ke kamar kakakku",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "She laughed and called me super dramatic But her bedroom mirror showed two sisters",
+   "subtitle_id": "Dia tertawa dan menyebutku sangat dramatis Tapi cermin kamarnya menunjukkan dua kakak",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "One sister waved from inside the glass The other stood beside me, shaking badly",
+   "subtitle_id": "Satu kakak melambai dari dalam kaca Yang lain berdiri di sampingku, gemetar hebat",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "We covered every mirror with thick towels At midnight, something tapped behind the fabric",
+   "subtitle_id": "Kami menutupi semua cermin dengan handuk tebal Tengah malam, sesuatu mengetuk di balik kain",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "Tap, tap, then a very soft giggle Mom said old houses always make noises",
+   "subtitle_id": "Tok, tok, lalu tawa kecil sangat pelan Ibu bilang rumah tua selalu mengeluarkan suara",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "Dad checked carefully, but found nobody there Then one towel slowly slid down alone",
+   "subtitle_id": "Ayah memeriksa teliti, tapi tidak menemukan siapa pun Lalu satu handuk perlahan melorot sendiri",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "My reflection stood much closer than before Her pale hand pressed against the glass",
+   "subtitle_id": "Bayanganku berdiri jauh lebih dekat dari sebelumnya Tangannya yang pucat menempel di kaca",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "She mouthed, please trade places with me I blinked fast, and she blinked later",
+   "subtitle_id": "Dia berbisik tanpa suara, tolong tukar tempat denganku Aku berkedip cepat, dia berkedip belakangan",
+   "style": "town",
+   "scene": "mirror-blinks"
+  },
+  {
+   "line": "Now she follows me from room to room Wait, did your mirror just blink too",
+   "subtitle_id": "Sekarang dia mengikutiku dari ruangan ke ruangan Tunggu, cerminmu baru saja berkedip juga?",
+   "style": "town",
+   "scene": "mirror-blinks"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

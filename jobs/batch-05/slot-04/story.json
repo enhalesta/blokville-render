@@ -1,0 +1,130 @@
+{
+ "title": "Our Classroom Clock Runs BACKWARDS at Lunch",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "classroom clock backwards",
+  "school lunch time",
+  "time backwards",
+  "classroom clock",
+  "school story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside classroom-clock-backwards",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside classroom-clock-backwards",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our classroom clock runs BACKWARDS every lunch! At noon, its hands spin the wrong way.",
+   "subtitle_id": "Jam kelas kami berjalan MUNDUR setiap makan siang! Saat tengah hari, jarumnya berputar ke arah salah.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "Yesterday, lunch ended before it even started. My sandwich was eaten, then suddenly whole again.",
+   "subtitle_id": "Kemarin, makan siang berakhir sebelum sempat dimulai. Sandwichku sudah dimakan, lalu tiba-tiba utuh lagi.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "Teacher checked her watch and gasped very loudly. It said eleven, then ten, then nine.",
+   "subtitle_id": "Guru memeriksa jamnya dan terkesiap sangat keras. Jamnya menunjukkan sebelas, lalu sepuluh, lalu sembilan.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "We started forgetting math, answer by answer. My best friend forgot my name completely.",
+   "subtitle_id": "Kami mulai melupakan matematika, jawaban demi jawaban. Sahabatku melupakan namaku sama sekali.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "Then he remembered being a tiny baby. Principal ran in, shouting, cover that clock!",
+   "subtitle_id": "Lalu dia ingat saat menjadi bayi kecil. Kepala sekolah berlari masuk, berteriak, tutupi jam itu!",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "We threw a blanket over it quickly. But ticking grew louder under the blanket.",
+   "subtitle_id": "Kami melempar selimut ke atasnya dengan cepat. Tapi bunyi tiknya makin keras di bawah selimut.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "Tick, tock, tick, tock, backwards and faster. Our lunchboxes opened and closed by themselves.",
+   "subtitle_id": "Tik, tok, tik, tok, mundur dan makin cepat. Kotak makan kami membuka dan menutup sendiri.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "Juice jumped back into its little carton. Then teacher noticed something on the clock.",
+   "subtitle_id": "Jus melompat kembali ke dalam kotaknya yang kecil. Lalu guru melihat sesuatu di jam itu.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "A tiny lunch bell was stuck inside. It rang only when hungry students stared.",
+   "subtitle_id": "Bel makan siang kecil terjebak di dalamnya. Bel itu berbunyi hanya saat murid lapar menatap.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "So the clock was rewinding lunch for us. It wanted everyone to get second helpings.",
+   "subtitle_id": "Jadi jam itu memutar ulang makan siang untuk kami. Jam itu ingin semua orang mendapat porsi kedua.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "We shared extra sandwiches with the whole class. Finally, the clock ticked forwards again, slowly.",
+   "subtitle_id": "Kami berbagi sandwich ekstra dengan seluruh kelas. Akhirnya, jam itu berdetak maju lagi, perlahan.",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  },
+  {
+   "line": "But today, my stomach growled at noon. And guess what the clock did next?",
+   "subtitle_id": "Tapi hari ini, perutku berbunyi saat tengah hari. Dan tebak apa yang dilakukan jam itu selanjutnya?",
+   "style": "town",
+   "scene": "classroom-clock-backwards"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

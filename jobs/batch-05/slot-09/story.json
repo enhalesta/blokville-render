@@ -1,0 +1,130 @@
+{
+ "title": "The New Kid Brought a Pet CLOUD",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "new kid pet cloud",
+  "pet cloud school",
+  "cloud in classroom",
+  "new student",
+  "school story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside new-kid-pet-cloud",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside new-kid-pet-cloud",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The new kid brought a pet CLOUD today! It floated above his desk, small and fluffy.",
+   "subtitle_id": "Anak baru membawa awan peliharaan hari ini! Awan itu melayang di atas mejanya, kecil dan lembut.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "He whispered, her name is Puff, be gentle. Teacher said, pets stay outside, no exceptions.",
+   "subtitle_id": "Dia berbisik, namanya Puff, bersikaplah lembut. Guru bilang, hewan peliharaan di luar, tanpa pengecualian.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "Puff turned gray and started to rumble. Tiny lightning zapped the whiteboard marker tray.",
+   "subtitle_id": "Puff berubah abu-abu dan mulai bergemuruh. Petir kecil menyambar tempat spidol papan tulis.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "Then Puff rained only on my homework. Everyone laughed, but the new kid cried.",
+   "subtitle_id": "Lalu Puff menghujani hanya PR-ku saja. Semua tertawa, tapi anak baru itu menangis.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "He said, Puff rains when I feel lonely. Our class went quiet, suddenly very guilty.",
+   "subtitle_id": "Dia bilang, Puff hujan saat aku merasa kesepian. Kelas kami menjadi diam, tiba-tiba sangat bersalah.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "I offered Puff my umbrella and sandwich. Puff sniffed, then made a tiny rainbow.",
+   "subtitle_id": "Aku menawarkan payung dan sandwichku kepada Puff. Puff mengendus, lalu membuat pelangi kecil.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "Teacher smiled and moved his desk closer. We gave Puff a corner with soft pillows.",
+   "subtitle_id": "Guru tersenyum dan mendekatkan mejanya. Kami memberi Puff sudut dengan bantal lembut.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "She watered our class plant every morning. She shaded us during hot afternoon lessons.",
+   "subtitle_id": "Dia menyirami tanaman kelas kami setiap pagi. Dia menaungi kami selama pelajaran sore yang panas.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "But one day, Puff grew huge overnight. She filled the ceiling, dark and rumbling.",
+   "subtitle_id": "Tapi suatu hari, Puff membesar semalam. Dia memenuhi langit-langit, gelap dan bergemuruh.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "The new kid whispered, she misses home. So we opened every window wide together.",
+   "subtitle_id": "Anak baru berbisik, dia rindu rumah. Jadi kami membuka semua jendela lebar-lebar bersama.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "Puff floated out, then circled back smiling. She chose our classroom as her home.",
+   "subtitle_id": "Puff melayang keluar, lalu berputar kembali sambil tersenyum. Dia memilih kelas kami sebagai rumahnya.",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  },
+  {
+   "line": "Now Puff rains only on quiz days. Wait, is that thunder I hear again?",
+   "subtitle_id": "Sekarang Puff hujan hanya pada hari kuis. Tunggu, apakah itu gemuruh yang kudengar lagi?",
+   "style": "town",
+   "scene": "new-kid-pet-cloud"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

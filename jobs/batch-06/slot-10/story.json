@@ -1,0 +1,88 @@
+{
+ "title": "Dad's Keys Won't Stop Jingling: KRING!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "jingling keys",
+  "funny dad story",
+  "kring chant",
+  "blocky story",
+  "viral chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dad-keys-kring",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside dad-keys-kring",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Dad's keys jingled loudly in his pocket today. Kring! Kring! Kring! He walked proudly toward the front door. Kring! Kring! Kring!",
+   "subtitle_id": "Kunci Ayah berdenting keras di sakunya hari ini. Kring! Kring! Kring! Dia berjalan bangga menuju pintu depan. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  },
+  {
+   "line": "Every single step made them jingle louder. Kring! Kring! Kring! Mom shook her keys in the kitchen. Kring! Kring! Kring!",
+   "subtitle_id": "Setiap langkah membuat kunci itu berdenting lebih keras. Kring! Kring! Kring! Ibu menggoyangkan kuncinya di dapur. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  },
+  {
+   "line": "Sister jingled her keys during homework time. Kring! Kring! Kring! Brother shook his piggy bank like keys. Kring! Kring! Kring!",
+   "subtitle_id": "Kakak mendentingkan kuncinya saat mengerjakan PR. Kring! Kring! Kring! Adik menggoyangkan celengannya seperti kunci. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  },
+  {
+   "line": "Grandma jingled her bracelets louder than everyone. Kring! Kring! Kring! Our neighbor jingled keys over the fence. Kring! Kring! Kring!",
+   "subtitle_id": "Nenek mendentingkan gelangnya lebih keras dari semua orang. Kring! Kring! Kring! Tetangga kami mendentingkan kunci dari balik pagar. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  },
+  {
+   "line": "The mayor jingled keys during his speech. Kring! Kring! Kring! Dad finally found the right front key. Kring! Kring! Kring!",
+   "subtitle_id": "Wali kota mendentingkan kunci saat pidatonya. Kring! Kring! Kring! Ayah akhirnya menemukan kunci depan yang benar. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  },
+  {
+   "line": "But the door was already wide open. Kring! Kring! Kring! Then Dad jingled his keys once more. Kring! Kring! Kring!",
+   "subtitle_id": "Tapi pintunya sudah terbuka lebar. Kring! Kring! Kring! Lalu Ayah mendentingkan kuncinya sekali lagi. Kring! Kring! Kring!",
+   "style": "town",
+   "scene": "dad-keys-kring"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

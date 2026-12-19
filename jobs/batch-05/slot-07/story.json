@@ -1,0 +1,130 @@
+{
+ "title": "In This Town, Forgotten Umbrellas Follow You Home",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "forgotten umbrella",
+  "follow home",
+  "town rule",
+  "rain",
+  "grandma"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside forgotten-umbrellas",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside forgotten-umbrellas",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town, forgotten umbrellas follow you home. They hop behind you, tip, tap, tip.",
+   "subtitle_id": "Di kota ini, payung terlupa mengikutimu pulang. Mereka melompat di belakangmu, tip, tap, tip.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "I left mine at the bakery yesterday. By dinner, it was tapping our window.",
+   "subtitle_id": "Aku meninggalkan payungku di toko roti kemarin. Saat makan malam, payung itu mengetuk jendela kami.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Mom said, just let the poor thing in. It shook off rain and sighed happily.",
+   "subtitle_id": "Ibu bilang, biarkan saja kasihan dia masuk. Payung itu mengibaskan hujan dan mendesah senang.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Then my neighbor forgot three umbrellas downtown. All three marched home in single file.",
+   "subtitle_id": "Lalu tetanggaku melupakan tiga payung di pusat kota. Ketiganya berbaris pulang satu per satu.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Soon our street was full of hopping umbrellas. Red ones, striped ones, one tiny spotted one.",
+   "subtitle_id": "Segera jalan kami penuh payung melompat-lompat. Yang merah, yang bergaris, satu kecil polkadot.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "But one old yellow umbrella looked lost. It kept tapping doors nobody answered.",
+   "subtitle_id": "Tapi satu payung kuning tua terlihat tersesat. Ia terus mengetuk pintu yang tak ada yang menjawab.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Grandma saw it and suddenly gasped loudly. That umbrella was mine sixty years ago!",
+   "subtitle_id": "Nenek melihatnya dan tiba-tiba terkesiap keras. Payung itu milikku enam puluh tahun lalu!",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "She had forgotten it at her first dance. The umbrella remembered her, all this time.",
+   "subtitle_id": "Dia melupakannya di pesta dansa pertamanya. Payung itu mengingatnya, selama ini.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "It opened above her like an old friend. Grandma danced under it in the sunshine.",
+   "subtitle_id": "Ia terbuka di atasnya seperti teman lama. Nenek menari di bawahnya di bawah sinar matahari.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Now nobody leaves umbrellas behind anymore. We check cafes, buses, benches, everywhere.",
+   "subtitle_id": "Sekarang tidak ada yang meninggalkan payung lagi. Kami memeriksa kafe, bus, bangku, di mana-mana.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "Because forgotten things just want to come home. Tonight, something tapped my window again.",
+   "subtitle_id": "Karena benda terlupa hanya ingin pulang. Malam ini, sesuatu mengetuk jendelaku lagi.",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  },
+  {
+   "line": "That was my umbrella, already brought home... Wait. Whose umbrella is standing behind me?",
+   "subtitle_id": "Itu payungku, padahal sudah kubawa pulang... Tunggu. Payung siapa yang berdiri di belakangku?",
+   "style": "town",
+   "scene": "forgotten-umbrellas"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

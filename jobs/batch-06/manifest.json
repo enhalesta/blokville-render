@@ -1,0 +1,105 @@
+{
+ "batch": "batch-06",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "grandpa-glasses-breakfast",
+   "name": "01-grandpa-glasses-breakfast",
+   "title": "Grandpa's Glasses Show Tomorrow's Breakfast!",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 175,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 2,
+   "slug": "promise-bell",
+   "name": "02-promise-bell",
+   "title": "In This Town, Every Promise Rings a Tiny BELL",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 164,
+   "est_dur_s": 39
+  },
+  {
+   "slot": 3,
+   "slug": "attic-doll-name",
+   "name": "03-attic-doll-name",
+   "title": "The Doll in the Attic Learned My Name",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 170,
+   "est_dur_s": 45
+  },
+  {
+   "slot": 4,
+   "slug": "classroom-fish-minds",
+   "name": "04-classroom-fish-minds",
+   "title": "Our Classroom Fish Can Read Our Minds",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 169,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 5,
+   "slug": "rooster-kukuruyuk",
+   "name": "05-rooster-kukuruyuk",
+   "title": "The Neighbor's Rooster Won't Stop Crowing: KUKURUYUK!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 121,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 6,
+   "slug": "sister-hair-lies",
+   "name": "06-sister-hair-lies",
+   "title": "My Sister's Hair Changes Color When She Lies!",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 175,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 7,
+   "slug": "sad-puddles",
+   "name": "07-sad-puddles",
+   "title": "In This Town, Sad People Leave PUDDLES Behind",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 168,
+   "est_dur_s": 40
+  },
+  {
+   "slot": 8,
+   "slug": "knock-twice-3am",
+   "name": "08-knock-twice-3am",
+   "title": "Every Night at 3 AM, Someone Knocks TWICE",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 168,
+   "est_dur_s": 45
+  },
+  {
+   "slot": 9,
+   "slug": "lost-pencil-answers",
+   "name": "09-lost-pencil-answers",
+   "title": "The Lost Pencil Writes Answers by Itself!",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 168,
+   "est_dur_s": 40
+  },
+  {
+   "slot": 10,
+   "slug": "dad-keys-kring",
+   "name": "10-dad-keys-kring",
+   "title": "Dad's Keys Won't Stop Jingling: KRING!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 121,
+   "est_dur_s": 32
+  }
+ ]
+}

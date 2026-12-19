@@ -1,0 +1,130 @@
+{
+ "title": "The Lost Pencil Writes Answers by Itself!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "lost pencil answers",
+  "magic pencil school",
+  "pencil writes itself",
+  "school quiz",
+  "school story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside lost-pencil-answers",
+   "lines": [
+    4,
+    8,
+    12
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside lost-pencil-answers",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The lost pencil writes answers by ITSELF! I found it under my desk Monday.",
+   "subtitle_id": "Pensil hilang itu menulis jawaban dengan sendirinya! Aku menemukannya di bawah mejaku hari Senin.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "It was yellow, chewed, and strangely warm. During the quiz, it rolled toward me.",
+   "subtitle_id": "Pensil itu kuning, tergigit, dan hangat aneh. Saat kuis, pensil itu menggelinding ke arahku.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Then it wrote seven, all by itself. The answer was correct, teacher looked surprised.",
+   "subtitle_id": "Lalu pensil itu menulis tujuh, dengan sendirinya. Jawabannya benar, guru terlihat terkejut.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Next, it wrote a whole history paragraph. My hand was not even touching it.",
+   "subtitle_id": "Selanjutnya, pensil itu menulis paragraf sejarah lengkap. Tanganku bahkan tidak menyentuhnya sama sekali.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Classmates whispered, that pencil knows everything, wow. I hid it inside my pencil case.",
+   "subtitle_id": "Teman sekelas berbisik, pensil itu tahu segalanya, wow. Aku menyembunyikannya di dalam kotak pensilku.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "That night, scratching came from my backpack. Scratch, scratch, scratch, writing in the dark.",
+   "subtitle_id": "Malam itu, suara goresan datang dari ranselku. Gores, gores, gores, menulis dalam gelap.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Morning came, my notebook was full already. But every page said the same thing.",
+   "subtitle_id": "Pagi tiba, buku catatanku sudah penuh. Tapi setiap halaman mengatakan hal yang sama.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Please return me to desk number nine. Desk nine belonged to a quiet girl.",
+   "subtitle_id": "Tolong kembalikan aku ke meja nomor sembilan. Meja sembilan milik seorang gadis pendiam.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "She had lost it before big exam. I returned it, hands shaking a little.",
+   "subtitle_id": "Dia kehilangannya sebelum ujian besar. Aku mengembalikannya, tangan sedikit gemetar.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "She smiled and whispered, thank you, partner. Partner? The pencil tapped twice, happily agreeing.",
+   "subtitle_id": "Dia tersenyum dan berbisik, terima kasih, partner. Partner? Pensil itu mengetuk dua kali, setuju gembira.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "It only writes for students who study. She studied hard, pencil just helped remember.",
+   "subtitle_id": "Pensil itu hanya menulis untuk murid yang belajar. Dia belajar keras, pensil hanya membantu mengingat.",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  },
+  {
+   "line": "Now my own pencil feels strangely warm. Wait, did it just move by itself?",
+   "subtitle_id": "Sekarang pensilku sendiri terasa hangat aneh. Tunggu, apakah pensil itu baru bergerak sendiri?",
+   "style": "town",
+   "scene": "lost-pencil-answers"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}
