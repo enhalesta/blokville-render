@@ -1,0 +1,88 @@
+{
+ "title": "Dad's Belly Won't Stop Drumming: DUM!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "dad belly drum",
+  "dum dum chant",
+  "family dance chant",
+  "belly drumming comedy",
+  "silly dad song"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dad-belly-dum",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside dad-belly-dum",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Dad ate three bowls of noodles Dum! Dum! Dum! His belly started drumming all alone Dum! Dum! Dum!",
+   "subtitle_id": "Ayah makan tiga mangkuk mi Dum! Dum! Dum! Perutnya mulai menabuh sendiri Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  },
+  {
+   "line": "Mom heard music from the kitchen Dum! Dum! Dum! Brother danced around the dinner table Dum! Dum! Dum!",
+   "subtitle_id": "Ibu mendengar musik dari dapur Dum! Dum! Dum! Kakak menari mengelilingi meja makan Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  },
+  {
+   "line": "Sister clapped faster and faster tonight Dum! Dum! Dum! Grandma shook maracas with huge grin Dum! Dum! Dum!",
+   "subtitle_id": "Kakak perempuan bertepuk makin cepat malam ini Dum! Dum! Dum! Nenek menggoyang marakas dengan senyum lebar Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  },
+  {
+   "line": "Neighbors knocked, joining our silly parade Dum! Dum! Dum! Dad laughed, bouncing like jelly mountain Dum! Dum! Dum!",
+   "subtitle_id": "Tetangga mengetuk, ikut parade konyol kami Dum! Dum! Dum! Ayah tertawa, memantul seperti gunung jeli Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  },
+  {
+   "line": "Even dog howled in perfect rhythm Dum! Dum! Dum! Belly drummed louder during dessert time Dum! Dum! Dum!",
+   "subtitle_id": "Bahkan anjing melolong dengan ritme sempurna Dum! Dum! Dum! Perut menabuh lebih keras saat pencuci mulut Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  },
+  {
+   "line": "Dad promised smaller dinners tomorrow night Dum! Dum! Dum! But belly whispered, encore please everyone Dum! Dum! Dum!",
+   "subtitle_id": "Ayah berjanji makan malam lebih sedikit besok Dum! Dum! Dum! Tapi perut berbisik, sekali lagi semuanya Dum! Dum! Dum!",
+   "style": "town",
+   "scene": "dad-belly-dum"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

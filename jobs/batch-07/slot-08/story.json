@@ -1,0 +1,123 @@
+{
+ "title": "Never Wave Back at the Window Man",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "window man",
+  "abandoned house",
+  "grandma warning",
+  "music box",
+  "lonely ghost"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside window-man-wave",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside window-man-wave",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Every night someone waves from abandoned house His shadow stands behind broken upstairs window",
+   "subtitle_id": "Setiap malam seseorang melambai dari rumah kosong Bayangannya berdiri di balik jendela atas yang rusak",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "Grandma warned never wave back at him \"He only wants company,\" she whispered fearfully",
+   "subtitle_id": "Nenek memperingatkan jangan pernah membalas lambaian kepadanya \"Ia hanya ingin ditemani,\" bisiknya ketakutan",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "My friend laughed and waved anyway yesterday Window man stopped moving and stared silently",
+   "subtitle_id": "Temanku tertawa dan tetap melambai kemarin Pria jendela berhenti bergerak dan menatap diam",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "Then he smiled with too many teeth That night knocking followed my friend home",
+   "subtitle_id": "Lalu ia tersenyum dengan gigi yang terlalu banyak Malam itu ketukan mengikuti temanku pulang",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "Tap tap tap echoed from every window We covered mirrors and locked every door",
+   "subtitle_id": "Tok tok tok bergema dari setiap jendela Kami menutupi cermin dan mengunci setiap pintu",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "At midnight his shadow crossed our yard He carried an empty chair toward us",
+   "subtitle_id": "Tengah malam bayangannya melintasi halaman kami Ia membawa kursi kosong ke arah kami",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "\"Sit with me,\" he mouthed through glass My sister grabbed Grandma's old music box",
+   "subtitle_id": "\"Duduklah bersamaku,\" gerak bibirnya lewat kaca Kakakku mengambil kotak musik tua Nenek",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "She wound it and played gentle lullaby Window man paused and tilted his head",
+   "subtitle_id": "Ia memutarnya dan memainkan lagu pengantar tidur lembut Pria jendela berhenti dan memiringkan kepalanya",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "Tears rolled down his long pale face He waved goodbye and faded into moonlight",
+   "subtitle_id": "Air mata mengalir di wajah panjang pucatnya Ia melambai selamat tinggal dan memudar ke cahaya bulan",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "Morning revealed his chair outside our porch On it sat a tiny thank-you card",
+   "subtitle_id": "Pagi hari kursinya terlihat di luar teras kami Di atasnya ada kartu terima kasih kecil",
+   "style": "town",
+   "scene": "window-man-wave"
+  },
+  {
+   "line": "\"Lonely no more,\" the card said simply Now we leave music playing every night",
+   "subtitle_id": "\"Tidak kesepian lagi,\" kata kartu itu sederhana Kini kami membiarkan musik bermain setiap malam",
+   "style": "town",
+   "scene": "window-man-wave"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

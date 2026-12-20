@@ -1,0 +1,123 @@
+{
+ "title": "Our Teacher's Desk Drawer Hums at Night",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "teacher drawer",
+  "humming drawer",
+  "school mystery",
+  "tiny choir",
+  "blokville school"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside teacher-drawer-hums",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside teacher-drawer-hums",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our teacher's desk drawer hums at night Nobody believed me during class that morning",
+   "subtitle_id": "Laci meja guru kami berdengung di malam hari Tidak ada yang percaya padaku di kelas pagi itu",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "Then pencils rolled toward the drawer slowly The teacher smiled and locked it twice",
+   "subtitle_id": "Lalu pensil-pensil menggelinding pelan ke arah laci Guru tersenyum dan menguncinya dua kali",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "She warned us never to open it At lunch humming echoed through empty classroom",
+   "subtitle_id": "Dia memperingatkan kami jangan pernah membukanya Saat makan siang dengungan bergema di kelas kosong",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "My friend pressed ear against the wood Inside something sang our names very softly",
+   "subtitle_id": "Temanku menempelkan telinga ke kayunya Di dalamnya sesuatu menyanyikan nama kami sangat lembut",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "The principal arrived holding a silver key He said drawer only hums before surprises",
+   "subtitle_id": "Kepala sekolah datang memegang kunci perak Dia bilang laci hanya berdengung sebelum kejutan",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "That afternoon lights flickered three times suddenly Every book opened to the same page",
+   "subtitle_id": "Sore itu lampu tiba-tiba berkelip tiga kali Semua buku terbuka ke halaman yang sama",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "The page showed a tiny golden door Teacher finally unlocked drawer with shaking hands",
+   "subtitle_id": "Halaman itu menunjukkan pintu emas kecil Guru akhirnya membuka laci dengan tangan gemetar",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "Inside sat a miniature classroom choir singing Tiny students waved from their tiny desks",
+   "subtitle_id": "Di dalamnya ada paduan suara kelas mini bernyanyi Murid-murid kecil melambai dari meja kecil mereka",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "They had practiced our school song secretly Teacher laughed because surprise was finally ready",
+   "subtitle_id": "Mereka diam-diam berlatih lagu sekolah kami Guru tertawa karena kejutannya akhirnya siap",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "Tomorrow they would perform for whole school We promised secrecy until the morning assembly",
+   "subtitle_id": "Besok mereka akan tampil untuk seluruh sekolah Kami berjanji merahasiakannya sampai upacara pagi",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  },
+  {
+   "line": "But drawer still hums every single night Now tiny voices sing my name too",
+   "subtitle_id": "Tapi laci itu masih berdengung setiap malam Sekarang suara-suara kecil menyanyikan namaku juga",
+   "style": "town",
+   "scene": "teacher-drawer-hums"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

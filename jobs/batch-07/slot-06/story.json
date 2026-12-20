@@ -1,0 +1,123 @@
+{
+ "title": "Mom's Soup Tells Tomorrow's Weather",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "mom soup",
+  "weather prediction",
+  "family kitchen",
+  "snow surprise",
+  "grandma visit"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mom-soup-weather",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside mom-soup-weather",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Mom's soup bubbled before every rainy morning She tasted it and smiled knowingly today",
+   "subtitle_id": "Sup Ibu bergelembung sebelum setiap pagi hujan Ia mencicipinya dan tersenyum penuh arti hari ini",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "\"Tomorrow brings sunshine,\" she announced at breakfast Dad laughed and packed his umbrella anyway",
+   "subtitle_id": "\"Besok cerah,\" katanya saat sarapan Ayah tertawa dan tetap membawa payungnya",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "Next day sunshine warmed our whole street Next evening soup tasted salty and cold",
+   "subtitle_id": "Keesokan harinya sinar matahari menghangatkan seluruh jalan kami Malam berikutnya sup terasa asin dan dingin",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "\"Storm tomorrow,\" Mom warned us very seriously We closed windows and moved garden chairs",
+   "subtitle_id": "\"Besok badai,\" Ibu memperingatkan kami dengan sangat serius Kami menutup jendela dan memindahkan kursi taman",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "Morning thunder shook every window in town Neighbors asked how Mom always knew everything",
+   "subtitle_id": "Pagi hari guntur mengguncang setiap jendela kota Tetangga bertanya bagaimana Ibu selalu tahu segalanya",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "She shrugged and stirred her giant pot Then soup turned purple and sparkled brightly",
+   "subtitle_id": "Ia mengangkat bahu dan mengaduk panci raksasanya Lalu sup berubah ungu dan berkilau terang",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "\"Snow tomorrow,\" she whispered looking outside worriedly But summer heat melted ice cream instantly",
+   "subtitle_id": "\"Besok salju,\" bisiknya sambil menatap keluar cemas Padahal panas musim panas melelehkan es krim seketika",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "We bought mittens just in case anyway Dawn arrived with soft white snowflakes everywhere",
+   "subtitle_id": "Kami membeli sarung tangan untuk berjaga-jaga saja Fajar tiba dengan kepingan salju putih lembut di mana-mana",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "Our street cheered and built tiny snowmen News reporters surrounded Mom with microphones excitedly",
+   "subtitle_id": "Jalan kami bersorak dan membuat manusia salju kecil Wartawan berita mengelilingi Ibu dengan mikrofon penuh semangat",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "She served everyone warm bowls of soup Suddenly soup tasted sweet like birthday cake",
+   "subtitle_id": "Ia menyajikan semangkuk sup hangat untuk semua orang Tiba-tiba sup terasa manis seperti kue ulang tahun",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  },
+  {
+   "line": "\"Tomorrow something wonderful happens,\" Mom said smiling Next morning Grandma arrived carrying surprise presents",
+   "subtitle_id": "\"Besok sesuatu yang indah terjadi,\" kata Ibu tersenyum Pagi berikutnya Nenek tiba membawa hadiah kejutan",
+   "style": "town",
+   "scene": "mom-soup-weather"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

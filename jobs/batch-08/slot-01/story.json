@@ -1,0 +1,123 @@
+{
+ "title": "Grandma's Purse Holds a Whole Picnic",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandma purse magic",
+  "family picnic surprise",
+  "tiny purse big lunch",
+  "grandma magic trick",
+  "picnic comedy story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandma-purse-picnic",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside grandma-purse-picnic",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandma arrived carrying one tiny purple purse We laughed because lunch was still missing",
+   "subtitle_id": "Nenek datang membawa satu tas ungu kecil Kami tertawa karena makan siang belum ada",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Grandma winked and opened its golden clasp First came sandwiches stacked like tall towers",
+   "subtitle_id": "Nenek mengedip lalu membuka gesper emasnya Pertama muncul sandwich bertumpuk seperti menara tinggi",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Then lemonade bottles rolled across the blanket Brother gasped when cupcakes popped out singing",
+   "subtitle_id": "Lalu botol limun menggelinding di atas tikar Kakak terkejut saat cupcake muncul sambil bernyanyi",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Mom whispered that purse defied all logic Grandma pulled out chairs, tables, and umbrellas",
+   "subtitle_id": "Ibu berbisik tas itu melawan semua logika Nenek mengeluarkan kursi, meja, dan payung",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Even our dog found his favorite bone Then tiny fireworks sparkled above the sandwiches",
+   "subtitle_id": "Bahkan anjing kami menemukan tulang kesukaannya Lalu kembang api kecil berkilau di atas sandwich",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Neighbors gathered, wondering how everything fit inside Grandma said love makes room for everyone",
+   "subtitle_id": "Tetangga berkumpul, heran bagaimana semuanya muat Nenek bilang cinta memberi ruang untuk semua",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "She shared every bite with smiling strangers Suddenly the purse began wiggling and giggling",
+   "subtitle_id": "Ia membagikan setiap gigitan kepada orang asing tersenyum Tiba-tiba tas itu mulai bergoyang dan terkikik",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "A miniature chef climbed out holding soup He bowed and asked for dessert orders",
+   "subtitle_id": "Koki mini memanjat keluar sambil memegang sup Ia membungkuk dan menanyakan pesanan pencuci mulut",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "We ordered strawberry cake with rainbow sprinkles The purse sneezed confetti over our heads",
+   "subtitle_id": "Kami memesan kue stroberi dengan taburan pelangi Tas itu bersin confetti ke atas kepala kami",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "Grandma laughed until her glasses slipped sideways Then she packed everything back before sunset",
+   "subtitle_id": "Nenek tertawa sampai kacamatanya melorot miring Lalu ia mengemas semuanya kembali sebelum senja",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  },
+  {
+   "line": "But one cupcake remained on my plate Grandma whispered, magic always leaves something sweet",
+   "subtitle_id": "Tapi satu cupcake tersisa di piringku Nenek berbisik, keajaiban selalu meninggalkan sesuatu manis",
+   "style": "town",
+   "scene": "grandma-purse-picnic"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

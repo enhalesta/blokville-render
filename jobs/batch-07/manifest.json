@@ -1,0 +1,105 @@
+{
+ "batch": "batch-07",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "dad-laugh-furniture-dance",
+   "name": "01-dad-laugh-furniture-dance",
+   "title": "Dad's Laugh Makes the Furniture DANCE",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 2,
+   "slug": "yawn-steals-minute",
+   "name": "02-yawn-steals-minute",
+   "title": "In This Town, Every Yawn Steals One Minute",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 36
+  },
+  {
+   "slot": 3,
+   "slug": "hallway-longer-midnight",
+   "name": "03-hallway-longer-midnight",
+   "title": "The Hallway Gets LONGER After Midnight",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 4,
+   "slug": "teacher-drawer-hums",
+   "name": "04-teacher-drawer-hums",
+   "title": "Our Teacher's Desk Drawer Hums at Night",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 5,
+   "slug": "grandpa-knees-krek",
+   "name": "05-grandpa-knees-krek",
+   "title": "My Grandpa's Knees Won't Stop Creaking: KREK!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  },
+  {
+   "slot": 6,
+   "slug": "mom-soup-weather",
+   "name": "06-mom-soup-weather",
+   "title": "Mom's Soup Tells Tomorrow's Weather",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 7,
+   "slug": "lost-socks-gloves",
+   "name": "07-lost-socks-gloves",
+   "title": "In This Town, Lost Socks Come Back as GLOVES",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 157,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 8,
+   "slug": "window-man-wave",
+   "name": "08-window-man-wave",
+   "title": "Never Wave Back at the Window Man",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 155,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 9,
+   "slug": "library-book-ending",
+   "name": "09-library-book-ending",
+   "title": "The Library Book Rewrites Its Ending",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 10,
+   "slug": "sister-shoes-cit",
+   "name": "10-sister-shoes-cit",
+   "title": "My Sister's Shoes Won't Stop Squeaking: CIT!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  }
+ ]
+}

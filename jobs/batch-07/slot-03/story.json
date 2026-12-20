@@ -1,0 +1,123 @@
+{
+ "title": "The Hallway Gets LONGER After Midnight",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "long hallway",
+  "midnight",
+  "scary hallway",
+  "grandma secret",
+  "blokville horror"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside hallway-longer-midnight",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside hallway-longer-midnight",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our hallway gets longer after midnight always I counted ten steps before bedtime tonight",
+   "subtitle_id": "Lorong kami selalu memanjang setelah tengah malam Aku menghitung sepuluh langkah sebelum tidur malam ini",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "At midnight there were fifty dark steps My bedroom door looked very far away",
+   "subtitle_id": "Saat tengah malam ada lima puluh langkah gelap Pintu kamarku terlihat sangat jauh",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "A tiny light flickered near the end I heard soft footsteps following behind me",
+   "subtitle_id": "Cahaya kecil berkelip di dekat ujungnya Aku mendengar langkah lembut mengikuti di belakangku",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "But nobody stood there when I turned The family photos all faced the wall",
+   "subtitle_id": "Tapi tidak ada siapa pun saat aku menoleh Semua foto keluarga menghadap ke dinding",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "One picture whispered my name very quietly I ran but hallway stretched even longer",
+   "subtitle_id": "Satu foto membisikkan namaku sangat pelan Aku berlari tapi lorongnya memanjang lebih jauh",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "My sister called from her bedroom door Her voice sounded miles and miles away",
+   "subtitle_id": "Saudara perempuanku memanggil dari pintu kamarnya Suaranya terdengar bermil-mil jauhnya",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "Grandma warned never to run after midnight She said walking backwards breaks the spell",
+   "subtitle_id": "Nenek memperingatkan jangan pernah berlari setelah tengah malam Dia bilang berjalan mundur mematahkan mantranya",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "I closed my eyes and walked backwards The footsteps stopped right beside my shoulder",
+   "subtitle_id": "Aku menutup mata dan berjalan mundur Langkah kaki itu berhenti tepat di samping bahuku",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "Something cold breathed softly near my ear Then I bumped into my own door",
+   "subtitle_id": "Sesuatu yang dingin bernapas lembut dekat telingaku Lalu aku menabrak pintuku sendiri",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "The hallway shrank back to ten steps Inside my room clock showed midnight exactly",
+   "subtitle_id": "Lorongnya menyusut kembali menjadi sepuluh langkah Di dalam kamarku jam menunjukkan tepat tengah malam",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  },
+  {
+   "line": "Grandma smiled because she knew the secret But tonight the hallway waits for me",
+   "subtitle_id": "Nenek tersenyum karena dia tahu rahasianya Tapi malam ini lorong itu menungguku",
+   "style": "town",
+   "scene": "hallway-longer-midnight"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

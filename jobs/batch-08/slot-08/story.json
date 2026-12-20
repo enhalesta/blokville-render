@@ -1,0 +1,123 @@
+{
+ "title": "Someone Keeps Moving Grandpa's Chair",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa",
+  "chair",
+  "grandma",
+  "sunrise",
+  "memory"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandpa-chair-moved",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside grandpa-chair-moved",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa's old chair sits beside the fireplace. Every morning someone moves it slightly left.",
+   "subtitle_id": "Kursi tua Kakek berada di samping perapian. Setiap pagi seseorang menggesernya sedikit ke kiri.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Grandpa swears he never touched it overnight. Dad blamed our cat sleeping underneath it.",
+   "subtitle_id": "Kakek bersumpah ia tidak pernah menyentuhnya semalaman. Ayah menyalahkan kucing kami yang tidur di bawahnya.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Mom placed tape marks around chair legs. Next morning chair crossed tape marks again.",
+   "subtitle_id": "Ibu menempelkan tanda selotip di sekitar kaki kursi. Pagi berikutnya kursi melewati tanda selotip lagi.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Sister hid camera behind tall bookshelf quietly. Camera recorded empty room all night long.",
+   "subtitle_id": "Kakak menyembunyikan kamera di belakang rak buku tinggi diam-diam. Kamera merekam ruangan kosong sepanjang malam.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Then chair creaked once at midnight exactly. Nobody sat there but cushion sank slowly.",
+   "subtitle_id": "Lalu kursi berderit sekali tepat tengah malam. Tidak ada yang duduk, tetapi bantalannya tenggelam pelan.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "We heard soft humming from empty chair. Grandpa smiled like he recognized that song.",
+   "subtitle_id": "Kami mendengar gumaman lembut dari kursi kosong. Kakek tersenyum seperti mengenali lagu itu.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "He said Grandma always hummed while knitting. Her favorite chair faced morning sunlight daily.",
+   "subtitle_id": "Ia bilang Nenek selalu bergumam sambil merajut. Kursi favoritnya menghadap sinar matahari pagi setiap hari.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Someone kept turning it toward sunrise again. That night we left warm tea nearby.",
+   "subtitle_id": "Seseorang terus memutarnya menghadap matahari terbit lagi. Malam itu kami meninggalkan teh hangat di dekatnya.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Morning came chair faced window perfectly still. Tea was gone knitting needles lay crossed.",
+   "subtitle_id": "Pagi datang, kursi menghadap jendela dengan sempurna dan diam. Teh habis, jarum rajut tergeletak bersilangan.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Grandpa whispered thank you for visiting love. Now we never move chair back again.",
+   "subtitle_id": "Kakek berbisik, terima kasih sudah berkunjung, sayang. Sekarang kami tidak pernah mengembalikan kursi itu lagi.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  },
+  {
+   "line": "Every sunrise cushion dips beside Grandpa gently. Some love stays seated long after goodbye.",
+   "subtitle_id": "Setiap matahari terbit bantalannya menurun lembut di samping Kakek. Sebagian cinta tetap duduk lama setelah perpisahan.",
+   "style": "town",
+   "scene": "grandpa-chair-moved"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

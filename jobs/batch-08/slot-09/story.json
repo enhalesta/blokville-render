@@ -1,0 +1,123 @@
+{
+ "title": "The Chalkboard Answers Before We Ask",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "chalkboard",
+  "answers",
+  "school",
+  "hints",
+  "curiosity"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside chalkboard-answers-first",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside chalkboard-answers-first",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our chalkboard answers questions before we ask. Teacher writes problem answer appears underneath instantly.",
+   "subtitle_id": "Papan tulis kami menjawab pertanyaan sebelum kami bertanya. Guru menulis soal, jawaban langsung muncul di bawahnya.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Yesterday math answers arrived before homework started. Today history dates filled board during breakfast.",
+   "subtitle_id": "Kemarin jawaban matematika datang sebelum PR dimulai. Hari ini tanggal sejarah memenuhi papan saat sarapan.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Principal tested it with secret riddle today. Board wrote nice try principal try again.",
+   "subtitle_id": "Kepala sekolah mengujinya dengan teka-teki rahasia hari ini. Papan menulis, usaha bagus, Kepala Sekolah, coba lagi.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "My friend asked about tomorrow's spelling test. Board showed words we hadn't studied yet.",
+   "subtitle_id": "Temanku bertanya tentang tes ejaan besok. Papan menunjukkan kata yang belum kami pelajari.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Everyone cheered until teacher erased everything quickly. She said learning needs wondering first children.",
+   "subtitle_id": "Semua bersorak sampai guru menghapus semuanya dengan cepat. Ia bilang belajar perlu rasa ingin tahu dulu, anak-anak.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Board paused then drew giant question mark. Next morning board only gave small hints.",
+   "subtitle_id": "Papan berhenti lalu menggambar tanda tanya raksasa. Pagi berikutnya papan hanya memberi petunjuk kecil.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "It circled clues but hid final answers. Classmates worked together solving every puzzle happily.",
+   "subtitle_id": "Ia melingkari petunjuk tetapi menyembunyikan jawaban akhir. Teman sekelas bekerja sama memecahkan setiap teka-teki dengan gembira.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "New kid finally solved hardest riddle alone. Board applauded with chalk stars everywhere brightly.",
+   "subtitle_id": "Anak baru akhirnya memecahkan teka-teki tersulit sendirian. Papan bertepuk dengan bintang kapur cerah di mana-mana.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Teacher asked board why it changed suddenly. Board wrote you taught me patience today.",
+   "subtitle_id": "Guru bertanya kepada papan mengapa ia berubah tiba-tiba. Papan menulis, kalian mengajariku kesabaran hari ini.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Now answers wait until we truly try. Hints appear whenever someone feels stuck quietly.",
+   "subtitle_id": "Sekarang jawaban menunggu sampai kami sungguh mencoba. Petunjuk muncul setiap kali seseorang merasa buntu diam-diam.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  },
+  {
+   "line": "Our classroom feels magical but fair now. Curiosity always gets first turn here daily.",
+   "subtitle_id": "Kelas kami terasa ajaib tetapi adil sekarang. Rasa ingin tahu selalu mendapat giliran pertama di sini setiap hari.",
+   "style": "town",
+   "scene": "chalkboard-answers-first"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

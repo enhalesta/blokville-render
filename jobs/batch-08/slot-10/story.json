@@ -1,0 +1,88 @@
+{
+ "title": "My Cat's Tail Won't Stop Thumping: DUK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "cat",
+  "tail",
+  "duk",
+  "thump",
+  "drummer"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside cat-tail-duk",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside cat-tail-duk",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My cat sleeps beside my bed. Duk! Duk! Duk! Her tail thumps against wooden floor. Duk! Duk! Duk!",
+   "subtitle_id": "Kucingku tidur di samping tempat tidurku. Duk! Duk! Duk! Ekornya menghentak lantai kayu. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  },
+  {
+   "line": "I count softly one two three. Duk! Duk! Duk! She answers quickly every single time. Duk! Duk! Duk!",
+   "subtitle_id": "Aku menghitung pelan satu dua tiga. Duk! Duk! Duk! Ia menjawab cepat setiap kali. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  },
+  {
+   "line": "Mom hears thumping through kitchen wall. Duk! Duk! Duk! Dad dances slowly around breakfast table. Duk! Duk! Duk!",
+   "subtitle_id": "Ibu mendengar hentakan lewat dinding dapur. Duk! Duk! Duk! Ayah menari pelan mengelilingi meja sarapan. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  },
+  {
+   "line": "Sister claps hands with happy rhythm. Duk! Duk! Duk! Brother stomps feet beside bouncing cat. Duk! Duk! Duk!",
+   "subtitle_id": "Kakak bertepuk tangan mengikuti irama gembira. Duk! Duk! Duk! Adik menghentakkan kaki di samping kucing yang memantul. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  },
+  {
+   "line": "Grandma hums tune from comfy chair. Duk! Duk! Duk! Whole house joins our silly parade. Duk! Duk! Duk!",
+   "subtitle_id": "Nenek menggumamkan lagu dari kursi nyaman. Duk! Duk! Duk! Seluruh rumah ikut parade konyol kami. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  },
+  {
+   "line": "Cat finally naps after big finale. Duk! Duk! Duk! We whisper thanks to tiny drummer. Duk! Duk! Duk!",
+   "subtitle_id": "Kucing akhirnya tidur setelah penutup besar. Duk! Duk! Duk! Kami berbisik terima kasih kepada penabuh kecil. Duk! Duk! Duk!",
+   "style": "town",
+   "scene": "cat-tail-duk"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

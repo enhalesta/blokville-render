@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Lost Socks Come Back as GLOVES",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "lost socks",
+  "magic gloves",
+  "town fountain",
+  "mayor",
+  "laundry mystery"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside lost-socks-gloves",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside lost-socks-gloves",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In our town socks vanish mysteriously weekly Nobody ever finds their missing left sock",
+   "subtitle_id": "Di kota kami kaus kaki hilang misterius setiap minggu Tak ada yang menemukan kaus kaki kiri mereka yang hilang",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Instead gloves appear on every front porch Mrs Lopez lost red socks last Monday",
+   "subtitle_id": "Sebaliknya sarung tangan muncul di setiap teras depan Bu Lopez kehilangan kaus kaki merah Senin lalu",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Tuesday red gloves warmed her garden hands My brother tested it with striped socks",
+   "subtitle_id": "Selasa sarung tangan merah menghangatkan tangannya di kebun Adikku mengujinya dengan kaus kaki bergaris",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Next morning striped gloves matched perfectly outside Mayor declared official Lost Sock Day proudly",
+   "subtitle_id": "Pagi berikutnya sarung tangan bergaris yang cocok muncul di luar Wali kota mengumumkan Hari Kaus Kaki Hilang resmi dengan bangga",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Everyone dropped single socks into town fountain By sunset gloves covered every park bench",
+   "subtitle_id": "Semua orang menjatuhkan kaus kaki tunggal ke air mancur kota Saat matahari terbenam sarung tangan menutupi setiap bangku taman",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Children traded colors like shiny trading cards Then Grandpa lost his favorite polka-dot socks",
+   "subtitle_id": "Anak-anak menukar warna seperti kartu koleksi berkilau Lalu Kakek kehilangan kaus kaki polkadot kesayangannya",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Giant polka-dot gloves appeared outside town hall They were bigger than our family car",
+   "subtitle_id": "Sarung tangan polkadot raksasa muncul di luar balai kota Ukuran mereka lebih besar daripada mobil keluarga kami",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Mayor tried wearing one and fell over We turned them into cozy reading tents",
+   "subtitle_id": "Wali kota mencoba memakainya dan terjatuh Kami mengubahnya menjadi tenda baca yang nyaman",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Inside we found hundreds of missing socks Each sock held a tiny thank-you note",
+   "subtitle_id": "Di dalamnya kami menemukan ratusan kaus kaki yang hilang Setiap kaus kaki memegang catatan terima kasih kecil",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "\"Thanks for keeping feet warm,\" they wrote Town voted to protect the sock fountain",
+   "subtitle_id": "\"Terima kasih sudah menghangatkan kaki,\" tulis mereka Kota memilih melindungi air mancur kaus kaki itu",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  },
+  {
+   "line": "Now every glove gets a friendly wave And nobody worries about laundry day anymore",
+   "subtitle_id": "Kini setiap sarung tangan mendapat lambaian ramah Dan tak ada lagi yang khawatir soal hari mencuci",
+   "style": "town",
+   "scene": "lost-socks-gloves"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

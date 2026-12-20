@@ -1,0 +1,123 @@
+{
+ "title": "Dad's Laugh Makes the Furniture DANCE",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "dad laugh",
+  "dancing furniture",
+  "funny family",
+  "sofa dance",
+  "blokville"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dad-laugh-furniture-dance",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside dad-laugh-furniture-dance",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Dad laughed once and the sofa danced Then the table spun around three times",
+   "subtitle_id": "Ayah tertawa sekali dan sofa pun menari Lalu meja berputar sampai tiga kali",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "Mom dropped her spoon in total shock The chairs marched neatly across the kitchen",
+   "subtitle_id": "Ibu menjatuhkan sendoknya karena sangat terkejut Kursi-kursi berbaris rapi melintasi dapur",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "My little sister clapped along very happily Dad laughed again and lamps started bouncing",
+   "subtitle_id": "Adik perempuanku bertepuk tangan dengan sangat gembira Ayah tertawa lagi dan lampu mulai memantul",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "The fridge wiggled like a jelly mountain Our rug slid slowly toward the door",
+   "subtitle_id": "Kulkas bergoyang seperti gunung jeli Karpet kami meluncur pelan ke arah pintu",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "Grandma said this happened every springtime before She warned us never to tickle Dad",
+   "subtitle_id": "Nenek bilang ini selalu terjadi setiap musim semi Dia memperingatkan kami jangan pernah menggelitik Ayah",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "But my brother already held a feather He tickled Dad behind his left ear",
+   "subtitle_id": "Tapi saudara laki-lakiku sudah memegang sehelai bulu Dia menggelitik Ayah di belakang telinga kirinya",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "Dad roared laughing louder than thunder outside Every cupboard door flapped like tiny wings",
+   "subtitle_id": "Ayah tertawa terbahak lebih keras dari petir di luar Semua pintu lemari mengepak seperti sayap kecil",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "The whole house shook with silly music Then the furniture danced into the garden",
+   "subtitle_id": "Seluruh rumah bergoyang dengan musik konyol Lalu perabotan menari masuk ke taman",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "Neighbors watched our sofa doing the tango Mom finally laughed and joined the dance",
+   "subtitle_id": "Tetangga menonton sofa kami menari tango Ibu akhirnya tertawa dan ikut menari",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "Suddenly everything stopped and became quiet again Dad whispered furniture only dances when happy",
+   "subtitle_id": "Tiba-tiba semuanya berhenti dan menjadi tenang lagi Ayah berbisik perabotan hanya menari saat bahagia",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  },
+  {
+   "line": "So we promised to laugh together daily But tonight the sofa winked at me",
+   "subtitle_id": "Jadi kami berjanji tertawa bersama setiap hari Tapi malam ini sofa itu mengedip padaku",
+   "style": "town",
+   "scene": "dad-laugh-furniture-dance"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

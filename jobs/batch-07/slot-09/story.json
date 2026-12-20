@@ -1,0 +1,123 @@
+{
+ "title": "The Library Book Rewrites Its Ending",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "magic library book",
+  "bookmark",
+  "happy endings",
+  "school library",
+  "hopeful stories"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside library-book-ending",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside library-book-ending",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our school library book changed endings nightly Monday dragon befriended knight over warm muffins",
+   "subtitle_id": "Buku perpustakaan sekolah kami mengubah akhir cerita tiap malam Senin naga berteman dengan ksatria sambil makan muffin hangat",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Tuesday dragon opened bakery beside sparkling river Librarian noticed pages glowing under moonlight softly",
+   "subtitle_id": "Selasa naga membuka toko roti di tepi sungai berkilau Pustakawan melihat halaman bercahaya lembut di bawah cahaya bulan",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "\"Someone keeps helping story,\" she told us My classmate borrowed book for reading homework",
+   "subtitle_id": "\"Seseorang terus membantu cerita ini,\" katanya kepada kami Teman sekelasku meminjam buku itu untuk tugas membaca",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Next morning pirates apologized and planted flowers Then spaceship captain shared treasure with everyone",
+   "subtitle_id": "Pagi berikutnya bajak laut meminta maaf dan menanam bunga Lalu kapten pesawat luar angkasa membagi harta ke semua orang",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Each ending became kinder than one before We hid camera between tall bookshelves overnight",
+   "subtitle_id": "Setiap akhir cerita menjadi lebih baik dari sebelumnya Kami menyembunyikan kamera di antara rak buku tinggi semalaman",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Footage showed tiny bookmark walking around alone It carried pencil bigger than its body",
+   "subtitle_id": "Rekaman menunjukkan pembatas buku kecil berjalan sendirian Ia membawa pensil yang lebih besar dari tubuhnya",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Bookmark rewrote sad endings while everyone slept \"Stories deserve hope,\" it wrote in margins",
+   "subtitle_id": "Pembatas buku menulis ulang akhir sedih saat semua tidur \"Cerita layak mendapat harapan,\" tulisnya di pinggir halaman",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Principal wanted to lock book away forever Students protested with handmade story posters everywhere",
+   "subtitle_id": "Kepala sekolah ingin mengunci buku itu selamanya Para siswa protes dengan poster cerita buatan tangan di mana-mana",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Bookmark appeared and bowed before whole school It promised to keep originals available too",
+   "subtitle_id": "Pembatas buku muncul dan membungkuk di depan seluruh sekolah Ia berjanji tetap menyediakan akhir cerita aslinya juga",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Now readers choose happy or original ending Library added golden shelf for hopeful stories",
+   "subtitle_id": "Kini pembaca memilih akhir bahagia atau akhir asli Perpustakaan menambah rak emas untuk cerita penuh harapan",
+   "style": "town",
+   "scene": "library-book-ending"
+  },
+  {
+   "line": "Yesterday my bookmark moved beside my pillow Tonight perhaps my dreams get happier ending",
+   "subtitle_id": "Kemarin pembatas bukuku berpindah ke samping bantalku Malam ini mungkin mimpiku mendapat akhir yang lebih bahagia",
+   "style": "town",
+   "scene": "library-book-ending"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

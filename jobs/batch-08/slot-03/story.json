@@ -1,0 +1,123 @@
+{
+ "title": "The Basement Door Breathes When It Rains",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "basement door breathes",
+  "rainy house mystery",
+  "mild horror story",
+  "shy house guardian",
+  "spooky but cozy"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside basement-door-breathes",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside basement-door-breathes",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our basement door breathed whenever rain fell It inhaled slowly, then sighed through cracks",
+   "subtitle_id": "Pintu ruang bawah tanah kami bernapas saat hujan Ia menarik napas pelan, lalu mendesah lewat celah",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Sister heard it first during Friday storm The wooden door puffed like sleeping lungs",
+   "subtitle_id": "Kakak mendengarnya pertama saat badai Jumat Pintu kayu itu mengembang seperti paru-paru tidur",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Dad said old houses make strange noises But curtains fluttered toward the basement stairs",
+   "subtitle_id": "Ayah bilang rumah tua mengeluarkan suara aneh Tapi tirai berkibar ke arah tangga bawah",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Every breath pulled dust across the floor Mom placed candles beside the trembling handle",
+   "subtitle_id": "Setiap napas menarik debu melintasi lantai Ibu menaruh lilin di samping gagang bergetar",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Their flames leaned inward with every inhale Then something whispered my name downstairs softly",
+   "subtitle_id": "Apinya condong ke dalam setiap tarikan napas Lalu sesuatu membisikkan namaku pelan di bawah",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Brother hid behind Grandma's enormous knitted blanket Grandma listened carefully, then smiled very mysteriously",
+   "subtitle_id": "Kakak bersembunyi di balik selimut rajut raksasa Nenek Nenek mendengarkan baik-baik, lalu tersenyum sangat misterius",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "She knocked twice and waited without fear The door exhaled warm cinnamon-scented air gently",
+   "subtitle_id": "Ia mengetuk dua kali dan menunggu tanpa takut Pintu itu menghembuskan udara hangat beraroma kayu manis",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "A tiny voice apologized for scaring us It was the house's shy little guardian",
+   "subtitle_id": "Suara kecil meminta maaf karena menakuti kami Ternyata penjaga kecil rumah yang pemalu",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "Rain tickled its nose, causing giant sneezes We left tissues and hot cocoa downstairs",
+   "subtitle_id": "Hujan menggelitik hidungnya, menyebabkan bersin raksasa Kami meninggalkan tisu dan cokelat panas di bawah",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "The guardian promised to protect our dreams Now rainy nights sound cozy, not scary",
+   "subtitle_id": "Penjaga itu berjanji melindungi mimpi kami Kini malam hujan terdengar nyaman, bukan menakutkan",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  },
+  {
+   "line": "But sometimes it still whispers goodnight softly And we always whisper goodnight right back",
+   "subtitle_id": "Tapi kadang ia masih membisikkan selamat malam pelan Dan kami selalu membalas selamat malam juga",
+   "style": "town",
+   "scene": "basement-door-breathes"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

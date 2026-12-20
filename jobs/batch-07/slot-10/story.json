@@ -1,0 +1,88 @@
+{
+ "title": "My Sister's Shoes Won't Stop Squeaking: CIT!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "squeaky shoes",
+  "sister",
+  "cit chant",
+  "school parade",
+  "dance party"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside sister-shoes-cit",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside sister-shoes-cit",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My sister's new shoes squeak loudly Cit! Cit! Cit! Every single step echoes through hallway Cit! Cit! Cit!",
+   "subtitle_id": "Sepatu baru kakakku berdecit keras Cit! Cit! Cit! Setiap langkah bergema di lorong Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  },
+  {
+   "line": "Teacher hears us coming very early Cit! Cit! Cit! We tiptoe quietly past sleeping baby Cit! Cit! Cit!",
+   "subtitle_id": "Guru mendengar kami datang sangat awal Cit! Cit! Cit! Kami berjingkat pelan melewati bayi tidur Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  },
+  {
+   "line": "Shoes still sing around every corner Cit! Cit! Cit! Library suddenly turns into dance party Cit! Cit! Cit!",
+   "subtitle_id": "Sepatu tetap bernyanyi di setiap sudut Cit! Cit! Cit! Perpustakaan tiba-tiba jadi pesta dansa Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  },
+  {
+   "line": "Classmates happily clap along with rhythm Cit! Cit! Cit! Sister spins around and takes bow Cit! Cit! Cit!",
+   "subtitle_id": "Teman sekelas bertepuk tangan mengikuti irama Cit! Cit! Cit! Kakak berputar dan membungkuk hormat Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  },
+  {
+   "line": "Principal happily joins our silly parade Cit! Cit! Cit! Music teacher records that squeaky beat Cit! Cit! Cit!",
+   "subtitle_id": "Kepala sekolah ikut parade lucu kami Cit! Cit! Cit! Guru musik merekam ketukan berdecit itu Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  },
+  {
+   "line": "Whole school dances together after lunch Cit! Cit! Cit! Sister proudly wears those squeaky shoes Cit! Cit! Cit!",
+   "subtitle_id": "Seluruh sekolah menari bersama setelah makan siang Cit! Cit! Cit! Kakak bangga memakai sepatu berdecit itu Cit! Cit! Cit!",
+   "style": "town",
+   "scene": "sister-shoes-cit"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

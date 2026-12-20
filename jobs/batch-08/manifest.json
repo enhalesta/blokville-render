@@ -1,0 +1,105 @@
+{
+ "batch": "batch-08",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "grandma-purse-picnic",
+   "name": "01-grandma-purse-picnic",
+   "title": "Grandma's Purse Holds a Whole Picnic",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 2,
+   "slug": "apology-grows-flower",
+   "name": "02-apology-grows-flower",
+   "title": "In This Town, Every Apology Grows a Flower",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 36
+  },
+  {
+   "slot": 3,
+   "slug": "basement-door-breathes",
+   "name": "03-basement-door-breathes",
+   "title": "The Basement Door Breathes When It Rains",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 155,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 4,
+   "slug": "hamster-runs-school",
+   "name": "04-hamster-runs-school",
+   "title": "Our Class Hamster Runs the School at Night",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 5,
+   "slug": "dad-belly-dum",
+   "name": "05-dad-belly-dum",
+   "title": "Dad's Belly Won't Stop Drumming: DUM!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  },
+  {
+   "slot": 6,
+   "slug": "brother-shadow-copies",
+   "name": "06-brother-shadow-copies",
+   "title": "My Brother's Shadow Copies Everyone Else",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 7,
+   "slug": "rain-falls-up",
+   "name": "07-rain-falls-up",
+   "title": "In This Town, Rain Falls UP on Tuesdays",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 36
+  },
+  {
+   "slot": 8,
+   "slug": "grandpa-chair-moved",
+   "name": "08-grandpa-chair-moved",
+   "title": "Someone Keeps Moving Grandpa's Chair",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 9,
+   "slug": "chalkboard-answers-first",
+   "name": "09-chalkboard-answers-first",
+   "title": "The Chalkboard Answers Before We Ask",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 10,
+   "slug": "cat-tail-duk",
+   "name": "10-cat-tail-duk",
+   "title": "My Cat's Tail Won't Stop Thumping: DUK!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  }
+ ]
+}

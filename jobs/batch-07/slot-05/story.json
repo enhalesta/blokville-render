@@ -1,0 +1,88 @@
+{
+ "title": "My Grandpa's Knees Won't Stop Creaking: KREK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa knees",
+  "krek chant",
+  "funny grandpa",
+  "knee dance",
+  "blokville chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandpa-knees-krek",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside grandpa-knees-krek",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa stood up from his chair Krek! Krek! Krek! His knees creaked across the kitchen Krek! Krek! Krek!",
+   "subtitle_id": "Kakek berdiri dari kursinya Krek! Krek! Krek! Lututnya berderit melintasi dapur Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  },
+  {
+   "line": "Grandma laughed until her tea shook Krek! Krek! Krek! My sister danced to the rhythm Krek! Krek! Krek!",
+   "subtitle_id": "Nenek tertawa sampai tehnya bergoyang Krek! Krek! Krek! Saudara perempuanku menari mengikuti iramanya Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  },
+  {
+   "line": "Brother tapped spoons like tiny drums Krek! Krek! Krek! Dad tried dancing but knees answered Krek! Krek! Krek!",
+   "subtitle_id": "Saudara laki-lakiku mengetuk sendok seperti drum kecil Krek! Krek! Krek! Ayah mencoba menari tapi lututnya menjawab Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  },
+  {
+   "line": "Mom recorded everything for family movie Krek! Krek! Krek! Neighbors knocked asking about strange music Krek! Krek! Krek!",
+   "subtitle_id": "Ibu merekam semuanya untuk film keluarga Krek! Krek! Krek! Tetangga mengetuk bertanya soal musik aneh Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  },
+  {
+   "line": "Grandpa bowed like a famous dancer Krek! Krek! Krek! His knees played one final solo Krek! Krek! Krek!",
+   "subtitle_id": "Kakek membungkuk seperti penari terkenal Krek! Krek! Krek! Lututnya memainkan solo terakhir Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  },
+  {
+   "line": "Everyone clapped and shouted for encore Krek! Krek! Krek! Grandpa sat down smiling very proudly Krek! Krek! Krek!",
+   "subtitle_id": "Semua bertepuk tangan dan meminta encore Krek! Krek! Krek! Kakek duduk sambil tersenyum sangat bangga Krek! Krek! Krek!",
+   "style": "town",
+   "scene": "grandpa-knees-krek"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

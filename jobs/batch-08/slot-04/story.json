@@ -1,0 +1,123 @@
+{
+ "title": "Our Class Hamster Runs the School at Night",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "hamster runs school",
+  "class pet secret",
+  "night principal hamster",
+  "school comedy story",
+  "Biscuit hamster"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside hamster-runs-school",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside hamster-runs-school",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our class hamster secretly ran the school Every night, Biscuit escaped his cozy cage",
+   "subtitle_id": "Hamster kelas kami diam-diam menjalankan sekolah Setiap malam, Biscuit kabur dari kandang nyamannya",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "He wore tiny glasses and carried keys First, he checked homework under moonlight carefully",
+   "subtitle_id": "Ia memakai kacamata kecil dan membawa kunci Pertama, ia memeriksa PR di bawah cahaya bulan",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "Then he organized library books by color Principal's chair squeaked when Biscuit sat down",
+   "subtitle_id": "Lalu ia merapikan buku perpustakaan menurut warna Kursi kepala sekolah berderit saat Biscuit duduk",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "He stamped papers with his tiny paw Cafeteria menus suddenly included extra carrot cake",
+   "subtitle_id": "Ia mencap kertas dengan kaki kecilnya Menu kantin tiba-tiba ada kue wortel ekstra",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "Teacher wondered why pencils were perfectly sharpened Hallway floors sparkled brighter every single morning",
+   "subtitle_id": "Guru heran kenapa pensil diraut sempurna Lantai lorong berkilau lebih cerah setiap pagi",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "We installed a camera near his cage Biscuit waved directly at us that night",
+   "subtitle_id": "Kami memasang kamera dekat kandangnya Biscuit melambai langsung ke kami malam itu",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "He led mouse helpers through secret tunnels They fixed clocks, lights, and squeaky doors",
+   "subtitle_id": "Ia memimpin tikus pembantu lewat terowongan rahasia Mereka memperbaiki jam, lampu, dan pintu berderit",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "Then Biscuit planned Friday's surprise dance party Confetti cannons appeared beside the school stage",
+   "subtitle_id": "Lalu Biscuit merencanakan pesta dansa kejutan Jumat Meriam confetti muncul di samping panggung sekolah",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "Principal laughed when she saw the footage She promoted Biscuit to honorary night principal",
+   "subtitle_id": "Kepala sekolah tertawa saat melihat rekamannya Ia menaikkan Biscuit jadi kepala sekolah malam kehormatan",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "Now he gets weekends and sunflower seeds Our school runs smoothly thanks to Biscuit",
+   "subtitle_id": "Kini ia dapat akhir pekan dan biji bunga matahari Sekolah kami berjalan lancar berkat Biscuit",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  },
+  {
+   "line": "But homework still mysteriously checks itself nightly Biscuit winks whenever we mention Monday mornings",
+   "subtitle_id": "Tapi PR masih misterius memeriksa sendiri tiap malam Biscuit mengedip setiap kami menyebut Senin pagi",
+   "style": "town",
+   "scene": "hamster-runs-school"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

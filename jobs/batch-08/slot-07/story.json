@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Rain Falls UP on Tuesdays",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "rain",
+  "up",
+  "tuesday",
+  "town",
+  "cloud"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside rain-falls-up",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside rain-falls-up",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In this town rain falls upward Tuesdays. Every Tuesday morning puddles float into clouds.",
+   "subtitle_id": "Di kota ini hujan jatuh ke atas setiap Selasa. Setiap Selasa pagi genangan melayang ke awan.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Umbrellas open upside down above wet shoes. Mom catches raindrops rising past our window.",
+   "subtitle_id": "Payung terbuka terbalik di atas sepatu basah. Ibu menangkap tetes hujan yang naik melewati jendela kami.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Dad wears boots on his hands instead. Our teacher cancels outdoor lessons every Tuesday.",
+   "subtitle_id": "Ayah memakai sepatu bot di tangannya sebagai gantinya. Guru kami membatalkan pelajaran luar ruangan setiap Selasa.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "The mayor built ceilings over every sidewalk. Fish jump from ponds into silver clouds.",
+   "subtitle_id": "Wali kota membangun atap di atas setiap trotoar. Ikan melompat dari kolam ke awan perak.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Cats chase floating droplets across quiet rooftops. My sister bottled some upward rain yesterday.",
+   "subtitle_id": "Kucing mengejar tetes melayang di atap yang tenang. Kakakku membotolkan hujan naik itu kemarin.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "She opened it during math class today. Raindrops floated up and spelled hello teacher.",
+   "subtitle_id": "Ia membukanya saat pelajaran matematika hari ini. Tetes hujan melayang naik dan mengeja halo guru.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Everyone laughed while pencils drifted slowly upward. Principal announced Tuesday rain is officially magic.",
+   "subtitle_id": "Semua tertawa sementara pensil melayang pelan ke atas. Kepala sekolah mengumumkan hujan Selasa resmi ajaib.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Then one cloud knocked at our door. It wanted its lost rain back please.",
+   "subtitle_id": "Lalu satu awan mengetuk pintu kami. Ia ingin hujannya yang hilang kembali, tolong.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "We released every bottled drop before lunch. Rain rushed upward singing through bright chimneys.",
+   "subtitle_id": "Kami melepaskan setiap tetes dalam botol sebelum makan siang. Hujan melesat ke atas sambil bernyanyi melewati cerobong cerah.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "The cloud smiled and rained downward once. Just one gentle shower for thirsty gardens.",
+   "subtitle_id": "Awan tersenyum dan menurunkan hujan sekali. Hanya satu hujan lembut untuk taman yang haus.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  },
+  {
+   "line": "Now Tuesdays feel upside down and wonderful. But we still wear boots on hands.",
+   "subtitle_id": "Sekarang Selasa terasa terbalik dan menyenangkan. Tapi kami tetap memakai bot di tangan.",
+   "style": "town",
+   "scene": "rain-falls-up"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

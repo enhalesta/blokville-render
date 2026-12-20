@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Every Apology Grows a Flower",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "apology grows flower",
+  "kind town rule",
+  "sorry flower magic",
+  "town kindness story",
+  "flowers everywhere"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside apology-grows-flower",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside apology-grows-flower",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our town had one very strange rule Every sincere apology instantly grew a flower",
+   "subtitle_id": "Kota kami punya satu aturan sangat aneh Setiap permintaan maaf tulus langsung menumbuhkan bunga",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Mayor announced it during Monday morning assembly I accidentally stepped on Mia's favorite shoes",
+   "subtitle_id": "Wali kota mengumumkannya saat apel Senin pagi Aku tidak sengaja menginjak sepatu kesayangan Mia",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Sorry, I whispered, feeling truly awful inside A pink tulip sprouted between our feet",
+   "subtitle_id": "Maaf, bisikku, merasa sangat bersalah di hati Tulip merah muda tumbuh di antara kaki kami",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Mia smiled and forgave me right away Soon sidewalks bloomed after every little argument",
+   "subtitle_id": "Mia tersenyum dan langsung memaafkanku Segera trotoar berbunga setelah setiap pertengkaran kecil",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Brothers apologized and roses covered their fence Neighbors said sorry, growing sunflowers taller daily",
+   "subtitle_id": "Kakak beradik minta maaf dan mawar menutupi pagar Tetangga minta maaf, bunga matahari tumbuh makin tinggi",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "But grumpy Mr. Stone refused apologizing ever His yard stayed gray, empty, and silent",
+   "subtitle_id": "Tapi Pak Stone pemarah menolak minta maaf selamanya Halamannya tetap kelabu, kosong, dan sunyi",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "One day he bumped the mayor's bicycle Everyone watched, hoping he would finally apologize",
+   "subtitle_id": "Suatu hari ia menabrak sepeda wali kota Semua menonton, berharap ia akhirnya minta maaf",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "He stared down, then quietly said sorry Golden flowers exploded across the entire street",
+   "subtitle_id": "Ia menunduk, lalu pelan berkata maaf Bunga emas meledak di seluruh jalan",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Children cheered while petals danced in sunshine Mr. Stone laughed for the first time",
+   "subtitle_id": "Anak-anak bersorak saat kelopak menari di matahari Pak Stone tertawa untuk pertama kalinya",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "He apologized to everyone he had ignored Soon his garden became our town park",
+   "subtitle_id": "Ia minta maaf kepada semua yang diabaikannya Segera kebunnya menjadi taman kota kami",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  },
+  {
+   "line": "Now apologies bloom brighter than any fireworks Kind words truly make our town grow",
+   "subtitle_id": "Kini permintaan maaf mekar lebih cerah dari kembang api Kata baik benar-benar membuat kota kami tumbuh",
+   "style": "town",
+   "scene": "apology-grows-flower"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

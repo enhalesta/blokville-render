@@ -1,0 +1,123 @@
+{
+ "title": "My Brother's Shadow Copies Everyone Else",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "brother",
+  "shadow",
+  "copy",
+  "family",
+  "dance"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside brother-shadow-copies",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside brother-shadow-copies",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My little brother followed me everywhere today. His shadow copied every move I made.",
+   "subtitle_id": "Adik laki-lakiku mengikutiku ke mana-mana hari ini. Bayangannya meniru setiap gerakan yang kulakukan.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "I waved hello then jumped up high. His shadow waved and jumped even higher.",
+   "subtitle_id": "Aku melambai menyapa lalu melompat tinggi. Bayangannya melambai dan melompat lebih tinggi.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "Mom laughed until her shadow laughed too. Dad pointed but his shadow pointed back.",
+   "subtitle_id": "Ibu tertawa sampai bayangannya ikut tertawa. Ayah menunjuk, tetapi bayangannya menunjuk balik.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "Sister spun around giggling at the mirror. Her shadow spun twice and bowed politely.",
+   "subtitle_id": "Kakak perempuan berputar sambil terkikik di depan cermin. Bayangannya berputar dua kali lalu membungkuk sopan.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "Grandma clapped slowly for the funny show. Her shadow clapped fast like a drummer.",
+   "subtitle_id": "Nenek bertepuk tangan pelan untuk pertunjukan lucu itu. Bayangannya bertepuk cepat seperti pemain drum.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "Then my brother stood perfectly still smiling. His shadow kept dancing without him moving.",
+   "subtitle_id": "Lalu adikku berdiri diam sambil tersenyum. Bayangannya terus menari tanpa dia bergerak.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "It copied the neighbor watering bright flowers. It copied our teacher riding past school.",
+   "subtitle_id": "Bayangan itu meniru tetangga menyiram bunga cerah. Bayangan itu meniru guru kami bersepeda melewati sekolah.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "It copied the mayor waving downtown today. My brother whispered please come back shadow.",
+   "subtitle_id": "Bayangan itu meniru wali kota melambai di pusat kota hari ini. Adikku berbisik, tolong kembali, bayanganku.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "The shadow shook its head very slowly. It wanted everyone to play together outside.",
+   "subtitle_id": "Bayangan itu menggelengkan kepalanya sangat pelan. Ia ingin semua orang bermain bersama di luar.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "So we all danced in the yard. Every shadow danced beside its own person.",
+   "subtitle_id": "Jadi kami semua menari di halaman. Setiap bayangan menari di samping pemiliknya.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  },
+  {
+   "line": "My brother finally hugged his happy shadow. Now it copies kindness before anything else.",
+   "subtitle_id": "Adikku akhirnya memeluk bayangannya yang bahagia. Sekarang ia meniru kebaikan sebelum hal lain.",
+   "style": "town",
+   "scene": "brother-shadow-copies"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

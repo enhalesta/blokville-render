@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Every Yawn Steals One Minute",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "yawn steals time",
+  "blokville town",
+  "mayor rule",
+  "clocks jump",
+  "funny town"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside yawn-steals-minute",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside yawn-steals-minute",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "In Blokville yawning steals one whole minute The mayor announced this rule every morning",
+   "subtitle_id": "Di Blokville menguap mencuri satu menit penuh Wali kota mengumumkan aturan ini setiap pagi",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Nobody believed him until clocks jumped forward My sister yawned during breakfast at seven",
+   "subtitle_id": "Tidak ada yang percaya sampai jam melompat maju Saudara perempuanku menguap saat sarapan jam tujuh",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Suddenly toast appeared burnt on her plate At school everyone tried not to yawn",
+   "subtitle_id": "Tiba-tiba roti panggang gosong muncul di piringnya Di sekolah semua orang berusaha tidak menguap",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "The teacher yawned and missed math class Our principal yawned twice near the bell",
+   "subtitle_id": "Guru menguap dan melewatkan pelajaran matematika Kepala sekolah kami menguap dua kali dekat bel",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Then lunchtime arrived before anyone felt hungry The baker yawned over warm cinnamon rolls",
+   "subtitle_id": "Lalu waktu makan siang tiba sebelum ada yang lapar Pembuat roti menguap di atas roti kayu manis hangat",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "His shop closed before customers even arrived By evening Blokville had lost three hours",
+   "subtitle_id": "Tokonya tutup sebelum pelanggan bahkan datang Menjelang malam Blokville kehilangan tiga jam",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "The mayor banned yawning after sunset daily But tired people hid yawns behind scarves",
+   "subtitle_id": "Wali kota melarang menguap setelah matahari terbenam setiap hari Tapi orang-orang lelah menyembunyikan uapan di balik syal",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "My grandpa yawned loudest of all tonight The moon jumped higher across the sky",
+   "subtitle_id": "Kakekku menguap paling keras malam ini Bulan melompat lebih tinggi melintasi langit",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Then grandma laughed and yawned even louder Everyone expected morning to arrive immediately outside",
+   "subtitle_id": "Lalu nenek tertawa dan menguap lebih keras lagi Semua orang mengira pagi akan segera tiba di luar",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Instead time returned because laughter refunds minutes The clocks spun backward to dinner time",
+   "subtitle_id": "Sebaliknya waktu kembali karena tawa mengembalikan menit Jam berputar mundur ke waktu makan malam",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  },
+  {
+   "line": "Now Blokville laughs whenever yawns feel contagious But someone just yawned behind you again",
+   "subtitle_id": "Sekarang Blokville tertawa setiap uapan terasa menular Tapi seseorang baru saja menguap di belakangmu lagi",
+   "style": "town",
+   "scene": "yawn-steals-minute"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}
