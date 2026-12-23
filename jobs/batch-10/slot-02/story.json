@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Every Goodbye Leaves a Feather",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "goodbye leaves feather",
+  "golden feather goodbye",
+  "friend moved away",
+  "magic town rule",
+  "letters and feathers"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside goodbye-leaves-feather",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside goodbye-leaves-feather",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Every goodbye here leaves one soft feather Say it kindly, feather glows warm gold",
+   "subtitle_id": "Setiap perpisahan di sini meninggalkan satu bulu lembut Ucapkan dengan baik, bulunya bersinar emas hangat",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Say it angrily, feather turns cold gray My best friend moved away last spring",
+   "subtitle_id": "Ucapkan dengan marah, bulunya berubah kelabu dingin Sahabatku pindah jauh musim semi lalu",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "At station, we hugged and cried together Two golden feathers landed between our shoes",
+   "subtitle_id": "Di stasiun, kami berpelukan dan menangis bersama Dua bulu emas mendarat di antara sepatu kami",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "I kept mine inside my favorite notebook She mailed hers back one month later",
+   "subtitle_id": "Aku menyimpan milikku di dalam buku catatan kesayangan Ia mengirimkan miliknya kembali sebulan kemudian",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Her letter said she missed our town I wrote back every single Sunday afternoon",
+   "subtitle_id": "Suratnya bilang ia merindukan kota kami Aku membalas surat setiap Minggu sore",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Soon feathers filled an entire wooden box Each one remembered a different happy goodbye",
+   "subtitle_id": "Segera bulu-bulu memenuhi satu kotak kayu penuh Masing-masing mengingat perpisahan bahagia yang berbeda",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Grandpa's feather came from his army friend Mom kept one from her childhood neighbor",
+   "subtitle_id": "Bulu Kakek berasal dari teman tentaranya dulu Ibu menyimpan satu dari tetangga masa kecilnya",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Mayor displayed feathers inside the town hall But lonely Mrs. Rose hid hers away",
+   "subtitle_id": "Wali kota memajang bulu-bulu di balai kota Tapi Bu Rose yang kesepian menyembunyikan miliknya",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "Her gray feather meant an unfinished goodbye She never forgave her sister before moving",
+   "subtitle_id": "Bulu kelabunya berarti perpisahan yang belum selesai Ia belum memaafkan kakaknya sebelum pindah dulu",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "We helped her write one honest letter Weeks later, her sister returned by train",
+   "subtitle_id": "Kami membantunya menulis satu surat yang jujur Beberapa minggu kemudian, kakaknya kembali naik kereta",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  },
+  {
+   "line": "They hugged as gray turned bright gold Goodbyes hurt less when love stays remembered",
+   "subtitle_id": "Mereka berpelukan saat kelabu berubah emas cerah Perpisahan terasa ringan saat cinta tetap dikenang",
+   "style": "town",
+   "scene": "goodbye-leaves-feather"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

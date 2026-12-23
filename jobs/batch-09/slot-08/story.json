@@ -1,0 +1,123 @@
+{
+ "title": "Never Look Under Grandma's Bed at Night",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "under grandma bed",
+  "scratching at midnight",
+  "mild horror story",
+  "hidden dream guardian",
+  "spooky grandma secret"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside under-grandma-bed",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside under-grandma-bed",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandma said never look under her bed Especially when something scratches after midnight softly",
+   "subtitle_id": "Nenek bilang jangan pernah melihat ke bawah tempat tidurnya Terutama saat sesuatu mencakar pelan lewat tengah malam",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Last night scratching started beneath her mattress Slow nails dragged across old wooden floorboards",
+   "subtitle_id": "Tadi malam cakaran mulai dari bawah kasurnya Kuku-kuku pelan menyeret di papan lantai kayu tua",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Grandma slept peacefully above that hidden darkness Her slippers moved alone beside the bed",
+   "subtitle_id": "Nenek tidur nyenyak di atas kegelapan tersembunyi itu Sandalnya bergerak sendiri di samping tempat tidur",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Something whispered, please return my missing slipper I peeked despite Grandma's very clear warning",
+   "subtitle_id": "Sesuatu berbisik, tolong kembalikan sandalku yang hilang Aku mengintip meski peringatan Nenek sangat jelas",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Two glowing eyes blinked from deep shadows A tiny hand waved holding knitted sock",
+   "subtitle_id": "Dua mata menyala berkedip dari bayangan dalam Tangan kecil melambai sambil memegang kaus kaki rajut",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "It wore Grandma's younger face, smiling sadly My flashlight flickered, then died completely suddenly",
+   "subtitle_id": "Wajahnya seperti Nenek muda, tersenyum sedih Senterku berkedip, lalu mati total tiba-tiba",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Cold fingers tapped my ankle three times Grandma woke instantly and shouted, not yet",
+   "subtitle_id": "Jari-jari dingin menepuk pergelangan kakiku tiga kali Nenek langsung bangun dan berteriak, belum saatnya",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "The creature hid before lights came on She placed warm milk beside bed nightly",
+   "subtitle_id": "Makhluk itu bersembunyi sebelum lampu menyala Ia menaruh susu hangat di samping tempat tidur tiap malam",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "She said it guards forgotten family dreams Every morning milk bowl was completely empty",
+   "subtitle_id": "Katanya ia menjaga mimpi keluarga yang terlupakan Setiap pagi mangkuk susu itu kosong sama sekali",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Sometimes small footprints circled Grandma's rocking chair Last night it whispered my name twice",
+   "subtitle_id": "Kadang jejak kaki kecil mengelilingi kursi goyang Nenek Tadi malam ia membisikkan namaku dua kali",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  },
+  {
+   "line": "Grandma smiled, saying it finally chose me Tonight something under my bed started scratching",
+   "subtitle_id": "Nenek tersenyum, bilang ia akhirnya memilihku Malam ini sesuatu di bawah tempat tidurku mulai mencakar",
+   "style": "town",
+   "scene": "under-grandma-bed"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

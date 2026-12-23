@@ -1,0 +1,88 @@
+{
+ "title": "My Brother Won't Stop Hiccuping: HIC!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "brother hiccup chant",
+  "hic hic song",
+  "funny hiccups family",
+  "soda hiccup comedy",
+  "hiccup cure chant"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside brother-hiccup-hic",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside brother-hiccup-hic",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "My brother drank soda too fast Hic! Hic! Hic! His hiccups echoed through whole house Hic! Hic! Hic!",
+   "subtitle_id": "Kakakku minum soda terlalu cepat sekali Hic! Hic! Hic! Cegukannya bergema ke seluruh rumah kami Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  },
+  {
+   "line": "Mom gave water upside down trick Hic! Hic! Hic! Dad held breath turning purple quickly Hic! Hic! Hic!",
+   "subtitle_id": "Ibu memberi trik minum terbalik aneh Hic! Hic! Hic! Ayah menahan napas wajahnya ungu cepat Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  },
+  {
+   "line": "Sister scared him behind door suddenly Hic! Hic! Hic! Grandma offered spoonful sugar remedy now Hic! Hic! Hic!",
+   "subtitle_id": "Kakak mengejutkannya dari balik pintu tiba-tiba Hic! Hic! Hic! Nenek menawarkan sesendok gula obat manjur Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  },
+  {
+   "line": "Every hiccup made bubbles float upward Hic! Hic! Hic! Neighbors counted hiccups from their porch Hic! Hic! Hic!",
+   "subtitle_id": "Setiap cegukan membuat gelembung melayang naik Hic! Hic! Hic! Tetangga menghitung cegukan dari teras mereka Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  },
+  {
+   "line": "Brother hiccupped during family photo smile Hic! Hic! Hic! Even baby copied hiccup rhythm perfectly Hic! Hic! Hic!",
+   "subtitle_id": "Kakak cegukan saat foto keluarga tersenyum Hic! Hic! Hic! Bahkan bayi meniru ritme cegukan sempurna Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  },
+  {
+   "line": "Suddenly hiccups stopped, everyone cheered loudly Hic! Hic! Hic! Then Dad hiccupped, starting everything again Hic! Hic! Hic!",
+   "subtitle_id": "Tiba-tiba cegukan berhenti, semua bersorak keras Hic! Hic! Hic! Lalu Ayah cegukan, memulai semuanya lagi Hic! Hic! Hic!",
+   "style": "town",
+   "scene": "brother-hiccup-hic"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Our Classroom Globe Spins by Itself",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "globe spins itself",
+  "classroom globe magic",
+  "geography mystery school",
+  "new kid globe",
+  "school story kids"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside globe-spins-itself",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside globe-spins-itself",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our classroom globe spun by itself today Nobody touched it during geography lesson yesterday",
+   "subtitle_id": "Globe kelas kami berputar sendiri hari ini Tidak ada yang menyentuhnya saat pelajaran geografi kemarin",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "It stopped exactly on our little town Then tiny lights blinked across the oceans",
+   "subtitle_id": "Globe itu berhenti tepat di kota kecil kami Lalu lampu-lampu kecil berkedip di seluruh lautan",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Teacher thought someone hid batteries inside it We opened it and found nothing inside",
+   "subtitle_id": "Guru mengira seseorang menyembunyikan baterai di dalamnya Kami membukanya dan tidak menemukan apa pun",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Next morning it spun even faster alone It pointed toward places we never studied",
+   "subtitle_id": "Pagi berikutnya globe berputar sendiri lebih cepat Globe menunjuk tempat-tempat yang belum kami pelajari",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Every stop matched tomorrow's surprise quiz questions Classmates begged it for Friday's test answers",
+   "subtitle_id": "Setiap pemberhentian cocok dengan soal kuis dadakan besok Teman-teman memohon jawaban ulangan hari Jumat",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Instead it showed a lonely snowy village A new kid arrived from that village",
+   "subtitle_id": "Sebaliknya, globe menunjukkan desa bersalju yang sepi Seorang anak baru datang dari desa itu",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "He stared because globe knew his home Then globe spun toward our school playground",
+   "subtitle_id": "Ia terpana karena globe tahu rumahnya Lalu globe berputar ke arah halaman sekolah kami",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Tiny footprints appeared around its wooden stand We followed sparkles leading behind the library",
+   "subtitle_id": "Jejak kaki kecil muncul di sekitar dudukan kayunya Kami mengikuti kilauan menuju belakang perpustakaan",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "There sat his lost red toy boat He had dropped it during moving day",
+   "subtitle_id": "Di sana ada perahu mainan merahnya yang hilang Ia menjatuhkannya saat hari pindahan",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Globe slowed down and finally stopped spinning Teacher smiled and called it classroom magic",
+   "subtitle_id": "Globe melambat dan akhirnya berhenti berputar Guru tersenyum dan menyebutnya keajaiban kelas",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  },
+  {
+   "line": "Now we spin it together every Monday It always stops where kindness is needed",
+   "subtitle_id": "Sekarang kami memutarnya bersama setiap hari Senin Globe selalu berhenti di tempat kebaikan dibutuhkan",
+   "style": "town",
+   "scene": "globe-spins-itself"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

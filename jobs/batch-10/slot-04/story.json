@@ -1,0 +1,123 @@
+{
+ "title": "Our Teacher's Plant Grades Our Homework",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "plant grades homework",
+  "teacher plant magic",
+  "homework grading plant",
+  "honest homework lesson",
+  "school story kids"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside plant-grades-homework",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside plant-grades-homework",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our teacher's plant started grading our homework Green leaves stamped stars on finished pages",
+   "subtitle_id": "Tanaman guru kami mulai menilai PR kami Daun hijau mencap bintang di halaman yang selesai",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Nobody believed me until math class ended It gave my essay a golden leaf",
+   "subtitle_id": "Tidak ada yang percaya sampai pelajaran matematika selesai Tanaman itu memberi esai saya daun emas",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Friend's rushed answers got droopy brown marks Teacher thought we swapped papers after school",
+   "subtitle_id": "Jawaban terburu-buru temanku dapat tanda cokelat layu Guru mengira kami menukar kertas sepulang sekolah",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "We watched plant stretch toward homework pile Tiny vines flipped pages all by themselves",
+   "subtitle_id": "Kami melihat tanaman menjulur ke tumpukan PR Sulur kecil membalik halaman dengan sendirinya",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "It circled mistakes without using any pen Correct answers made its flowers bloom brighter",
+   "subtitle_id": "Tanaman melingkari kesalahan tanpa memakai pena Jawaban benar membuat bunganya mekar lebih cerah",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "One copied homework made leaves shake angrily Plant refused grading until owner admitted truth",
+   "subtitle_id": "Satu PR hasil mencontek membuat daunnya bergetar marah Tanaman menolak menilai sampai pemiliknya mengaku jujur",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "He apologized and rewrote everything that night Next day plant gave him silver star",
+   "subtitle_id": "Ia minta maaf dan menulis ulang semuanya malam itu Keesokan harinya tanaman memberinya bintang perak",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Principal visited and offered his report instead Plant stamped it needs more recess breaks",
+   "subtitle_id": "Kepala sekolah berkunjung dan menyerahkan laporannya Tanaman mencapnya butuh lebih banyak istirahat",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Everyone laughed including our surprised principal himself Teacher planted second seed beside grading plant",
+   "subtitle_id": "Semua tertawa termasuk kepala sekolah yang terkejut Guru menanam benih kedua di samping tanaman penilai",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Tiny sprout now checks spelling every Friday We water them before turning homework in",
+   "subtitle_id": "Tunas kecil sekarang memeriksa ejaan setiap Jumat Kami menyiramnya sebelum mengumpulkan PR",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  },
+  {
+   "line": "Honest effort always makes their leaves glow Best grade is learning from your mistakes",
+   "subtitle_id": "Usaha jujur selalu membuat daunnya bercahaya Nilai terbaik adalah belajar dari kesalahanmu",
+   "style": "town",
+   "scene": "plant-grades-homework"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "title": "Grandpa's Clock Won't Stop Ticking: TIK!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "grandpa clock ticking",
+  "tik tik chant",
+  "wall clock comedy",
+  "ticking clock family",
+  "grandpa time song"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside grandpa-clock-tik",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside grandpa-clock-tik",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Grandpa wound his giant wall clock Tik! Tik! Tik! Clock ticked louder than television news Tik! Tik! Tik!",
+   "subtitle_id": "Kakek memutar jam dinding raksasanya perlahan Tik! Tik! Tik! Jam berdetak lebih keras daripada berita Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  },
+  {
+   "line": "Every tick shook Grandpa's teacup gently Tik! Tik! Tik! Mom counted ticks while cooking rice Tik! Tik! Tik!",
+   "subtitle_id": "Setiap detakan menggoyang cangkir Kakek pelan Tik! Tik! Tik! Ibu menghitung detakan sambil memasak nasi Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  },
+  {
+   "line": "Brother marched exactly with clock rhythm Tik! Tik! Tik! Sister danced ballet between every tick Tik! Tik! Tik!",
+   "subtitle_id": "Kakak berbaris persis mengikuti ritme jam Tik! Tik! Tik! Adik perempuan menari balet antar detakan Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  },
+  {
+   "line": "Grandma knitted sweaters faster each minute Tik! Tik! Tik! Neighbor set watch by our clock Tik! Tik! Tik!",
+   "subtitle_id": "Nenek merajut sweter lebih cepat semenit Tik! Tik! Tik! Tetangga menyetel jam tangannya mengikuti kami Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  },
+  {
+   "line": "Clock struck twelve, everyone jumped surprised Tik! Tik! Tik! Grandpa smiled proudly at old clock Tik! Tik! Tik!",
+   "subtitle_id": "Jam berdentang dua belas, semua terkejut Tik! Tik! Tik! Kakek tersenyum bangga pada jam tua Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  },
+  {
+   "line": "He whispered, time keeps family together Tik! Tik! Tik! Then clock ticked inside his pocket Tik! Tik! Tik!",
+   "subtitle_id": "Dia berbisik, waktu menjaga keluarga bersama Tik! Tik! Tik! Lalu jam berdetak di saku Kakek Tik! Tik! Tik!",
+   "style": "town",
+   "scene": "grandpa-clock-tik"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

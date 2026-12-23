@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Puddles Show Tomorrow's Sky",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "puddles show tomorrow",
+  "tomorrow sky puddle",
+  "silver rain festival",
+  "magic town weather",
+  "small warning"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside puddles-tomorrow-sky",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside puddles-tomorrow-sky",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our puddles always show tomorrow's sky clearly Look down today, see weather coming tomorrow",
+   "subtitle_id": "Genangan kami selalu menunjukkan langit besok dengan jelas Lihat ke bawah hari ini, lihat cuaca besok",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Sunny reflections mean picnics, games, and lemonade Dark reflections warn everyone about coming storms",
+   "subtitle_id": "Pantulan cerah berarti piknik, permainan, dan limun Pantulan gelap memperingatkan semua soal badai yang datang",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Yesterday every puddle showed bright blue skies Except one beside Grandma's garden gate, strangely",
+   "subtitle_id": "Kemarin semua genangan menunjukkan langit biru cerah Kecuali satu di samping gerbang kebun Nenek, anehnya",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "It reflected purple clouds and silver rain Mayor laughed and planned tomorrow's outdoor festival",
+   "subtitle_id": "Genangan itu memantulkan awan ungu dan hujan perak Wali kota tertawa dan merencanakan festival luar ruangan besok",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "I trusted that single little puddle instead Sister helped me build a cardboard shelter",
+   "subtitle_id": "Aku justru percaya genangan kecil satu itu Kakak membantuku membangun tempat berlindung dari kardus",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Brother carried blankets, snacks, and board games Neighbors teased us while hanging colorful banners",
+   "subtitle_id": "Adik membawa selimut, camilan, dan permainan papan Tetangga mengejek kami sambil menggantung spanduk warna-warni",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Morning arrived sunny, just like other puddles Then purple clouds rolled over the hills",
+   "subtitle_id": "Pagi tiba cerah, sama seperti genangan lainnya Lalu awan ungu bergulung melewati perbukitan",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Silver rain sparkled across the festival square Everyone rushed beneath our cardboard shelter together",
+   "subtitle_id": "Hujan perak berkilau di seluruh alun-alun festival Semua berlari ke bawah tempat berlindung kardus kami",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Mayor thanked us and shared warm cocoa Grandma said small warnings deserve kind attention",
+   "subtitle_id": "Wali kota berterima kasih dan membagikan cokelat hangat Nenek bilang peringatan kecil layak diperhatikan dengan baik",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Festival continued safely under bright umbrellas instead Next morning, that puddle showed rainbow skies",
+   "subtitle_id": "Festival berlanjut aman di bawah payung cerah Pagi berikutnya, genangan itu menunjukkan langit pelangi",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  },
+  {
+   "line": "Now everyone checks every puddle before planning Tomorrow looks brighter when we prepare together",
+   "subtitle_id": "Kini semua memeriksa setiap genangan sebelum membuat rencana Besok tampak lebih cerah saat kita bersiap bersama",
+   "style": "town",
+   "scene": "puddles-tomorrow-sky"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "The School Bell Rings Inside My Backpack",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "bell inside backpack",
+  "school bell mystery",
+  "magic backpack school",
+  "kitten rescue school",
+  "school comedy story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside bell-inside-backpack",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside bell-inside-backpack",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The school bell rang inside my backpack Everyone turned and stared at me suddenly",
+   "subtitle_id": "Bel sekolah berbunyi di dalam ranselku Semua orang tiba-tiba menoleh dan menatapku",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "I opened it but found only books Then it rang again during silent reading",
+   "subtitle_id": "Aku membukanya tetapi hanya menemukan buku Lalu bel berbunyi lagi saat membaca senyap",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Teacher checked hallway bells were completely quiet My backpack vibrated like tiny dancing robot",
+   "subtitle_id": "Guru memeriksa bel lorong yang benar-benar sunyi Ranselku bergetar seperti robot kecil yang menari",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Inside, pencils bounced with every loud ring It rang whenever someone needed help nearby",
+   "subtitle_id": "Di dalam, pensil memantul setiap bel berbunyi keras Bel berbunyi setiap ada yang butuh bantuan di dekatku",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "First, it warned about spilled hallway water Next, it found classmate's missing library card",
+   "subtitle_id": "Pertama, bel memperingatkan air tumpah di lorong Berikutnya, bel menemukan kartu perpustakaan teman yang hilang",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Principal followed sound straight into our classroom He thought we hid the real bell",
+   "subtitle_id": "Kepala sekolah mengikuti suara itu ke kelas kami Ia mengira kami menyembunyikan bel aslinya",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "But real bell still hung above door Backpack rang three times before surprise assembly",
+   "subtitle_id": "Tetapi bel asli masih tergantung di atas pintu Ransel berbunyi tiga kali sebelum upacara dadakan",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "We arrived early and got front seats Then ringing led us toward locked gym",
+   "subtitle_id": "Kami datang awal dan dapat kursi depan Lalu bunyinya menuntun kami ke gimnasium terkunci",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Inside, trapped kitten cried beside stacked mats We rescued it before afternoon practice started",
+   "subtitle_id": "Di dalam, anak kucing terjebak menangis di samping matras Kami menyelamatkannya sebelum latihan sore dimulai",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Afterward, backpack stayed quiet all day long Next morning, tiny bell appeared inside pocket",
+   "subtitle_id": "Setelah itu, ranselku diam sepanjang hari Pagi berikutnya, bel kecil muncul di dalam kantong",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  },
+  {
+   "line": "Its note said thanks for listening carefully Now I always check before ignoring sounds",
+   "subtitle_id": "Catatannya bilang terima kasih sudah mendengarkan baik-baik Sekarang aku selalu memeriksa sebelum mengabaikan suara",
+   "style": "town",
+   "scene": "bell-inside-backpack"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

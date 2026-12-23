@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Shadows Trade Places at Noon",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "shadows trade noon",
+  "shadow swap town",
+  "dancing shadow",
+  "magic noon rule",
+  "borrowed courage"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside shadows-trade-noon",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:city"
+  },
+  {
+   "name": "inside shadows-trade-noon",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "At noon, our shadows trade places daily Mine always chooses somebody standing nearby instead",
+   "subtitle_id": "Saat tengah hari, bayangan kami bertukar tempat setiap hari Bayanganku selalu memilih orang yang berdiri di dekatku",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Yesterday it swapped with the mayor's shadow My shadow waved during his serious speech",
+   "subtitle_id": "Kemarin bayanganku bertukar dengan bayangan wali kota Bayanganku melambai saat pidato seriusnya",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "His shadow marched proudly beside my sneakers Everyone laughed while the mayor looked confused",
+   "subtitle_id": "Bayangannya berbaris bangga di samping sepatuku Semua tertawa sementara wali kota tampak bingung",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Then Brother's shadow traded with Grandpa's shadow Grandpa's shadow raced around the town square",
+   "subtitle_id": "Lalu bayangan Adik bertukar dengan bayangan Kakek Bayangan Kakek berlari mengelilingi alun-alun kota",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Brother's shadow napped beneath the old bench Sister traded shadows with a street performer",
+   "subtitle_id": "Bayangan Adik tidur siang di bawah bangku tua Kakak bertukar bayangan dengan pengamen jalanan",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Her shadow juggled invisible balls all afternoon But shy Mr. Lee feared losing his",
+   "subtitle_id": "Bayangannya juggling bola tak terlihat sepanjang sore Tapi Pak Lee yang pemalu takut kehilangan bayangannya",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "He hid indoors whenever noon bells rang Today his shadow slipped under the door",
+   "subtitle_id": "Ia bersembunyi di dalam setiap lonceng tengah hari berbunyi Hari ini bayangannya menyelinap di bawah pintu",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "It traded places with Sister's dancing shadow Her shadow led him into sunny square",
+   "subtitle_id": "Bayangan itu bertukar tempat dengan bayangan menari Kakak Bayangan Kakak menuntunnya ke alun-alun yang cerah",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Everyone clapped as he finally started dancing Mr. Lee laughed louder than anyone else",
+   "subtitle_id": "Semua bertepuk tangan saat ia akhirnya mulai menari Pak Lee tertawa lebih keras dari siapa pun",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "At sunset, every shadow returned home quietly His shadow stayed one extra happy minute",
+   "subtitle_id": "Saat matahari terbenam, semua bayangan pulang dengan tenang Bayangannya tinggal satu menit bahagia tambahan",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  },
+  {
+   "line": "Now he dances outside every single noon Sometimes borrowed courage becomes your own forever",
+   "subtitle_id": "Kini ia menari di luar setiap tengah hari Kadang keberanian pinjaman menjadi milikmu selamanya",
+   "style": "town",
+   "scene": "shadows-trade-noon"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

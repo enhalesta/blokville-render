@@ -1,0 +1,88 @@
+{
+ "title": "Baby Sister Won't Stop Giggling: HIHI!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "baby giggling chant",
+  "hihi hihi song",
+  "giggling baby comedy",
+  "peekaboo family chant",
+  "cute baby laughter"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside baby-giggling-hihi",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside baby-giggling-hihi",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Baby sister saw funny peekaboo face Hihi! Hihi! Hihi! Her giggles bubbled through living room Hihi! Hihi! Hihi!",
+   "subtitle_id": "Adik bayi melihat wajah cilukba lucu Hihi! Hihi! Hihi! Kikiknya menggelembung ke seluruh ruang tamu Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  },
+  {
+   "line": "Mom made silly duck face again Hihi! Hihi! Hihi! Dad wiggled ears like happy elephant Hihi! Hihi! Hihi!",
+   "subtitle_id": "Ibu membuat wajah bebek konyol lagi Hihi! Hihi! Hihi! Ayah menggoyang telinga seperti gajah senang Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  },
+  {
+   "line": "Brother pretended slipping on banana peel Hihi! Hihi! Hihi! Grandma tickled toes with feather duster Hihi! Hihi! Hihi!",
+   "subtitle_id": "Kakak berpura-pura terpeleset kulit pisang lucu Hihi! Hihi! Hihi! Nenek menggelitik jari kaki dengan kemoceng Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  },
+  {
+   "line": "Grandpa laughed until his glasses fogged Hihi! Hihi! Hihi! Neighbor giggled hearing baby through wall Hihi! Hihi! Hihi!",
+   "subtitle_id": "Kakek tertawa sampai kacamatanya berkabut tebal Hihi! Hihi! Hihi! Tetangga terkikik mendengar bayi lewat dinding Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  },
+  {
+   "line": "Sister sang lullaby but giggled too Hihi! Hihi! Hihi! Baby clapped hands in giggly rhythm Hihi! Hihi! Hihi!",
+   "subtitle_id": "Kakak menyanyi pengantar tidur ikut terkikik Hihi! Hihi! Hihi! Bayi bertepuk tangan dalam ritme terkikik Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  },
+  {
+   "line": "Everyone laughed together until dinner time Hihi! Hihi! Hihi! Then baby giggled at sleeping cat Hihi! Hihi! Hihi!",
+   "subtitle_id": "Semua tertawa bersama sampai waktu makan Hihi! Hihi! Hihi! Lalu bayi terkikik melihat kucing tidur Hihi! Hihi! Hihi!",
+   "style": "town",
+   "scene": "baby-giggling-hihi"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

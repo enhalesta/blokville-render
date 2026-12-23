@@ -1,0 +1,88 @@
+{
+ "title": "Mom's Kettle Won't Stop Whistling: FIII!",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "mom kettle whistle",
+  "fiii fiii chant",
+  "whistling kettle comedy",
+  "kitchen tea chant",
+  "funny kettle song"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mom-kettle-fiii",
+   "lines": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside mom-kettle-fiii",
+   "lines": [
+    2,
+    5
+   ],
+   "build": "room:diner"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Mom boiled water for morning tea Fiii! Fiii! Fiii! Kettle whistled louder than alarm clock Fiii! Fiii! Fiii!",
+   "subtitle_id": "Ibu merebus air untuk teh pagi Fiii! Fiii! Fiii! Ceret bersiul lebih keras daripada alarm Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  },
+  {
+   "line": "Steam danced curly above kitchen stove Fiii! Fiii! Fiii! Dad covered ears with two pillows Fiii! Fiii! Fiii!",
+   "subtitle_id": "Uap menari keriting di atas kompor Fiii! Fiii! Fiii! Ayah menutup telinga dengan dua bantal Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  },
+  {
+   "line": "Brother whistled back at kettle bravely Fiii! Fiii! Fiii! Sister poured tea for everyone smiling Fiii! Fiii! Fiii!",
+   "subtitle_id": "Kakak bersiul membalas ceret dengan berani Fiii! Fiii! Fiii! Adik perempuan menuang teh semuanya tersenyum Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  },
+  {
+   "line": "Grandma sang harmony with kettle whistle Fiii! Fiii! Fiii! Neighbor thought train passed our house Fiii! Fiii! Fiii!",
+   "subtitle_id": "Nenek bernyanyi harmoni bersama siulan ceret Fiii! Fiii! Fiii! Tetangga mengira kereta melewati rumah kami Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  },
+  {
+   "line": "Kettle steamed hearts on window glass Fiii! Fiii! Fiii! Mom finally lifted kettle, silence returned Fiii! Fiii! Fiii!",
+   "subtitle_id": "Ceret menguapkan hati di kaca jendela Fiii! Fiii! Fiii! Ibu akhirnya mengangkat ceret, keheningan kembali Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  },
+  {
+   "line": "Everyone sipped tea in peaceful quiet Fiii! Fiii! Fiii! Then toaster popped, whistling encore started Fiii! Fiii! Fiii!",
+   "subtitle_id": "Semua menyeruput teh dalam diam tenang Fiii! Fiii! Fiii! Lalu pemanggang melompat, siulan encore dimulai Fiii! Fiii! Fiii!",
+   "style": "town",
+   "scene": "mom-kettle-fiii"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

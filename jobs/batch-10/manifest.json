@@ -1,0 +1,105 @@
+{
+ "batch": "batch-10",
+ "videos": [
+  {
+   "slot": 1,
+   "slug": "drawing-comes-alive",
+   "name": "01-drawing-comes-alive",
+   "title": "Sister's Drawing Comes to Life at Breakfast",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 2,
+   "slug": "goodbye-leaves-feather",
+   "name": "02-goodbye-leaves-feather",
+   "title": "In This Town, Every Goodbye Leaves a Feather",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 36
+  },
+  {
+   "slot": 3,
+   "slug": "tv-shows-house",
+   "name": "03-tv-shows-house",
+   "title": "The TV Shows Our House at Midnight",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 4,
+   "slug": "plant-grades-homework",
+   "name": "04-plant-grades-homework",
+   "title": "Our Teacher's Plant Grades Our Homework",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 5,
+   "slug": "grandpa-clock-tik",
+   "name": "05-grandpa-clock-tik",
+   "title": "Grandpa's Clock Won't Stop Ticking: TIK!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  },
+  {
+   "slot": 6,
+   "slug": "brother-kite-indoors",
+   "name": "06-brother-kite-indoors",
+   "title": "Brother's Kite Follows Him Indoors",
+   "theme": "family",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 32
+  },
+  {
+   "slot": 7,
+   "slug": "puddles-tomorrow-sky",
+   "name": "07-puddles-tomorrow-sky",
+   "title": "In This Town, Puddles Show Tomorrow's Sky",
+   "theme": "town",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 36
+  },
+  {
+   "slot": 8,
+   "slug": "portrait-blinks",
+   "name": "08-portrait-blinks",
+   "title": "The Portrait Blinks When Lights Go Out",
+   "theme": "horror",
+   "voice_speed": "1.0",
+   "words": 155,
+   "est_dur_s": 41
+  },
+  {
+   "slot": 9,
+   "slug": "cafeteria-menu-changes",
+   "name": "09-cafeteria-menu-changes",
+   "title": "The Cafeteria Menu Changes by Itself",
+   "theme": "school",
+   "voice_speed": "1.0",
+   "words": 154,
+   "est_dur_s": 37
+  },
+  {
+   "slot": 10,
+   "slug": "baby-giggling-hihi",
+   "name": "10-baby-giggling-hihi",
+   "title": "Baby Sister Won't Stop Giggling: HIHI!",
+   "theme": "chant",
+   "voice_speed": "1.0",
+   "words": 108,
+   "est_dur_s": 29
+  }
+ ]
+}

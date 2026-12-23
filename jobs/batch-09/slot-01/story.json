@@ -1,0 +1,123 @@
+{
+ "title": "Mom's Fridge Sings When Nobody Listens",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "singing fridge family",
+  "mom midnight song",
+  "fridge sings lullaby",
+  "family kitchen magic",
+  "grandma song secret"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside mom-fridge-sings",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside mom-fridge-sings",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our fridge sings only when nobody listens At midnight soft humming filled dark kitchen",
+   "subtitle_id": "Kulkas kami bernyanyi hanya saat tak ada yang mendengar Tengah malam dengungan lembut memenuhi dapur gelap",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "I tiptoed downstairs holding my tiny flashlight The humming stopped the second I appeared",
+   "subtitle_id": "Aku berjingkat turun sambil memegang senter kecil Dengungan berhenti begitu aku muncul",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Mom laughed saying fridges never sing songs Next night cheese harmonized with sleepy yogurt",
+   "subtitle_id": "Ibu tertawa bilang kulkas tidak pernah bernyanyi Malam berikutnya keju berharmoni dengan yoghurt mengantuk",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Carrots tapped rhythm against the crisper drawer Even leftover soup bubbled one cheerful chorus",
+   "subtitle_id": "Wortel mengetuk irama di laci sayuran Bahkan sisa sup menggelegak satu paduan ceria",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "I hid behind curtains and held breath The fridge door glowed like stage lights",
+   "subtitle_id": "Aku bersembunyi di balik tirai menahan napas Pintu kulkas bercahaya seperti lampu panggung",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Milk bottles swayed in perfect tiny rows Then Mom quietly joined from the doorway",
+   "subtitle_id": "Botol susu bergoyang dalam barisan kecil rapi Lalu Ibu diam-diam ikut dari ambang pintu",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "She sang lullabies while sorting midnight snacks The fridge answered her with gentle humming",
+   "subtitle_id": "Ia menyanyikan lagu pengantar sambil memilah camilan tengah malam Kulkas menjawabnya dengan dengungan lembut",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Suddenly I understood this beautiful family secret Mom had sung here since childhood days",
+   "subtitle_id": "Tiba-tiba aku memahami rahasia keluarga yang indah ini Ibu sudah bernyanyi di sini sejak kecil",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Grandma once taught her that midnight song Now the fridge remembered every single note",
+   "subtitle_id": "Nenek dulu mengajarinya lagu tengah malam itu Kini kulkas mengingat setiap nada lagunya",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "I stepped forward and hummed along softly Mom smiled and handed me warm milk",
+   "subtitle_id": "Aku melangkah maju dan ikut berdengung lembut Ibu tersenyum dan memberiku susu hangat",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  },
+  {
+   "line": "Together we sang until sunrise painted windows Now our fridge never sings alone anymore",
+   "subtitle_id": "Bersama kami bernyanyi sampai matahari terbit mewarnai jendela Kini kulkas kami tidak pernah bernyanyi sendirian lagi",
+   "style": "town",
+   "scene": "mom-fridge-sings"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

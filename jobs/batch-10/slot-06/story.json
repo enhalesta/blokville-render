@@ -1,0 +1,123 @@
+{
+ "title": "Brother's Kite Follows Him Indoors",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "kite follows brother",
+  "kite indoors family",
+  "grandpa kite promise",
+  "magic kite story",
+  "brother kite adventure"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside brother-kite-indoors",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside brother-kite-indoors",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Brother's kite followed him through front door No wind blew inside our quiet hallway",
+   "subtitle_id": "Layang-layang Adik mengikutinya lewat pintu depan Tak ada angin bertiup di lorong sunyi kami",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "It hovered patiently above his muddy shoes Mom said kites belong outside, not kitchens",
+   "subtitle_id": "Ia melayang sabar di atas sepatu berlumpurnya Ibu bilang layang-layang tempatnya di luar, bukan dapur",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "The kite dodged her broom like dancing It trailed Brother upstairs toward his bedroom",
+   "subtitle_id": "Layang-layang itu menghindari sapunya seperti menari Ia mengikuti Adik naik ke kamarnya",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "Sister laughed until her cereal nearly spilled Dad opened windows hoping it would leave",
+   "subtitle_id": "Kakak tertawa sampai serealnya hampir tumpah Ayah membuka jendela berharap layang-layang itu pergi",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "Instead it circled lamps and tickled curtains Brother whispered sorry for losing it yesterday",
+   "subtitle_id": "Sebaliknya ia mengelilingi lampu dan menggelitik tirai Adik berbisik minta maaf karena menghilangkannya kemarin",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "The kite dipped gently like forgiving him Then its string wrapped around his wrist",
+   "subtitle_id": "Layang-layang itu menunduk lembut seperti memaafkannya Lalu talinya melilit pergelangan tangannya",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "It pulled him toward our family photos One photo showed Grandpa flying same kite",
+   "subtitle_id": "Ia menariknya ke arah foto keluarga kami Satu foto menunjukkan Kakek menerbangkan layang-layang yang sama",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "Grandpa had built it many years ago Brother once promised Grandpa: never outside alone",
+   "subtitle_id": "Kakek membuatnya bertahun-tahun yang lalu Adik pernah berjanji kepada Kakek: jangan pernah di luar sendirian",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "We carried it together into sunny garden The kite soared happily above our roof",
+   "subtitle_id": "Kami membawanya bersama ke taman yang cerah Layang-layang itu melambung gembira di atas atap kami",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "Brother held string while everyone cheered loudly At sunset it landed softly beside him",
+   "subtitle_id": "Adik memegang tali sementara semua bersorak keras Saat matahari terbenam ia mendarat lembut di sampingnya",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  },
+  {
+   "line": "Now it sleeps safely near his bed Some treasures follow love, not the wind",
+   "subtitle_id": "Kini ia tidur aman di dekat tempat tidurnya Beberapa harta mengikuti cinta, bukan angin",
+   "style": "town",
+   "scene": "brother-kite-indoors"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

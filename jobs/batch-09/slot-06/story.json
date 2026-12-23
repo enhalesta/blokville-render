@@ -1,0 +1,123 @@
+{
+ "title": "Dad's Plant Grows Toward His Jokes",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "dad plant jokes",
+  "plant loves jokes",
+  "funny dad plant",
+  "family breakfast jokes",
+  "plant grows laughing"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside dad-plant-jokes",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside dad-plant-jokes",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Dad tells jokes to his tiny plant Every morning it leans toward his voice",
+   "subtitle_id": "Ayah menceritakan lelucon kepada tanaman kecilnya Setiap pagi tanaman itu condong ke arah suaranya",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "We thought sunlight explained its strange bending Then one joke made leaves shake laughing",
+   "subtitle_id": "Kami kira sinar matahari menjelaskan condong anehnya Lalu satu lelucon membuat daunnya bergetar tertawa",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "Dad whispered puns about roots and soil The plant sprouted a leaf shaped smile",
+   "subtitle_id": "Ayah membisikkan plesetan tentang akar dan tanah Tanaman itu menumbuhkan daun berbentuk senyuman",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "Sister recorded everything for our family chat Brother offered serious news as a test",
+   "subtitle_id": "Kakak merekam semuanya untuk grup keluarga kami Adik menyampaikan berita serius sebagai tes",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "The plant drooped sadly toward the floor Dad returned with his silliest tomato joke",
+   "subtitle_id": "Tanaman itu terkulai sedih ke arah lantai Ayah kembali dengan lelucon tomat terkonyolnya",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "Instantly every leaf lifted toward his grin Soon flowers opened whenever Dad started speaking",
+   "subtitle_id": "Seketika semua daun terangkat ke arah senyumnya Segera bunga mekar setiap Ayah mulai berbicara",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "Neighbor asked why our porch sounded cheerful Dad admitted plants enjoy good company too",
+   "subtitle_id": "Tetangga bertanya kenapa teras kami terdengar ceria Ayah mengakui tanaman juga suka teman yang baik",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "We each told jokes during breakfast daily Even Mom's worst pun earned tiny blossoms",
+   "subtitle_id": "Kami bergantian bercanda saat sarapan setiap hari Bahkan plesetan Ibu yang terburuk mendapat bunga kecil",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "One stormy night the plant looked lonely Dad read jokes beside it until midnight",
+   "subtitle_id": "Suatu malam berbadai tanaman itu tampak kesepian Ayah membacakan lelucon di sampingnya sampai tengah malam",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "By morning it hugged his watering can Its biggest flower faced Dad like sunshine",
+   "subtitle_id": "Pagi harinya tanaman itu memeluk penyiramnya Bunga terbesarnya menghadap Ayah seperti sinar matahari",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  },
+  {
+   "line": "Now family jokes always begin at breakfast Love grows fastest when laughter waters it",
+   "subtitle_id": "Kini lelucon keluarga selalu dimulai saat sarapan Cinta tumbuh tercepat saat tawa menyiraminya",
+   "style": "town",
+   "scene": "dad-plant-jokes"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

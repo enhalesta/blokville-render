@@ -1,0 +1,123 @@
+{
+ "title": "Sister's Drawing Comes to Life at Breakfast",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "drawing comes alive",
+  "crayon dragon breakfast",
+  "sister drawing magic",
+  "living drawing family",
+  "breakfast dragon story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside drawing-comes-alive",
+   "lines": [
+    3,
+    6,
+    9
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside drawing-comes-alive",
+   "lines": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11
+   ],
+   "build": "room:living"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Sister drew a dragon beside her toast At breakfast the drawing blinked both eyes",
+   "subtitle_id": "Kakak menggambar naga di samping rotinya Saat sarapan gambar itu mengedipkan kedua matanya",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Its crayon wings fluttered above the plate Mom dropped her spoon into orange juice",
+   "subtitle_id": "Sayap krayonnya mengepak di atas piring Ibu menjatuhkan sendoknya ke jus jeruk",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "The tiny dragon sneezed rainbow colored sparkles It chased a blueberry around the table",
+   "subtitle_id": "Naga kecil itu bersin mengeluarkan kilau pelangi Ia mengejar blueberry mengelilingi meja",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Brother offered pancakes as a peace treaty The dragon bowed and ate one bite",
+   "subtitle_id": "Adik menawarkan panekuk sebagai perjanjian damai Naga itu membungkuk dan makan satu gigitan",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Sister whispered please do not scare Mom It nodded then hiccuped tiny purple bubbles",
+   "subtitle_id": "Kakak berbisik tolong jangan menakuti Ibu Ia mengangguk lalu cegukan gelembung ungu kecil",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Dad filmed everything while laughing very loudly The dragon drew itself a paper crown",
+   "subtitle_id": "Ayah merekam semuanya sambil tertawa sangat keras Naga itu menggambar mahkota kertas untuk dirinya",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Then other drawings peeked from her notebook A crayon knight waved from the margin",
+   "subtitle_id": "Lalu gambar lain mengintip dari buku catatannya Seorang ksatria krayon melambai dari pinggir halaman",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Breakfast became a parade across our tablecloth Sister promised drawings only visit during breakfast",
+   "subtitle_id": "Sarapan menjadi parade melintasi taplak meja kami Kakak berjanji gambar hanya berkunjung saat sarapan",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "The dragon swept crumbs with its tail Mom finally smiled and poured more juice",
+   "subtitle_id": "Naga itu menyapu remah dengan ekornya Ibu akhirnya tersenyum dan menuang jus lagi",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "At eight everyone returned to flat paper But dragon left one golden footprint behind",
+   "subtitle_id": "Pukul delapan semuanya kembali menjadi kertas datar Tapi naga meninggalkan satu jejak kaki emas",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  },
+  {
+   "line": "Sister now draws breakfast friends every morning Imagination tastes better when family shares it",
+   "subtitle_id": "Kakak kini menggambar teman sarapan setiap pagi Imajinasi terasa lebih enak saat keluarga membaginya",
+   "style": "town",
+   "scene": "drawing-comes-alive"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "In This Town, Every Secret Turns Into Bubbles",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "secret bubbles town",
+  "whisper bubble pops",
+  "surprise picnic secret",
+  "magic town rule",
+  "grandma birthday surprise"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside secret-bubbles",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside secret-bubbles",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "room:library"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Our town keeps secrets inside floating bubbles Whisper anything private, one bubble appears instantly",
+   "subtitle_id": "Kota kami menyimpan rahasia di dalam gelembung melayang Bisikkan hal pribadi, satu gelembung langsung muncul",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "If bubble pops, everybody hears your secret Yesterday I planned Grandma's surprise birthday picnic",
+   "subtitle_id": "Kalau gelembung pecah, semua mendengar rahasiamu Kemarin aku merencanakan piknik ulang tahun kejutan Nenek",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "I whispered invitations behind the bakery counter Twelve shiny bubbles floated above my head",
+   "subtitle_id": "Aku membisikkan undangan di balik meja toko roti Dua belas gelembung berkilau melayang di atas kepalaku",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Mia chased one across the busy market It dodged carts, hats, and surprised chickens",
+   "subtitle_id": "Mia mengejar satu gelembung melintasi pasar ramai Gelembung itu menghindari gerobak, topi, dan ayam terkejut",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Brother whispered where he hid my shoes His bubble bumped mine near the fountain",
+   "subtitle_id": "Adik membisikkan tempat ia menyembunyikan sepatuku Gelembungnya menabrak gelembungku dekat air mancur",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Suddenly both bubbles swelled into one giant Every market secret swirled inside its rainbow",
+   "subtitle_id": "Tiba-tiba kedua gelembung membesar menjadi satu raksasa Semua rahasia pasar berputar di dalam pelanginya",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Mayor warned everyone not to touch it Wind pushed it toward Grandma's front porch",
+   "subtitle_id": "Wali kota memperingatkan semua agar tidak menyentuhnya Angin mendorongnya ke teras depan rumah Nenek",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Grandma reached out, smiling at the colors I jumped, trying to catch it first",
+   "subtitle_id": "Nenek mengulurkan tangan, tersenyum melihat warnanya Aku melompat, berusaha menangkapnya lebih dulu",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Instead, my finger popped it wide open Voices announced the picnic, shoes, everything loudly",
+   "subtitle_id": "Sebaliknya, jariku membuatnya pecah terbuka lebar Suara-suara mengumumkan piknik, sepatu, semuanya dengan keras",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Grandma laughed and hugged me very tightly She had secretly baked cakes for everyone",
+   "subtitle_id": "Nenek tertawa dan memelukku sangat erat Ternyata ia diam-diam memanggang kue untuk semua orang",
+   "style": "town",
+   "scene": "secret-bubbles"
+  },
+  {
+   "line": "Her golden bubble popped above the porch Best secrets, she said, are shared kindly",
+   "subtitle_id": "Gelembung emasnya pecah di atas teras Rahasia terbaik, katanya, dibagikan dengan penuh kebaikan",
+   "style": "town",
+   "scene": "secret-bubbles"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

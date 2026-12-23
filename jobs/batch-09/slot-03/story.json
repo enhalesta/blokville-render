@@ -1,0 +1,123 @@
+{
+ "title": "The Stairs Whisper Your Name at Night",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "stairs whisper name",
+  "midnight house mystery",
+  "mild horror story",
+  "never answer whisper",
+  "spooky family secret"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside stairs-whisper-name",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside stairs-whisper-name",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "At midnight, our stairs whispered my name Each wooden step repeated it more softly",
+   "subtitle_id": "Tengah malam, tangga kami membisikkan namaku Setiap anak tangga kayu mengulanginya lebih pelan",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "I froze halfway down holding cold railing Nobody else was awake in our house",
+   "subtitle_id": "Aku membeku di tengah sambil memegang pegangan dingin Tidak ada orang lain yang bangun di rumah kami",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Then sister's voice called from dark kitchen But sister slept beside me upstairs snoring",
+   "subtitle_id": "Lalu suara kakak memanggil dari dapur gelap Padahal kakak tidur di sampingku di atas sambil mendengkur",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "The whisper climbed slowly toward my bedroom It knew my nickname only family uses",
+   "subtitle_id": "Bisikan itu naik perlahan menuju kamarku Ia tahu nama panggilanku yang hanya dipakai keluarga",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Grandma warned never answer stairs after midnight I covered ears and counted backwards quickly",
+   "subtitle_id": "Nenek memperingatkan jangan pernah menjawab tangga lewat tengah malam Aku menutup telinga dan menghitung mundur cepat-cepat",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Every count made whisper sound closer still Something barefoot padded upward without visible feet",
+   "subtitle_id": "Setiap hitungan membuat bisikan terdengar makin dekat Sesuatu bertelanjang kaki naik tanpa kaki yang terlihat",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Dusty footprints appeared behind me slowly upward Mom opened door but heard absolutely nothing",
+   "subtitle_id": "Jejak kaki berdebu muncul di belakangku naik perlahan Ibu membuka pintu tapi tidak mendengar apa pun",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "The whisper switched into Mom's gentle voice It begged me open bedroom door wide",
+   "subtitle_id": "Bisikan itu berubah menjadi suara lembut Ibu Ia memohon agar aku membuka pintu kamar lebar-lebar",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Real Mom stood beside me holding flashlight Grandma sprinkled salt across every single step",
+   "subtitle_id": "Ibu yang asli berdiri di sampingku memegang senter Nenek menaburkan garam di setiap anak tangga",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "The whisper hissed, then faded downstairs slowly Morning revealed tiny footprints ending at wall",
+   "subtitle_id": "Bisikan itu mendesis, lalu memudar ke bawah perlahan Pagi hari terlihat jejak kaki kecil berakhir di dinding",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  },
+  {
+   "line": "Grandma said house was remembering someone lost Tonight stairs whispered Grandma's name instead softly",
+   "subtitle_id": "Nenek bilang rumah sedang mengingat seseorang yang hilang Malam ini tangga membisikkan nama Nenek dengan pelan",
+   "style": "town",
+   "scene": "stairs-whisper-name"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

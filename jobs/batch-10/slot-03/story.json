@@ -1,0 +1,123 @@
+{
+ "title": "The TV Shows Our House at Midnight",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "tv shows house",
+  "midnight television mystery",
+  "mild horror story",
+  "other family watching",
+  "spooky screen secret"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside tv-shows-house",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside tv-shows-house",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "At midnight, television showed our house live Every room appeared exactly as ours tonight",
+   "subtitle_id": "Tengah malam, televisi menayangkan rumah kami secara langsung Setiap ruangan tampak persis seperti rumah kami malam ini",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "We watched ourselves sleeping on living couch But another family stood behind our couch",
+   "subtitle_id": "Kami menonton diri kami tidur di sofa ruang tamu Tapi keluarga lain berdiri di belakang sofa kami",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Their faces looked identical, except wider smiles Dad unplugged television, yet screen stayed bright",
+   "subtitle_id": "Wajah mereka tampak sama, hanya senyumnya lebih lebar Ayah mencabut televisi, tapi layarnya tetap terang",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "The other Dad waved directly at camera Then he pointed toward our hallway door",
+   "subtitle_id": "Ayah yang lain melambai langsung ke kamera Lalu ia menunjuk ke arah pintu lorong kami",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Someone knocked softly from inside hallway closet Brother checked closet and found warm footprints",
+   "subtitle_id": "Seseorang mengetuk pelan dari dalam lemari lorong Adik memeriksa lemari dan menemukan jejak kaki hangat",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Television showed brother entering closet behind him A second brother followed, grinning too widely",
+   "subtitle_id": "Televisi menunjukkan adik masuk lemari di belakangnya Adik kedua mengikuti, menyeringai terlalu lebar",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "We pulled brother out before door closed Screen changed showing tomorrow's breakfast table empty",
+   "subtitle_id": "Kami menarik adik keluar sebelum pintu tertutup Layar berubah menampilkan meja sarapan besok yang kosong",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "One chair had fallen beside broken plate Mom covered screen with thick winter blanket",
+   "subtitle_id": "Satu kursi terjatuh di samping piring pecah Ibu menutupi layar dengan selimut musim dingin tebal",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Whispering continued underneath blanket all night long Morning television showed only static and snow",
+   "subtitle_id": "Bisikan terus terdengar di bawah selimut sepanjang malam Pagi hari televisi hanya menampilkan semut dan salju",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Breakfast happened exactly like screen predicted yesterday Except extra plate waited at empty chair",
+   "subtitle_id": "Sarapan terjadi persis seperti ramalan layar kemarin Kecuali piring tambahan menunggu di kursi kosong",
+   "style": "town",
+   "scene": "tv-shows-house"
+  },
+  {
+   "line": "Tonight television turned on by itself again Now it shows your house, not ours",
+   "subtitle_id": "Malam ini televisi menyala sendiri lagi Sekarang ia menampilkan rumahmu, bukan rumah kami",
+   "style": "town",
+   "scene": "tv-shows-house"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

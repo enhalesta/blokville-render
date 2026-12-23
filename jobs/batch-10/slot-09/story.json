@@ -1,0 +1,123 @@
+{
+ "title": "The Cafeteria Menu Changes by Itself",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "cafeteria menu changes",
+  "magic lunch menu",
+  "school cafeteria mystery",
+  "rainbow noodles lunch",
+  "school comedy story"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside cafeteria-menu-changes",
+   "lines": [
+    4,
+    8
+   ],
+   "build": "world:suburb"
+  },
+  {
+   "name": "inside cafeteria-menu-changes",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ],
+   "build": "room:classroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "The cafeteria menu changed by itself overnight Yesterday's soup became rainbow noodle surprise today",
+   "subtitle_id": "Menu kantin berubah sendiri dalam semalam Sup kemarin berubah jadi mi pelangi kejutan hari ini",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Lunch lady swore she never touched board Letters rearranged whenever nobody was watching closely",
+   "subtitle_id": "Ibu kantin bersumpah tidak pernah menyentuh papan itu Huruf-huruf berpindah setiap tidak ada yang memperhatikan",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "It predicted everyone's favorite meal before lunch Monday promised pizza but served broccoli cupcakes",
+   "subtitle_id": "Menu itu menebak makanan favorit semua orang sebelum makan siang Senin menjanjikan pizza tetapi menyajikan cupcake brokoli",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Somehow they tasted exactly like cheesy pizza Menu started writing jokes beside every dish",
+   "subtitle_id": "Entah bagaimana rasanya persis seperti pizza keju Menu mulai menulis lelucon di samping setiap hidangan",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Principal ordered mystery meal with extra courage His tray delivered tiny sandwich wearing cape",
+   "subtitle_id": "Kepala sekolah memesan makanan misteri dengan keberanian ekstra Nampannya mengantar sandwich kecil memakai jubah",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Students voted for tomorrow's impossible dessert together Board chose cloud pudding with strawberry rain",
+   "subtitle_id": "Para siswa memilih pencuci mulut mustahil besok bersama-sama Papan memilih puding awan dengan hujan stroberi",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Next day pudding floated above our trays Then menu warned kitchen faucet would leak",
+   "subtitle_id": "Keesokan harinya puding melayang di atas nampan kami Lalu menu memperingatkan keran dapur akan bocor",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "We fixed it before lunch rush began Grateful letters spelled thank you across board",
+   "subtitle_id": "Kami memperbaikinya sebelum keramaian makan siang dimulai Huruf-huruf berterima kasih mengeja terima kasih di papan",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Lunch lady finally admitted board was magical Her grandmother had painted it long ago",
+   "subtitle_id": "Ibu kantin akhirnya mengakui papan itu ajaib Neneknya telah melukis papan itu sejak lama",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "It only changes for kind hungry students Now we suggest meals for new classmates",
+   "subtitle_id": "Papan hanya berubah untuk siswa lapar yang baik hati Sekarang kami mengusulkan menu untuk teman baru",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  },
+  {
+   "line": "Menu always saves seat for lonely kids Best lunch is shared with good friends",
+   "subtitle_id": "Menu selalu menyisakan kursi untuk anak yang kesepian Makan siang terbaik dibagikan bersama teman baik",
+   "style": "town",
+   "scene": "cafeteria-menu-changes"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}

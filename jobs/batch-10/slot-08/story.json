@@ -1,0 +1,123 @@
+{
+ "title": "The Portrait Blinks When Lights Go Out",
+ "format": "vertical",
+ "fps": 24,
+ "captions": false,
+ "music": "audio/bg.mp3",
+ "musicVolume": 0.12,
+ "voice": {
+  "provider": "free",
+  "id": "en-US-AriaNeural"
+ },
+ "keys": [
+  "portrait blinks",
+  "lights go out mystery",
+  "mild horror story",
+  "great grandfather guardian",
+  "spooky hallway secret"
+ ],
+ "caption": {
+  "words": 2,
+  "keyColors": [
+   "#ffd21f"
+  ],
+  "y": 0.66
+ },
+ "places": [
+  {
+   "name": "outside portrait-blinks",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "build": "world:plaza"
+  },
+  {
+   "name": "inside portrait-blinks",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "build": "room:bedroom"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Great-grandfather's portrait blinks when lights go out Nobody believes me except our nervous cat",
+   "subtitle_id": "Potret kakek buyut berkedip saat lampu mati Tidak ada yang percaya kecuali kucing kami yang gugup",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "His painted eyes follow visitors down hallway Every morning his smile looks slightly different",
+   "subtitle_id": "Mata lukisannya mengikuti tamu menyusuri lorong Setiap pagi senyumnya terlihat sedikit berbeda",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Grandpa says portrait protects our family home Last night power failed during heavy thunderstorm",
+   "subtitle_id": "Kakek bilang potret itu melindungi rumah keluarga kami Tadi malam listrik padam saat badai petir besar",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Lightning revealed portrait standing empty, frame only Wet footprints crossed hallway toward my bedroom",
+   "subtitle_id": "Kilatan petir menunjukkan potret kosong, hanya bingkainya Jejak kaki basah melintasi lorong menuju kamarku",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Someone old hummed lullaby outside my door I hid beneath blanket, barely breathing quietly",
+   "subtitle_id": "Seseorang tua menyenandungkan lagu tidur di luar pintuku Aku bersembunyi di bawah selimut, hampir tak berani bernapas",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Door handle turned slowly by itself twice Grandpa called, asking if I was safe",
+   "subtitle_id": "Gagang pintu berputar pelan sendiri dua kali Kakek memanggil, menanyakan apakah aku aman",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "But Grandpa slept downstairs, snoring very loudly The humming stopped when rooster crowed outside",
+   "subtitle_id": "Padahal Kakek tidur di bawah, mendengkur sangat keras Senandung berhenti saat ayam jantan berkokok di luar",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Morning portrait showed mud on painted shoes His hand now held our house key",
+   "subtitle_id": "Pagi hari potret menunjukkan lumpur di sepatu lukisannya Tangannya sekarang memegang kunci rumah kami",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Grandpa whispered he checks locks every storm We thanked portrait and left warm tea",
+   "subtitle_id": "Kakek berbisik ia memeriksa kunci setiap badai Kami berterima kasih pada potret dan meninggalkan teh hangat",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "Tea vanished before sunrise, cup still warm Tonight portrait eyes looked toward your screen",
+   "subtitle_id": "Teh lenyap sebelum matahari terbit, cangkirnya masih hangat Malam ini mata potret menatap ke arah layarmu",
+   "style": "town",
+   "scene": "portrait-blinks"
+  },
+  {
+   "line": "He raised one finger, warning be quiet Behind you, something just blinked in darkness",
+   "subtitle_id": "Ia mengangkat satu jari, memperingatkan agar diam Di belakangmu, sesuatu baru saja berkedip dalam kegelapan",
+   "style": "town",
+   "scene": "portrait-blinks"
+  }
+ ],
+ "sound": {
+  "bed": "none",
+  "music": -14
+ }
+}
